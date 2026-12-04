@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.23)  16 NOV 2026 23:45
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.23)  4 DEC 2026 21:35
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -49,18 +49,18 @@ Package: tocbasic 2026/02/02 v3.49.2 KOMA-Script package (handling toc-files)
 Package tocbasic Info: omitting babel extension for `toc'
 (tocbasic)             because of feature `nobabel' available
 (tocbasic)             for `toc' on input line 141.
-Package scrartcl Info: You've used standard option `11pt'.
+Package scrartcl Info: You've used standard option `10pt'.
 (scrartcl)             This is correct!
-(scrartcl)             Internally I'm using `fontsize=11pt'.
+(scrartcl)             Internally I'm using `fontsize=10pt'.
 (scrartcl)             If you'd like to set the option with \KOMAoptions,
-(scrartcl)             you'd have to use `fontsize=11pt' there
-(scrartcl)             instead of `11pt', too.
-Class scrartcl Info: File `scrsize11pt.clo' used to setup font sizes on input l
+(scrartcl)             you'd have to use `fontsize=10pt' there
+(scrartcl)             instead of `10pt', too.
+Class scrartcl Info: File `scrsize10pt.clo' used to setup font sizes on input l
 ine 2489.
 
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrsize11pt
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrsize10pt
 .clo
-File: scrsize11pt.clo 2026/02/02 v3.49.2 KOMA-Script font size class option (11
+File: scrsize10pt.clo 2026/02/02 v3.49.2 KOMA-Script font size class option (10
 pt)
 )
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\typearea.st
@@ -79,21 +79,21 @@ Package typearea Info: You've used standard option `a4paper'.
 \ta@temp=\skip53
 \footheight=\skip54
 Package typearea Info: These are the values describing the layout:
-(typearea)             DIV  = 10
+(typearea)             DIV  = 8
 (typearea)             BCOR = 0.0pt
 (typearea)             \paperwidth      = 597.50793pt
-(typearea)              \textwidth      = 418.25555pt
-(typearea)              DIV departure   = -6%
-(typearea)              \evensidemargin = 17.3562pt
-(typearea)              \oddsidemargin  = 17.3562pt
+(typearea)              \textwidth      = 373.44246pt
+(typearea)              DIV departure   = -4%
+(typearea)              \evensidemargin = 77.107pt
+(typearea)              \oddsidemargin  = 2.4185pt
 (typearea)             \paperheight     = 845.04694pt
-(typearea)              \textheight     = 595.80026pt
-(typearea)              \topmargin      = -25.16531pt
-(typearea)              \headheight     = 17.0pt
-(typearea)              \headsep        = 20.40001pt
-(typearea)              \topskip        = 11.0pt
-(typearea)              \footskip       = 47.6pt
-(typearea)              \baselineskip   = 13.6pt
+(typearea)              \textheight     = 538.0pt
+(typearea)              \topmargin      = 0.36087pt
+(typearea)              \headheight     = 15.0pt
+(typearea)              \headsep        = 18.0pt
+(typearea)              \topskip        = 10.0pt
+(typearea)              \footskip       = 42.0pt
+(typearea)              \baselineskip   = 12.0pt
 (typearea)              on input line 1810.
 )
 \c@part=\count276
@@ -884,6 +884,21 @@ File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowwidth=\dimen315
 \pgfarrowlinewidth=\dimen316
 )
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlayer-sc
+rpage.sty
+Package: scrlayer-scrpage 2026/02/02 v3.49.2 KOMA-Script package (end user inte
+rface for scrlayer)
+
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlayer.st
+y
+Package: scrlayer 2026/02/02 v3.49.2 KOMA-Script package (defining layers and p
+age styles)
+Package scrlayer Info: patching LaTeX kernel macro \pagestyle on input line 217
+9.
+)
+Package scrlayer-scrpage Info: Makeing stand-alone element `pagehead' from
+(scrlayer-scrpage)             alias to `pageheadfoot' on input line 1106.
+)
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
 
@@ -992,7 +1007,9 @@ Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 )
 \Hy@SectionHShift=\skip71
-) (tabellen/wert_abtastrate.tex) (tabellen/wert_kraft.tex)
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 36.
+ (tabellen/wert_abtastrate.tex) (tabellen/wert_kraft.tex)
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
@@ -1003,7 +1020,7 @@ Class scrartcl Info: loading recommended package `bookmark'.
 (scrartcl)           `bookmarkpackage=false' before \begin{document} and
 (scrartcl)           you can avoid this message adding:
 (scrartcl)             \usepackage{bookmark}
-(scrartcl)           before \begin{document} on input line 54.
+(scrartcl)           before \begin{document} on input line 67.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
 Package: bookmark 2026-05-21 v1.32 PDF bookmarks (HO)
@@ -1017,7 +1034,7 @@ File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 File: bkm-pdftex.def 2026-05-21 v1.32 bookmark driver for pdfTeX (HO)
 \BKM@id=\count368
 ))
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 54
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 67
 .
  (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -1028,31 +1045,31 @@ Package babel Info: 'ngerman' activates 'german' shorthands.
 )
 \openout1 = `bericht.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 54.
-LaTeX Font Info:    ... okay on input line 54.
-LaTeX Info: Redefining \microtypecontext on input line 54.
-Package microtype Info: Applying patch `item' on input line 54.
-Package microtype Info: Applying patch `toc' on input line 54.
-Package microtype Info: Applying patch `eqnum' on input line 54.
-Package microtype Info: Applying patch `footnote' on input line 54.
-Package microtype Info: Applying patch `verbatim' on input line 54.
-LaTeX Info: Redefining \microtypesetup on input line 54.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 67.
+LaTeX Font Info:    ... okay on input line 67.
+LaTeX Info: Redefining \microtypecontext on input line 67.
+Package microtype Info: Applying patch `item' on input line 67.
+Package microtype Info: Applying patch `toc' on input line 67.
+Package microtype Info: Applying patch `eqnum' on input line 67.
+Package microtype Info: Applying patch `footnote' on input line 67.
+Package microtype Info: Applying patch `verbatim' on input line 67.
+LaTeX Info: Redefining \microtypesetup on input line 67.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1075,30 +1092,30 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 * paper: a4paper
 * layout: <same size as paper>
 * layoutoffset:(h,v)=(0.0pt,0.0pt)
-* modes: 
+* modes: includehead includefoot twoside 
 * h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
-* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 717.00946pt, 56.9055pt)
 * \paperwidth=597.50787pt
 * \paperheight=845.04684pt
 * \textwidth=455.24411pt
-* \textheight=702.78308pt
+* \textheight=642.00946pt
 * \oddsidemargin=-1.1381pt
 * \evensidemargin=-1.1381pt
-* \topmargin=-38.53812pt
-* \headheight=17.0pt
-* \headsep=20.40001pt
-* \topskip=11.0pt
-* \footskip=47.6pt
-* \marginparwidth=59.7508pt
+* \topmargin=-1.1381pt
+* \headheight=15.0pt
+* \headsep=18.0pt
+* \topskip=10.0pt
+* \footskip=42.0pt
+* \marginparwidth=112.03273pt
 * \marginparsep=12.8401pt
 * \columnsep=10.0pt
-* \skip\footins=10.0pt plus 4.0pt minus 2.0pt
+* \skip\footins=28.45274pt
 * \hoffset=0.0pt
 * \voffset=0.0pt
 * \mag=1000
 * \@twocolumnfalse
-* \@twosidefalse
-* \@mparswitchfalse
+* \@twosidetrue
+* \@mparswitchtrue
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
@@ -1139,42 +1156,47 @@ File: translations-basic-dictionary-german.trsl (german translation file `trans
 lations-basic-dictionary')
 )
 Package translations Info: loading dictionary `translations-basic-dictionary' f
-or `german'. on input line 54.
+or `german'. on input line 67.
 \c@lstlisting=\count375
-Package tocbasic Info: setting babel extension for `lol' on input line 54.
+Package tocbasic Info: setting babel extension for `lol' on input line 67.
 \scr@dte@lstlisting@maxnumwidth=\skip72
-Package hyperref Info: Link coloring OFF on input line 54.
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 6
-8.
+Package hyperref Info: Link coloring ON on input line 67.
+<abbildungen/Logo_HM.png, id=6, 1003.75pt x 463.23062pt>
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 71.
+(pdftex.def)             Requested size: 136.57462pt x 63.02821pt.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 8
+5.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 6
-8.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 8
+5.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-68.
+85.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-68.
+85.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 68.
+(Font)              <10> on input line 85.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 68.
+(Font)              <7> on input line 85.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 68.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 68.
+(Font)              <5> on input line 85.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 85.
 
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
@@ -1183,7 +1205,7 @@ File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 68.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 85.
 
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
@@ -1192,12 +1214,24 @@ File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
+<Unterschriften/UnterschriftHoheisel.pdf, id=8, 845.04686pt x 597.50786pt>
+File: Unterschriften/UnterschriftHoheisel.pdf Graphic file (type pdf)
+<use Unterschriften/UnterschriftHoheisel.pdf>
+Package pdftex.def Info: Unterschriften/UnterschriftHoheisel.pdf  used on input
+ line 93.
+(pdftex.def)             Requested size: 56.9055pt x 40.2343pt.
+
+Overfull \hbox (1.63033pt too wide) in paragraph at lines 85--100
+ [][] 
+ []
+
 [1
 
 {C:/Users/hohei/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/hohe
-i/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc}]
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 8
-6.
+i/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc} <./abbildungen/Lo
+go_HM.png> <./Unterschriften/UnterschriftHoheisel.pdf>]
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
+13.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
@@ -1206,270 +1240,504 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmss' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-Package tocbasic Info: character protrusion at toc deactivated on input line 86
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 135.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+
+
+Package scrlayer-scrpage Warning: \headheight to low.
+(scrlayer-scrpage)                At least 26.76291pt needed,
+(scrlayer-scrpage)                but only 15.0pt found.
+(scrlayer-scrpage)                I'll enlarge \headheight, for further
+(scrlayer-scrpage)                processing, but you should do this yourself,
+(scrlayer-scrpage)                e.g., setting geometry's option
+(scrlayer-scrpage)                `head=26.76291pt'.
+(scrlayer-scrpage)                I'll also decrease \topmargin on input line 1
+35.
+
+
+Overfull \vbox (11.76291pt too high) has occurred while \output is active []
+
+
+[2{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C
+:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C
+:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}]
+Package tocbasic Info: character protrusion at lof deactivated on input line 13
+6.
+
+(bericht.lof
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 3
 .
 
-(bericht.toc)
-\tf@toc=\write4
-\openout4 = `bericht.toc'.
-
- [2]
-Overfull \hbox (1.483pt too wide) in paragraph at lines 92--97
-\T1/lmr/m/n/10.95 (-20) sun-gen und ih-rer Ziel-kon-flik-te. Da-zu wur-den an e
-i-nem schwin-gungs-fä-hi-gen Bal-ken Beschleunigungs-
- []
-
-[3
-
-{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
-{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/
-Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}{C:/
-Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
-[4]
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 2
-23.
- (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `lmtt' (encoding: T1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 237.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 237.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 237.
+)
+\tf@lof=\write4
+\openout4 = `bericht.lof'.
 
-Overfull \hbox (0.41667pt too wide) in paragraph at lines 281--288
-[]\T1/lmr/m/n/10.95 (-20) Dirac-Impuls über den Schwin-ger-re-ger, $\OML/lmm/m/
-it/10.95 f[] \OT1/lmr/m/n/10.95 (-20) = 51[]2 []$\T1/lmr/m/n/10.95 (-20) , Mes-
-sun-gen ^^RBalken-Einleitung^^P
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 137.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+Package babel Info: 'ngerman' activates 'german' shorthands.
+(babel)             Reported on input line 137.
+ [3
+
+]
+Package tocbasic Info: character protrusion at lot deactivated on input line 13
+8.
+
+(bericht.lot)
+\tf@lot=\write5
+\openout5 = `bericht.lot'.
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 139.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [4
+
+]
+Package tocbasic Info: character protrusion at toc deactivated on input line 14
+0.
+ (bericht.toc)
+\tf@toc=\write6
+\openout6 = `bericht.toc'.
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 141.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [5
+
+]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 210.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [6
+
+{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}
+]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 281.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [7]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 291.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 291.
+
+Overfull \hbox (15.12344pt too wide) in paragraph at lines 349--362
+[] \T1/lmss/bx/n/10 (-20) Plau-si-bi-li-täts-prü-fung.[][] \T1/lmr/m/n/10 (-20)
+ Vor der Aus-wer-tung wer-den al-le Mes-sun-gen au-to-ma-tisch ge-prüft (\T1/lm
+tt/m/n/10 lib/messkatalog.m\T1/lmr/m/n/10 (-20) ,
  []
 
-[5]
-Overfull \hbox (59.8081pt too wide) in paragraph at lines 295--308
-[] \T1/lmss/bx/n/10.95 (-20) Plau-si-bi-li-täts-prü-fung.[][] \T1/lmr/m/n/10.95
- (-20) Vor der Aus-wer-tung wer-den al-le Mes-sun-gen au-to-ma-tisch ge-prüft (
-\T1/lmtt/m/n/10.95 lib/messkatalog.m\T1/lmr/m/n/10.95 (-20) ,
- []
-
-(tabellen/tab_messungen.tex) (tabellen/tab_messungen.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 362.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+[8] (tabellen/tab_messungen.tex) (tabellen/tab_messungen.tex)
 (tabellen/tab_messungen.tex) (tabellen/tab_ungueltig.tex)
-(tabellen/tab_ungueltig.tex) (tabellen/tab_ungueltig.tex) [6]
-<abbildungen/A0_zeit_500Hz.pdf, id=126, 436.63126pt x 275.0275pt>
+(tabellen/tab_ungueltig.tex) (tabellen/tab_ungueltig.tex)
+<abbildungen/A0_zeit_500Hz.pdf, id=242, 436.63126pt x 275.0275pt>
 File: abbildungen/A0_zeit_500Hz.pdf Graphic file (type pdf)
 <use abbildungen/A0_zeit_500Hz.pdf>
-Package pdftex.def Info: abbildungen/A0_zeit_500Hz.pdf  used on input line 356.
+Package pdftex.def Info: abbildungen/A0_zeit_500Hz.pdf  used on input line 410.
 
 (pdftex.def)             Requested size: 455.24411pt x 286.75204pt.
-<abbildungen/A0_zeit_impuls.pdf, id=127, 431.6125pt x 275.0275pt>
+<abbildungen/A0_zeit_impuls.pdf, id=243, 431.6125pt x 275.0275pt>
 File: abbildungen/A0_zeit_impuls.pdf Graphic file (type pdf)
 <use abbildungen/A0_zeit_impuls.pdf>
-Package pdftex.def Info: abbildungen/A0_zeit_impuls.pdf  used on input line 365
+Package pdftex.def Info: abbildungen/A0_zeit_impuls.pdf  used on input line 419
 .
 (pdftex.def)             Requested size: 455.24411pt x 290.09673pt.
-<abbildungen/A0_zeit_rauschen.pdf, id=128, 458.71375pt x 288.07625pt>
+<abbildungen/A0_zeit_rauschen.pdf, id=244, 458.71375pt x 288.07625pt>
 File: abbildungen/A0_zeit_rauschen.pdf Graphic file (type pdf)
 <use abbildungen/A0_zeit_rauschen.pdf>
-Package pdftex.def Info: abbildungen/A0_zeit_rauschen.pdf  used on input line 3
-73.
+Package pdftex.def Info: abbildungen/A0_zeit_rauschen.pdf  used on input line 4
+27.
 (pdftex.def)             Requested size: 455.24411pt x 285.91284pt.
-
-Overfull \hbox (4.06596pt too wide) in paragraph at lines 378--387
-[] \T1/lmss/bx/n/10.95 (-20) Aus-wer-tung.[][] \T1/lmr/m/n/10.95 (-20) Die Aus-
-wer-tung er-folgt mit den MATLAB-Skripten im Ord-ner \T1/lmtt/m/n/10.95 Auswert
-ung_MATLAB
- []
-
-[7 <./abbildungen/A0_zeit_500Hz.pdf>]
-<abbildungen/A1_spektren_fs.pdf, id=161, 458.71375pt x 373.395pt>
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 458.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [9]
+<abbildungen/A1_spektren_fs.pdf, id=261, 458.71375pt x 373.395pt>
 File: abbildungen/A1_spektren_fs.pdf Graphic file (type pdf)
 <use abbildungen/A1_spektren_fs.pdf>
-Package pdftex.def Info: abbildungen/A1_spektren_fs.pdf  used on input line 407
+Package pdftex.def Info: abbildungen/A1_spektren_fs.pdf  used on input line 461
 .
 (pdftex.def)             Requested size: 455.24411pt x 370.5909pt.
- (tabellen/tab_harmonische.tex) [8 <./abbildungen/A0_zeit_impuls.pdf> <./abbild
-ungen/A0_zeit_rauschen.pdf>] [9 <./abbildungen/A1_spektren_fs.pdf>]
-<abbildungen/A1_aliasing.pdf, id=208, 439.6425pt x 362.35374pt>
+
+(tabellen/tab_harmonische.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 489.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [10 <./abbildungen/A0_zeit_500Hz.pdf>]
+<abbildungen/A1_aliasing.pdf, id=288, 439.6425pt x 362.35374pt>
 File: abbildungen/A1_aliasing.pdf Graphic file (type pdf)
 <use abbildungen/A1_aliasing.pdf>
-Package pdftex.def Info: abbildungen/A1_aliasing.pdf  used on input line 450.
+Package pdftex.def Info: abbildungen/A1_aliasing.pdf  used on input line 504.
 (pdftex.def)             Requested size: 455.24411pt x 375.22452pt.
- (tabellen/tab_aliasing.tex) [10 <./abbildungen/A1_aliasing.pdf>]
-<abbildungen/A1_aliasing_zeit.pdf, id=240, 435.6275pt x 143.53625pt>
+
+(tabellen/tab_aliasing.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 527.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [11 <./abbildungen/A0_zeit_impuls.pdf>]
+<abbildungen/A1_aliasing_zeit.pdf, id=313, 435.6275pt x 143.53625pt>
 File: abbildungen/A1_aliasing_zeit.pdf Graphic file (type pdf)
 <use abbildungen/A1_aliasing_zeit.pdf>
-Package pdftex.def Info: abbildungen/A1_aliasing_zeit.pdf  used on input line 4
-84.
+Package pdftex.def Info: abbildungen/A1_aliasing_zeit.pdf  used on input line 5
+38.
 (pdftex.def)             Requested size: 455.24411pt x 149.99911pt.
-<abbildungen/A1_impuls.pdf, id=244, 412.54124pt x 208.78pt>
+<abbildungen/A1_impuls.pdf, id=317, 412.54124pt x 208.78pt>
 File: abbildungen/A1_impuls.pdf Graphic file (type pdf)
 <use abbildungen/A1_impuls.pdf>
-Package pdftex.def Info: abbildungen/A1_impuls.pdf  used on input line 505.
+Package pdftex.def Info: abbildungen/A1_impuls.pdf  used on input line 559.
 (pdftex.def)             Requested size: 455.24411pt x 230.39458pt.
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 563.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [12 <./abbildungen/A0_zeit_rauschen.pdf>]
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 5
-22.
+76.
 
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 (tabellen/tab_impuls.tex)
-Underfull \hbox (badness 6961) in paragraph at lines 531--531
-[][]|\T1/lmr/m/n/10 (+20) Un-ter-schät-zung des Spit-zen-
+Underfull \hbox (badness 1158) in paragraph at lines 585--585
+[][]|\T1/lmr/m/n/9 (+20) Un-ter-schät-zung des Spit-zen-werts
  []
 
-(tabellen/tab_impuls_streuung.tex) [11 <./abbildungen/A1_aliasing_zeit.pdf>]
-<abbildungen/A1_spektrum_51k.pdf, id=268, 439.6425pt x 308.15125pt>
+(tabellen/tab_impuls_streuung.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 608.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [13{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc
+} <./abbildungen/A1_spektren_fs.pdf>]
+Underfull \vbox (badness 1953) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 608.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [14 <./abbildungen/A1_aliasing.pdf> <./abbildungen/A1_aliasing_zeit.pdf>]
+<abbildungen/A1_spektrum_51k.pdf, id=386, 439.6425pt x 308.15125pt>
 File: abbildungen/A1_spektrum_51k.pdf Graphic file (type pdf)
 <use abbildungen/A1_spektrum_51k.pdf>
-Package pdftex.def Info: abbildungen/A1_spektrum_51k.pdf  used on input line 55
-7.
+Package pdftex.def Info: abbildungen/A1_spektrum_51k.pdf  used on input line 61
+1.
 (pdftex.def)             Requested size: 455.24411pt x 319.09674pt.
-
-[12{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc}
- <./abbildungen/A1_impuls.pdf>]
-<abbildungen/A2_fenster_eigenschaften.pdf, id=298, 431.6125pt x 175.65625pt>
+<abbildungen/A2_fenster_eigenschaften.pdf, id=389, 431.6125pt x 175.65625pt>
 File: abbildungen/A2_fenster_eigenschaften.pdf Graphic file (type pdf)
 <use abbildungen/A2_fenster_eigenschaften.pdf>
 Package pdftex.def Info: abbildungen/A2_fenster_eigenschaften.pdf  used on inpu
-t line 590.
+t line 644.
 (pdftex.def)             Requested size: 455.24411pt x 185.28075pt.
- (tabellen/tab_fenster.tex) [13 <./abbildungen/A1_spektrum_51k.pdf> <./abbildun
-gen/A2_fenster_eigenschaften.pdf>]
-<abbildungen/A2_fenster_messung.pdf, id=363, 438.63875pt x 361.35pt>
+
+(tabellen/tab_fenster.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 669.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [15 <./abbildungen/A1_impuls.pdf>]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 674.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [16 <./abbildungen/A1_spektrum_51k.pdf> <./abbildungen/A2_fenster_eigenschafte
+n.pdf>]
+<abbildungen/A2_fenster_messung.pdf, id=474, 438.63875pt x 361.35pt>
 File: abbildungen/A2_fenster_messung.pdf Graphic file (type pdf)
 <use abbildungen/A2_fenster_messung.pdf>
 Package pdftex.def Info: abbildungen/A2_fenster_messung.pdf  used on input line
- 643.
+ 697.
 (pdftex.def)             Requested size: 455.24411pt x 375.03975pt.
 
 (tabellen/tab_fenster_messung.tex)
-<abbildungen/A2_fenster_zeit.pdf, id=364, 428.60126pt x 161.60374pt>
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 721.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [17 <./abbildungen/A2_fenster_messung.pdf>]
+<abbildungen/A2_fenster_zeit.pdf, id=506, 428.60126pt x 161.60374pt>
 File: abbildungen/A2_fenster_zeit.pdf Graphic file (type pdf)
 <use abbildungen/A2_fenster_zeit.pdf>
-Package pdftex.def Info: abbildungen/A2_fenster_zeit.pdf  used on input line 67
-0.
+Package pdftex.def Info: abbildungen/A2_fenster_zeit.pdf  used on input line 72
+4.
 (pdftex.def)             Requested size: 455.24411pt x 171.65176pt.
- [14] [15 <./abbildungen/A2_fenster_messung.pdf> <./abbildungen/A2_fenster_zeit
-.pdf>]
-<abbildungen/A3_aufloesung_sinus.pdf, id=423, 438.63875pt x 176.66pt>
+<abbildungen/A3_aufloesung_sinus.pdf, id=509, 438.63875pt x 176.66pt>
 File: abbildungen/A3_aufloesung_sinus.pdf Graphic file (type pdf)
 <use abbildungen/A3_aufloesung_sinus.pdf>
 Package pdftex.def Info: abbildungen/A3_aufloesung_sinus.pdf  used on input lin
-e 705.
+e 759.
 (pdftex.def)             Requested size: 455.24411pt x 183.35275pt.
- (tabellen/tab_aufloesung.tex)
-<abbildungen/A3_aufloesung_resonanzen.pdf, id=425, 458.71375pt x 316.18124pt>
+
+(tabellen/tab_aufloesung.tex)
+Underfull \vbox (badness 2189) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 779.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [18 <./abbildungen/A2_fenster_zeit.pdf>]
+<abbildungen/A3_aufloesung_resonanzen.pdf, id=535, 458.71375pt x 316.18124pt>
 File: abbildungen/A3_aufloesung_resonanzen.pdf Graphic file (type pdf)
 <use abbildungen/A3_aufloesung_resonanzen.pdf>
 Package pdftex.def Info: abbildungen/A3_aufloesung_resonanzen.pdf  used on inpu
-t line 741.
+t line 795.
 (pdftex.def)             Requested size: 455.24411pt x 313.8068pt.
-<abbildungen/A3_spektrogramm.pdf, id=428, 458.71375pt x 188.705pt>
+<abbildungen/A3_spektrogramm.pdf, id=538, 458.71375pt x 188.705pt>
 File: abbildungen/A3_spektrogramm.pdf Graphic file (type pdf)
 <use abbildungen/A3_spektrogramm.pdf>
-Package pdftex.def Info: abbildungen/A3_spektrogramm.pdf  used on input line 76
-1.
+Package pdftex.def Info: abbildungen/A3_spektrogramm.pdf  used on input line 81
+5.
 (pdftex.def)             Requested size: 455.24411pt x 187.28786pt.
- [16 <./abbildungen/A3_aufloesung_sinus.pdf>] [17 <./abbildungen/A3_aufloesung_
-resonanzen.pdf> <./abbildungen/A3_spektrogramm.pdf>]
-Overfull \hbox (2.06654pt too wide) in paragraph at lines 792--796
-[]\T1/lmr/bx/n/10.95 (-20) Autoleistungsspektrum $\OML/lmm/m/it/10.95 S[]$\T1/l
-mr/bx/n/10.95 (-20) : \T1/lmr/m/n/10.95 (-20) Qua-drat von $\OML/lmm/m/it/10.95
- S[]$\T1/lmr/m/n/10.95 (-20) ; die Li-ni-en-wer-te sind kon-stant (Amplitude$[]
-$),
- []
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 840.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [19 <./abbildungen/A3_aufloesung_sinus.pdf>]
+Underfull \vbox (badness 10000) has occurred while \output is active []
 
-<abbildungen/A4_sx_sxx_gxx.pdf, id=482, 458.71375pt x 486.81876pt>
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 840.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [20 <./abbildungen/A3_aufloesung_resonanzen.pdf> <./abbildungen/A3_spektrogram
+m.pdf>]
+<abbildungen/A4_sx_sxx_gxx.pdf, id=588, 458.71375pt x 486.81876pt>
 File: abbildungen/A4_sx_sxx_gxx.pdf Graphic file (type pdf)
 <use abbildungen/A4_sx_sxx_gxx.pdf>
-Package pdftex.def Info: abbildungen/A4_sx_sxx_gxx.pdf  used on input line 807.
+Package pdftex.def Info: abbildungen/A4_sx_sxx_gxx.pdf  used on input line 861.
 
 (pdftex.def)             Requested size: 455.24411pt x 483.16286pt.
+
 (tabellen/tab_spektren_df.tex)
-<abbildungen/A4_fenster_sx_gxx.pdf, id=485, 439.6425pt x 306.14375pt>
+<abbildungen/A4_fenster_sx_gxx.pdf, id=591, 439.6425pt x 306.14375pt>
 File: abbildungen/A4_fenster_sx_gxx.pdf Graphic file (type pdf)
 <use abbildungen/A4_fenster_sx_gxx.pdf>
 Package pdftex.def Info: abbildungen/A4_fenster_sx_gxx.pdf  used on input line 
-846.
+900.
 (pdftex.def)             Requested size: 455.24411pt x 317.01793pt.
- (tabellen/tab_spektren_fenster.tex) [18]
-(tabellen/tab_parseval.tex) [19 <./abbildungen/A4_sx_sxx_gxx.pdf>] [20 <./abbil
-dungen/A4_fenster_sx_gxx.pdf>]
-<abbildungen/A5_spektren_positionen.pdf, id=535, 403.5075pt x 196.735pt>
+ (tabellen/tab_spektren_fenster.tex)
+(tabellen/tab_parseval.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 948.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [21]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 949.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [22 <./abbildungen/A4_sx_sxx_gxx.pdf>]
+Underfull \vbox (badness 7486) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 976.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [23 <./abbildungen/A4_fenster_sx_gxx.pdf>]
+<abbildungen/A5_spektren_positionen.pdf, id=635, 403.5075pt x 196.735pt>
 File: abbildungen/A5_spektren_positionen.pdf Graphic file (type pdf)
 <use abbildungen/A5_spektren_positionen.pdf>
 Package pdftex.def Info: abbildungen/A5_spektren_positionen.pdf  used on input 
-line 940.
+line 994.
 (pdftex.def)             Requested size: 455.24411pt x 221.9627pt.
- (tabellen/tab_positionen.tex) [21 <./abbildungen/A5_spektren_positionen.pdf>]
-<abbildungen/A5_uebertragung.pdf, id=573, 438.63875pt x 478.78876pt>
+ (tabellen/tab_positionen.tex)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1014.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [24 <./abbildungen/A5_spektren_positionen.pdf>]
+<abbildungen/A5_uebertragung.pdf, id=671, 438.63875pt x 478.78876pt>
 File: abbildungen/A5_uebertragung.pdf Graphic file (type pdf)
 <use abbildungen/A5_uebertragung.pdf>
-Package pdftex.def Info: abbildungen/A5_uebertragung.pdf  used on input line 99
-6.
+Package pdftex.def Info: abbildungen/A5_uebertragung.pdf  used on input line 10
+50.
 (pdftex.def)             Requested size: 455.24411pt x 496.92767pt.
- (tabellen/tab_resonanzen.tex) [22]
-<abbildungen/A5_impuls.pdf, id=586, 458.71375pt x 316.18124pt>
+ (tabellen/tab_resonanzen.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1083.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [25]
+<abbildungen/A5_impuls.pdf, id=682, 458.71375pt x 316.18124pt>
 File: abbildungen/A5_impuls.pdf Graphic file (type pdf)
 <use abbildungen/A5_impuls.pdf>
-Package pdftex.def Info: abbildungen/A5_impuls.pdf  used on input line 1032.
+Package pdftex.def Info: abbildungen/A5_impuls.pdf  used on input line 1086.
 (pdftex.def)             Requested size: 455.24411pt x 313.8068pt.
- [23 <./abbildungen/A5_uebertragung.pdf>] [24 <./abbildungen/A5_impuls.pdf>] [2
-5]
-(../Auswertung_MATLAB/run_alle.m) (../Auswertung_MATLAB/lib/messkatalog.m
-[26
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1106.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
 
-] [27]) (../Auswertung_MATLAB/lib/lade_messung.m [28])
-(../Auswertung_MATLAB/lib/spektrum.m) (../Auswertung_MATLAB/lib/fenster.m
-[29]) (../Auswertung_MATLAB/A0_Zeitsignale.m [30])
-(../Auswertung_MATLAB/A1_Abtastrate.m [31] [32] [33])
-(../Auswertung_MATLAB/A2_Fensterfunktion.m [34])
-(../Auswertung_MATLAB/A3_Frequenzaufloesung.m [35])
-(../Auswertung_MATLAB/A4_Spektraldarstellung.m [36] [37])
-(../Auswertung_MATLAB/A5_Sensorposition.m [38] [39]) [40] (bericht.aux)
+[26 <./abbildungen/A5_uebertragung.pdf>]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1130.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [27 <./abbildungen/A5_impuls.pdf>]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1195.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+
+[28]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1206.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [29] (../Auswertung_MATLAB/run_alle.m)
+(../Auswertung_MATLAB/lib/messkatalog.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 37.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [30
+
+]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 116.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [31])
+(../Auswertung_MATLAB/lib/lade_messung.m) (../Auswertung_MATLAB/lib/spektrum.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 8.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+
+[32]) (../Auswertung_MATLAB/lib/fenster.m)
+(../Auswertung_MATLAB/A0_Zeitsignale.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 13.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [33])
+(../Auswertung_MATLAB/A1_Abtastrate.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 8.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [34]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 87.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [35]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 167.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [36])
+(../Auswertung_MATLAB/A2_Fensterfunktion.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 50.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [37])
+(../Auswertung_MATLAB/A3_Frequenzaufloesung.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 20.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [38])
+(../Auswertung_MATLAB/A4_Spektraldarstellung.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 9.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [39]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 88.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [40])
+(../Auswertung_MATLAB/A5_Sensorposition.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 47.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [41])
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1232.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [42] (bericht.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 38164 strings out of 467871
- 773647 string characters out of 5418376
- 2448758 words of memory out of 5000000
- 64984 multiletter control sequences out of 15000+600000
- 732736 words of font info for 274 fonts, out of 8000000 for 9000
+ 39597 strings out of 467871
+ 823103 string characters out of 5418376
+ 2624672 words of memory out of 5000000
+ 66390 multiletter control sequences out of 15000+600000
+ 726036 words of font info for 272 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,15n,112p,11212b,2617s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 108i,25n,122p,11212b,2622s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pf
 b><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pf
-b><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb
-><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb
-><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb
-><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb>
-<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><
-C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C
-:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:
-/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/
-Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr12.pfb><C:/U
-sers/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Use
-rs/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users
-/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/h
-ohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/h
-ohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/h
-ohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/ho
-hei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy8.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt8.pfb><C:/Users/hohe
-i/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.pfb><C:/Users/hohei
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on bericht.pdf (40 pages, 8116831 bytes).
+b><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb
+><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb>
+<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb>
+<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb>
+<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><
+C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C
+:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:
+/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/
+Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/U
+sers/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Use
+rs/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users
+/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/h
+ohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/hoh
+ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/hohei
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/hohei
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmro10.pfb><C:/Users/hohei
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/hoh
+ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/hoh
+ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy6.pfb><C:/Users/hohe
+i/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/hohei
+/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy9.pfb><C:/Users/hohei/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/hohei/
+AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt8.pfb><C:/Users/hohei/A
+ppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.pfb><C:/Users/hohei/Ap
+pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on bericht.pdf (42 pages, 8413675 bytes).
 PDF statistics:
- 2081 PDF objects out of 2487 (max. 8388607)
- 1117 named destinations out of 1200 (max. 500000)
- 63744 words of extra memory for PDF output out of 74296 (max. 10000000)
+ 2198 PDF objects out of 2487 (max. 8388607)
+ 1120 named destinations out of 1200 (max. 500000)
+ 59682 words of extra memory for PDF output out of 61914 (max. 10000000)
 

@@ -1,0 +1,17 @@
+\babel@toc {ngerman}{}\relax 
+\contentsline {table}{\numberline {1}{\ignorespaces Messkette laut Setup-Datei \texttt {MTP\_VTP\_Schwingungsanalyse.csv}.}}{8}{table.caption.2}%
+\contentsline {table}{\numberline {2}{\ignorespaces Übersicht der Messungen (V: Versuch). Effektivwerte ohne Gleichanteil von Kraft, Beschleunigung an der Einleitung und in der Balkenmitte.}}{9}{table.caption.5}%
+\contentsline {table}{\numberline {3}{\ignorespaces Aussortierte Messungen und Grund (automatische Prüfung).}}{9}{table.caption.6}%
+\contentsline {table}{\numberline {4}{\ignorespaces Amplituden $S_{x}$ der Harmonischen in \si {\metre \per \second \squared } (Einleitung, Flattop). --: oberhalb von $f_N$.}}{10}{table.caption.14}%
+\contentsline {table}{\numberline {5}{\ignorespaces Harmonische oberhalb von $f_N=\SI {1600}{\hertz }$ und deren Amplitude $S_{x}$ in \si {\metre \per \second \squared } an der Alias-Frequenz bei $f_s=\SI {3200}{\hertz }$.}}{12}{table.caption.17}%
+\contentsline {table}{\numberline {6}{\ignorespaces Spitzenwert und Impulsbreite (Werte $\ge \SI {50}{\percent }$ des Spitzenwerts) des Kraftimpulses bei festem Abtastraster.}}{13}{table.caption.23}%
+\contentsline {table}{\numberline {7}{\ignorespaces Unterschätzung des Spitzenwerts über alle Rasterlagen (2 Messungen, 3 Kanäle).}}{13}{table.caption.24}%
+\contentsline {table}{\numberline {8}{\ignorespaces Kennwerte der Fensterfunktionen (berechnet für $N=3200$). Der maximale Amplitudenfehler gilt für ein Signal genau zwischen zwei Linien.}}{15}{table.caption.30}%
+\contentsline {table}{\numberline {9}{\ignorespaces Gemessene Amplituden $S_{x}$ in \si {\metre \per \second \squared } bei \SI {500}{\hertz } und \SI {1500}{\hertz }. Abweichung von Fall B bezogen auf Flattop, Fall A.}}{18}{table.caption.33}%
+\contentsline {table}{\numberline {10}{\ignorespaces Parameter der Analyse (Hanning, \SI {66.7}{\percent } Überlappung). $T_\text {mess}$: Messdauer, $T$: Blockdauer.}}{19}{table.caption.38}%
+\contentsline {table}{\numberline {11}{\ignorespaces Wert der \SI {500}{\hertz }-Linie und Median des Rauschbodens (1100\ldots \SI {1400}{\hertz }) für die drei Spektraldarstellungen (Hanning).}}{21}{table.caption.46}%
+\contentsline {table}{\numberline {12}{\ignorespaces Einfluss des Fensters ($\Delta f=\SI {1}{\hertz }$): periodische Linie bei \SI {500}{\hertz } und Mittelwert des breitbandigen Signals im Bereich 200\ldots \SI {1000}{\hertz }.}}{21}{table.caption.49}%
+\contentsline {table}{\numberline {13}{\ignorespaces Effektivwert der Beschleunigung an der Einleitung in \si {\metre \per \second \squared } aus dem Zeitsignal und aus den Spektren ($\Delta f=\SI {1}{\hertz }$).}}{23}{table.caption.51}%
+\contentsline {table}{\numberline {14}{\ignorespaces Amplituden $S_{x}$ in \si {\metre \per \second \squared } der Harmonischen an beiden Sensorpositionen und deren Verhältnis $|T| = S_{x,\text {Mitte}}/S_{x,\text {Einl.}}$ (nur deutliche Linien).}}{25}{table.caption.56}%
+\contentsline {table}{\numberline {15}{\ignorespaces Maxima der Inertanz in der Balkenmitte mit Kohärenz $\gamma ^2 \ge 0{,}8$ (Inertanzen in \si {(\metre \per \second \squared )\per \newton }).}}{25}{table.caption.59}%
+\providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
