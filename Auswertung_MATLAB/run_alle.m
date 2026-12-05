@@ -10,7 +10,8 @@ function run_alle()
 %          resample, findpeaks)
 
 skripte = {'A0_Zeitsignale', 'A1_Abtastrate', 'A2_Fensterfunktion', ...
-           'A3_Frequenzaufloesung', 'A4_Spektraldarstellung', 'A5_Sensorposition'};
+           'A3_Frequenzaufloesung', 'A4_Spektraldarstellung', 'A5_Sensorposition', ...
+           'A6_Versuch4_Rauschen', 'A7_Versuch4_Aufgabenpunkte'};
 ordner = fileparts(mfilename('fullpath'));
 for i = 1:numel(skripte)
     fuehre_aus(fullfile(ordner, [skripte{i} '.m']));
