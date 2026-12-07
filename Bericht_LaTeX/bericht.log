@@ -1,47 +1,31 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.23)  4 DEC 2026 21:35
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.6.23)  7 DEC 2026 13:59
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./bericht.tex
-(bericht.tex
+**c:/Users/hohei/Documents/VTP_Schwingungsanalyse/Bericht_LaTeX/bericht.tex
+(c:/Users/hohei/Documents/VTP_Schwingungsanalyse/Bericht_LaTeX/bericht.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrartcl.cl
-s
-Document Class: scrartcl 2026/02/02 v3.49.2 KOMA-Script document class (article
-)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrkbase.st
-y
-Package: scrkbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-dependent
- basics and keyval usage)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrbase.sty
-Package: scrbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-independen
-t basics and keyval usage)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.st
-y
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrartcl.cls
+Document Class: scrartcl 2026/02/02 v3.49.2 KOMA-Script document class (article)
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrkbase.sty
+Package: scrkbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-dependent basics and keyval usage)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrbase.sty
+Package: scrbase 2026/02/02 v3.49.2 KOMA-Script package (KOMA-Script-independent basics and keyval usage)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.sty
 Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-ho
-ok.sty
-Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hook
-s)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-hook.sty
+Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hooks)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
 Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
 ))) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
 )
 Applying: [2021/05/01] Usage of raw or classic option list on input line 254.
-Already applied: [0000/00/00] Usage of raw or classic option list on input line
- 370.
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\tocbasic.st
-y
+Already applied: [0000/00/00] Usage of raw or classic option list on input line 370.
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\tocbasic.sty
 Package: tocbasic 2026/02/02 v3.49.2 KOMA-Script package (handling toc-files)
 \scr@dte@tocline@numberwidth=\skip49
 \scr@dte@tocline@numbox=\box53
@@ -55,16 +39,10 @@ Package scrartcl Info: You've used standard option `10pt'.
 (scrartcl)             If you'd like to set the option with \KOMAoptions,
 (scrartcl)             you'd have to use `fontsize=10pt' there
 (scrartcl)             instead of `10pt', too.
-Class scrartcl Info: File `scrsize10pt.clo' used to setup font sizes on input l
-ine 2489.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrsize10pt
-.clo
-File: scrsize10pt.clo 2026/02/02 v3.49.2 KOMA-Script font size class option (10
-pt)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\typearea.st
-y
+Class scrartcl Info: File `scrsize10pt.clo' used to setup font sizes on input line 2489.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrsize10pt.clo
+File: scrsize10pt.clo 2026/02/02 v3.49.2 KOMA-Script font size class option (10pt)
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\typearea.sty
 Package: typearea 2026/02/02 v3.49.2 KOMA-Script package (type area)
 \ta@bcor=\skip50
 \ta@div=\count275
@@ -149,32 +127,21 @@ Class scrartcl Info: Redefining `\numberline' on input line 6469.
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks18
 \inpenc@posthook=\toks19
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
-Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
-TeX and XeLaTeX
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count284
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
-ne 2068.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
-ne 2070.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
-e 2072.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
-e 2073.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
-on input line 2074.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
-on input line 2076.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
-on input line 2101.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2101.
 \U@D=\dimen149
 \l@unhyphenated=\language79
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read2
 \bbl@dirlevel=\count285
 Package babel Info: Configuration files are deprecated, as
@@ -185,23 +152,15 @@ Package babel Info: Configuration files are deprecated, as
 * Local config file bblopts.cfg used
 *
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
-File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
- babel
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/invalid\
-babel-ngerman.tex)
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/invalid\babel-ngerman.tex)
 Package babel Info: Importing font and identification data for ngerman
 (babel)             from babel-de.ini. Reported on input line 4320.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/babel-german\ngerman.ld
-f
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/babel-german\ngerman.ldf
 Language: ngerman 
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/babel-german\babel-germ
-an.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/babel-german\babel-german.def
 Package babel Info: Making " an active character on input line 500.
-)))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty
+))) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty
 Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
@@ -235,10 +194,9 @@ LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 (Font)                  OT1/cmr/bx/it --> OT1/lmr/bx/it on input line 37.
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count286
 )
@@ -254,29 +212,22 @@ LaTeX Info: Redefining \textls on input line 1449.
 LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
 \MT@listname@count=\count288
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
-tex.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdftex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
-
 LaTeX Info: Redefining \lsstyle on input line 944.
 LaTeX Info: Redefining \lslig on input line 944.
 \MT@outer@space=\skip65
 )
 Package microtype Info: Loading configuration file microtype.cfg.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
 File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
 \Gm@cnth=\count289
@@ -291,26 +242,21 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \Gm@layouthoffset=\dimen157
 \Gm@layoutvoffset=\dimen158
 \Gm@dimlist=\toks22
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip66
 
 For additional information on amsmath, use the `?' option.
 (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks23
 \ex@=\dimen159
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen160
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count292
@@ -360,40 +306,31 @@ LaTeX Info: Redefining \Relbar on input line 970.
 \mathdisplay@stack=\toks27
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
 LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
-)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.st
-y
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
-fg
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen168
 \Gin@req@width=\dimen169
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen170
 \lightrulewidth=\dimen171
@@ -412,11 +349,9 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count306
 \@lastruleclass=\count307
 \@thisrulewidth=\dimen182
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \col@sep=\dimen183
 \ar@mcellbox=\box58
@@ -433,23 +368,20 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \TX@delta=\dimen189
 \TX@cols=\count308
 \TX@ftn=\toks29
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count309
 \float@exts=\toks30
 \float@box=\box60
 \@float@everytoks=\toks31
 \@floatcapt=\box61
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
 Package tocbasic Info: Loading of class-dependent code for package caption3
 (tocbasic)             prevented on line 50.
 
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen190
 \captionmargin=\dimen191
@@ -463,8 +395,7 @@ Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \c@caption@flags=\count310
 \c@continuedfloat=\count311
 Package caption Info: float package is loaded.
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/siunitx\siunitx.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/siunitx\siunitx.sty
 Package: siunitx 2026-05-15 v3.5.5 A comprehensive (SI) units package
 \l__siunitx_number_uncert_offset_int=\count312
 \l__siunitx_number_exponent_fixed_int=\count313
@@ -478,22 +409,13 @@ Package: siunitx 2026-05-15 v3.5.5 A comprehensive (SI) units package
 \l__siunitx_number_group_min_int=\count321
 \l__siunitx_number_group_minimum_int=\count322
 \l__siunitx_compound_count_int=\count323
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/translations\translatio
-ns.sty
-Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages
- (CN)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
-.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
-)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
-ty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/translations\translations.sty
+Package: translations 2022/02/05 v1.12 internationalization of LaTeX2e packages (CN)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
@@ -518,12 +440,11 @@ Package pdftexcmds Info: \pdfdraftmode found.
 \l__siunitx_sexagesimal_unit_box=\box69
 ) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -546,63 +467,40 @@ Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 \lst@newlines=\count331
 \lst@lineno=\count332
 \lst@maxwidth=\dimen262
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 \c@lstnumber=\count333
 \lst@skipnumbers=\count334
 \lst@framebox=\box71
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
+
 ==> First Aid for listings.sty no longer applied!
     Expected:
         2024/09/23 1.10c (Carsten Heinz)
     but found:
         2025/11/14 1.11b (Carsten Heinz)
     so I'm assuming it got fixed.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
-sty
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
-y
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
--common.tex
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
 \pgfutil@everybye=\toks33
 \pgfutil@tempdima=\dimen263
 \pgfutil@tempdimb=\dimen264
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
--latex.def
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
 \pgfutil@abb=\box72
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
-code.tex
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
 ))
 Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
-sty
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
-sty
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
-s.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
 Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
-.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks34
 \pgfkeys@temptoks=\toks35
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
-libraryfiltered.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks36
 ))
 \pgf@x=\dimen265
@@ -625,76 +523,32 @@ libraryfiltered.code.tex
 \t@pgf@tokb=\toks38
 \t@pgf@tokc=\toks39
 \pgf@sys@id@count=\count339
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
-fg
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
 )
 Driver file for pgf: pgfsys-pdftex.def
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
-s-pdftex.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
 File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
-s-common-pdf.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
-ssoftpath.code.tex
+))) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfsyssoftpath@smallbuffer@items=\count340
 \pgfsyssoftpath@bigbuffer@items=\count341
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
-sprotocol.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-e.code.tex
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
 Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
-.tex
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
-code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
-r.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
 \pgfmath@dimen=\dimen275
 \pgfmath@count=\count342
 \pgfmath@box=\box73
 \pgfmath@toks=\toks40
 \pgfmath@stack@operand=\toks41
 \pgfmath@stack@operation=\toks42
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.basic.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.trigonometric.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.random.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.comparison.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.base.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.round.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.misc.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
-ions.integerarithmetics.code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
-code.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
-.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count343
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
-tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-epoints.code.tex
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@picminx=\dimen276
 \pgf@picmaxx=\dimen277
@@ -710,130 +564,75 @@ File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@yy=\dimen287
 \pgf@zx=\dimen288
 \pgf@zy=\dimen289
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-epathconstruct.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@path@lastx=\dimen290
 \pgf@path@lasty=\dimen291
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-epathusage.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@shorten@end@additional=\dimen292
 \pgf@shorten@start@additional=\dimen293
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-escopes.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfpic=\box74
 \pgf@hbox=\box75
 \pgf@layerbox@main=\box76
 \pgf@picture@serial@count=\count344
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-egraphicstate.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgflinewidth=\dimen294
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-etransformations.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@pt@x=\dimen295
 \pgf@pt@y=\dimen296
 \pgf@pt@temp=\dimen297
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-equick.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-eobjects.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
 File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-epathprocessing.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-earrows.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowsep=\dimen298
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-eshade.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@max=\dimen299
 \pgf@sys@shading@range@num=\count345
 \pgf@shadingcount=\count346
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-eimage.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-eexternal.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfexternal@startupbox=\box77
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-elayers.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-etransparency.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
 File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-epatterns.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
 File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
-erdf.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
 File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
-shapes.code.tex
+))) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfnodeparttextbox=\box78
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
-plot.code.tex
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
-mp-version-0-65.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@nodesepstart=\dimen300
 \pgf@nodesepend=\dimen301
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
-mp-version-1-18.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
 Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
-y
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
-ty
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
-.code.tex))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
-.tex))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
-code.tex
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 \pgffor@iter=\dimen302
 \pgffor@skip=\dimen303
 \pgffor@stack=\toks43
 \pgffor@toks=\toks44
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
-z\tikz.code.tex
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
 Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
-aryplothandlers.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@plot@mark@count=\count347
 \pgfplotmarksize=\dimen304
@@ -854,85 +653,57 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \tikznumberofchildren=\count349
 \tikznumberofcurrentchild=\count350
 \tikz@fig@count=\count351
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
-matrix.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfmatrixcurrentrow=\count352
 \pgfmatrixcurrentcolumn=\count353
 \pgf@matrix@numberofcolumns=\count354
 )
 \tikz@expandcount=\count355
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
-z/libraries\tikzlibrarytopaths.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
-z/libraries\tikzlibrarypatterns.code.tex
+))) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypatterns.code.tex
 File: tikzlibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
-arypatterns.code.tex
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibrarypatterns.code.tex
 File: pgflibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
-aryarrows.meta.code.tex
+)) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryarrows.meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowinset=\dimen313
 \pgfarrowlength=\dimen314
 \pgfarrowwidth=\dimen315
 \pgfarrowlinewidth=\dimen316
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlayer-sc
-rpage.sty
-Package: scrlayer-scrpage 2026/02/02 v3.49.2 KOMA-Script package (end user inte
-rface for scrlayer)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlayer.st
-y
-Package: scrlayer 2026/02/02 v3.49.2 KOMA-Script package (defining layers and p
-age styles)
-Package scrlayer Info: patching LaTeX kernel macro \pagestyle on input line 217
-9.
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/placeins\placeins.sty
+Package: placeins 2005/04/18  v 2.2
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlayer-scrpage.sty
+Package: scrlayer-scrpage 2026/02/02 v3.49.2 KOMA-Script package (end user interface for scrlayer)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlayer.sty
+Package: scrlayer 2026/02/02 v3.49.2 KOMA-Script package (defining layers and page styles)
+Package scrlayer Info: patching LaTeX kernel macro \pagestyle on input line 2179.
 )
 Package scrlayer-scrpage Info: Makeing stand-alone element `pagehead' from
 (scrlayer-scrpage)             alias to `pageheadfoot' on input line 1106.
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
-keys.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
-ty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.sty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 ) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 ) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
-lestring.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitlestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count356
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
-ty
-Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
-)
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.sty
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO)
 )
 \@linkdim=\dimen317
 \Hy@linkcounter=\count357
@@ -958,21 +729,16 @@ Package hyperref Info: Backreferencing OFF on input line 4215.
 Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
 Package hyperref Info: Bookmarks ON on input line 4462.
 \c@Hy@tempcnt=\count360
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip18
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
 \XeTeXLinkMargin=\dimen318
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
-.sty
-Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
-)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO)
 ))
 \Fld@menulength=\count361
 \Field@Width=\dimen319
@@ -989,28 +755,21 @@ Package hyperref Info: PDF/A mode OFF on input line 6108.
 \c@Hfootnote=\count364
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
 \Fld@listcount=\count365
 \c@bookmark@seq@number=\count366
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
-echeck.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfilecheck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
-ounter.sty
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquecounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
-Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
-84.
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 284.
 )
 \Hy@SectionHShift=\skip71
 )
-Package hyperref Info: Option `colorlinks' set `true' on input line 36.
- (tabellen/wert_abtastrate.tex) (tabellen/wert_kraft.tex)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
+Package hyperref Info: Option `colorlinks' set `true' on input line 38.
+ (tabellen/wert_abtastrate.tex) (tabellen/wert_kraft.tex) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 )
 Class scrartcl Info: loading recommended package `bookmark'.
@@ -1020,56 +779,50 @@ Class scrartcl Info: loading recommended package `bookmark'.
 (scrartcl)           `bookmarkpackage=false' before \begin{document} and
 (scrartcl)           you can avoid this message adding:
 (scrartcl)             \usepackage{bookmark}
-(scrartcl)           before \begin{document} on input line 67.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
+(scrartcl)           before \begin{document} on input line 72.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bookmark.sty
 Package: bookmark 2026-05-21 v1.32 PDF bookmarks (HO)
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
-tex.def
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count367
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/bookmark\bkm-pdftex.def
 File: bkm-pdftex.def 2026-05-21 v1.32 bookmark driver for pdfTeX (HO)
 \BKM@id=\count368
 ))
-LaTeX Font Info:    Trying to load font information for T1+lmr on input line 67
-.
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 72.
  (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
 File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-(bericht.aux
+) (bericht.aux
 Package babel Info: 'ngerman' activates 'german' shorthands.
 (babel)             Reported on input line 10.
 )
 \openout1 = `bericht.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 67.
-LaTeX Font Info:    ... okay on input line 67.
-LaTeX Info: Redefining \microtypecontext on input line 67.
-Package microtype Info: Applying patch `item' on input line 67.
-Package microtype Info: Applying patch `toc' on input line 67.
-Package microtype Info: Applying patch `eqnum' on input line 67.
-Package microtype Info: Applying patch `footnote' on input line 67.
-Package microtype Info: Applying patch `verbatim' on input line 67.
-LaTeX Info: Redefining \microtypesetup on input line 67.
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 72.
+LaTeX Font Info:    ... okay on input line 72.
+LaTeX Info: Redefining \microtypecontext on input line 72.
+Package microtype Info: Applying patch `item' on input line 72.
+Package microtype Info: Applying patch `toc' on input line 72.
+Package microtype Info: Applying patch `eqnum' on input line 72.
+Package microtype Info: Applying patch `footnote' on input line 72.
+Package microtype Info: Applying patch `verbatim' on input line 72.
+LaTeX Info: Redefining \microtypesetup on input line 72.
 Package microtype Info: Generating PDF output.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
@@ -1080,10 +833,8 @@ Package microtype Info: Patching command `\showhyphens'.
 Package microtype Info: No adjustment of tracking.
 Package microtype Info: No adjustment of interword spacing.
 Package microtype Info: No adjustment of character kerning.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
-File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman 
-(RS)
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-cmr.cfg
+File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman (RS)
 )
 *geometry* driver: auto-detecting
 *geometry* detected driver: pdftex
@@ -1119,9 +870,7 @@ File: mt-cmr.cfg 2013/05/19 v2.2 microtype config. file: Computer Modern Roman
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
-ii
+(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count369
 \scratchdimen=\dimen321
@@ -1134,106 +883,78 @@ ii
 \MPnumerator=\count373
 \makeMPintoPDFobject=\count374
 \everyMPtoPDFconversion=\toks46
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
-ase.sty
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
-85.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
-fg
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 Package caption Info: Begin \AtBeginDocument code.
 Package caption Info: hyperref package is loaded.
 Package caption Info: listings package is loaded.
 Package caption Info: End \AtBeginDocument code.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\tran
-slations-basic-dictionary-german.trsl
-File: translations-basic-dictionary-german.trsl (german translation file `trans
-lations-basic-dictionary')
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/translations/dicts\translations-basic-dictionary-german.trsl
+File: translations-basic-dictionary-german.trsl (german translation file `translations-basic-dictionary')
 )
-Package translations Info: loading dictionary `translations-basic-dictionary' f
-or `german'. on input line 67.
+Package translations Info: loading dictionary `translations-basic-dictionary' for `german'. on input line 72.
 \c@lstlisting=\count375
-Package tocbasic Info: setting babel extension for `lol' on input line 67.
+Package tocbasic Info: setting babel extension for `lol' on input line 72.
 \scr@dte@lstlisting@maxnumwidth=\skip72
-Package hyperref Info: Link coloring ON on input line 67.
+Package hyperref Info: Link coloring ON on input line 72.
 <abbildungen/Logo_HM.png, id=6, 1003.75pt x 463.23062pt>
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 71.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 76.
 (pdftex.def)             Requested size: 136.57462pt x 63.02821pt.
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 8
-5.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 90.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 8
-5.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 90.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-85.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 90.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-85.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 90.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 85.
+(Font)              <10> on input line 90.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 85.
+(Font)              <7> on input line 90.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 85.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 85.
-
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+(Font)              <5> on input line 90.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 90.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 85.
-
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+LaTeX Font Info:    Trying to load font information for U+msb on input line 90.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+) (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
 <Unterschriften/UnterschriftHoheisel.pdf, id=8, 845.04686pt x 597.50786pt>
 File: Unterschriften/UnterschriftHoheisel.pdf Graphic file (type pdf)
 <use Unterschriften/UnterschriftHoheisel.pdf>
-Package pdftex.def Info: Unterschriften/UnterschriftHoheisel.pdf  used on input
- line 93.
+Package pdftex.def Info: Unterschriften/UnterschriftHoheisel.pdf  used on input line 98.
 (pdftex.def)             Requested size: 56.9055pt x 40.2343pt.
 
-Overfull \hbox (1.63033pt too wide) in paragraph at lines 85--100
+Overfull \hbox (1.63033pt too wide) in paragraph at lines 90--105
  [][] 
  []
 
 [1
 
-{C:/Users/hohei/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/hohe
-i/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc} <./abbildungen/Lo
-go_HM.png> <./Unterschriften/UnterschriftHoheisel.pdf>]
-LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
-13.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
+{C:/Users/hohei/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc} <./abbildungen/Logo_HM.png> <./Unterschriften/UnterschriftHoheisel.pdf>]
+LaTeX Font Info:    Trying to load font information for T1+lmss on input line 118.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 Package microtype Info: Loading generic protrusion settings for font family
@@ -1242,7 +963,7 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             See the microtype manual for details.
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 135.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 141.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
 
 
@@ -1253,24 +974,16 @@ Package scrlayer-scrpage Warning: \headheight to low.
 (scrlayer-scrpage)                processing, but you should do this yourself,
 (scrlayer-scrpage)                e.g., setting geometry's option
 (scrlayer-scrpage)                `head=26.76291pt'.
-(scrlayer-scrpage)                I'll also decrease \topmargin on input line 1
-35.
+(scrlayer-scrpage)                I'll also decrease \topmargin on input line 141.
 
 
 Overfull \vbox (11.76291pt too high) has occurred while \output is active []
 
-
-[2{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C
-:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C
-:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}]
-Package tocbasic Info: character protrusion at lof deactivated on input line 13
-6.
-
-(bericht.lof
-LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 3
-.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
+ [2{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-rm.enc}{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathsy.enc}]
+Package tocbasic Info: character protrusion at lof deactivated on input line 142.
+ (bericht.lof
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 3.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmtt.fd
 File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 Package microtype Info: Loading generic protrusion settings for font family
@@ -1283,461 +996,490 @@ Package microtype Info: Loading generic protrusion settings for font family
 
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 137.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 143.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
 Package babel Info: 'ngerman' activates 'german' shorthands.
-(babel)             Reported on input line 137.
+(babel)             Reported on input line 143.
  [3
 
 ]
-Package tocbasic Info: character protrusion at lot deactivated on input line 13
-8.
-
-(bericht.lot)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 143.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [4]
+Package tocbasic Info: character protrusion at lot deactivated on input line 144.
+ (bericht.lot)
 \tf@lot=\write5
 \openout5 = `bericht.lot'.
 
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 139.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 145.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [4
+ [5
 
 ]
-Package tocbasic Info: character protrusion at toc deactivated on input line 14
-0.
+Package tocbasic Info: character protrusion at toc deactivated on input line 146.
  (bericht.toc)
 \tf@toc=\write6
 \openout6 = `bericht.toc'.
 
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 141.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [5
-
-]
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 210.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 147.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
  [6
 
-{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}
 ]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 281.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 216.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [7]
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <9> on input line 291.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 291.
+ [7
 
-Overfull \hbox (15.12344pt too wide) in paragraph at lines 349--362
-[] \T1/lmss/bx/n/10 (-20) Plau-si-bi-li-täts-prü-fung.[][] \T1/lmr/m/n/10 (-20)
- Vor der Aus-wer-tung wer-den al-le Mes-sun-gen au-to-ma-tisch ge-prüft (\T1/lm
-tt/m/n/10 lib/messkatalog.m\T1/lmr/m/n/10 (-20) ,
+{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathex.enc}]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 287.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [8]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <9> on input line 297.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <6> on input line 297.
+
+Overfull \hbox (15.12344pt too wide) in paragraph at lines 357--370
+[] \T1/lmss/bx/n/10 (-20) Plau-si-bi-li-täts-prü-fung.[][] \T1/lmr/m/n/10 (-20) Vor der Aus-wer-tung wer-den al-le Mes-sun-gen au-to-ma-tisch ge-prüft (\T1/lmtt/m/n/10 lib/messkatalog.m\T1/lmr/m/n/10 (-20) ,
  []
 
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 362.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 370.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
-[8] (tabellen/tab_messungen.tex) (tabellen/tab_messungen.tex)
-(tabellen/tab_messungen.tex) (tabellen/tab_ungueltig.tex)
-(tabellen/tab_ungueltig.tex) (tabellen/tab_ungueltig.tex)
-<abbildungen/A0_zeit_500Hz.pdf, id=242, 436.63126pt x 275.0275pt>
+[9] (tabellen/tab_messungen.tex) (tabellen/tab_messungen.tex) (tabellen/tab_messungen.tex)
+<abbildungen/A0_zeit_500Hz.pdf, id=308, 436.63126pt x 275.0275pt>
 File: abbildungen/A0_zeit_500Hz.pdf Graphic file (type pdf)
 <use abbildungen/A0_zeit_500Hz.pdf>
-Package pdftex.def Info: abbildungen/A0_zeit_500Hz.pdf  used on input line 410.
-
-(pdftex.def)             Requested size: 455.24411pt x 286.75204pt.
-<abbildungen/A0_zeit_impuls.pdf, id=243, 431.6125pt x 275.0275pt>
+Package pdftex.def Info: abbildungen/A0_zeit_500Hz.pdf  used on input line 417.
+(pdftex.def)             Requested size: 386.96027pt x 243.74135pt.
+<abbildungen/A0_zeit_impuls.pdf, id=309, 431.6125pt x 275.0275pt>
 File: abbildungen/A0_zeit_impuls.pdf Graphic file (type pdf)
 <use abbildungen/A0_zeit_impuls.pdf>
-Package pdftex.def Info: abbildungen/A0_zeit_impuls.pdf  used on input line 419
-.
-(pdftex.def)             Requested size: 455.24411pt x 290.09673pt.
-<abbildungen/A0_zeit_rauschen.pdf, id=244, 458.71375pt x 288.07625pt>
-File: abbildungen/A0_zeit_rauschen.pdf Graphic file (type pdf)
-<use abbildungen/A0_zeit_rauschen.pdf>
-Package pdftex.def Info: abbildungen/A0_zeit_rauschen.pdf  used on input line 4
-27.
-(pdftex.def)             Requested size: 455.24411pt x 285.91284pt.
+Package pdftex.def Info: abbildungen/A0_zeit_impuls.pdf  used on input line 426.
+(pdftex.def)             Requested size: 386.96027pt x 246.58243pt.
+<abbildungen/V4_zeit_statistik.pdf, id=312, 458.71375pt x 373.395pt>
+File: abbildungen/V4_zeit_statistik.pdf Graphic file (type pdf)
+<use abbildungen/V4_zeit_statistik.pdf>
+Package pdftex.def Info: abbildungen/V4_zeit_statistik.pdf  used on input line 451.
+(pdftex.def)             Requested size: 455.24411pt x 370.5909pt.
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 458.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 457.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [9]
-<abbildungen/A1_spektren_fs.pdf, id=261, 458.71375pt x 373.395pt>
+ [10]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 457.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [11 <./abbildungen/A0_zeit_500Hz.pdf> <./abbildungen/A0_zeit_impuls.pdf>]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 457.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [12 <./abbildungen/V4_zeit_statistik.pdf>] (tabellen/tab_V4_statistik.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 484.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [13]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\leavevmode@ifvmode' on input line 518.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern 1.66702pt
+(hyperref)                removed on input line 518.
+
+<abbildungen/A1_spektren_fs.pdf, id=400, 458.71375pt x 373.395pt>
 File: abbildungen/A1_spektren_fs.pdf Graphic file (type pdf)
 <use abbildungen/A1_spektren_fs.pdf>
-Package pdftex.def Info: abbildungen/A1_spektren_fs.pdf  used on input line 461
-.
+Package pdftex.def Info: abbildungen/A1_spektren_fs.pdf  used on input line 533.
 (pdftex.def)             Requested size: 455.24411pt x 370.5909pt.
-
 (tabellen/tab_harmonische.tex)
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 489.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 574.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [10 <./abbildungen/A0_zeit_500Hz.pdf>]
-<abbildungen/A1_aliasing.pdf, id=288, 439.6425pt x 362.35374pt>
+ [14
+
+]
+<abbildungen/A1_aliasing.pdf, id=409, 439.6425pt x 362.35374pt>
 File: abbildungen/A1_aliasing.pdf Graphic file (type pdf)
 <use abbildungen/A1_aliasing.pdf>
-Package pdftex.def Info: abbildungen/A1_aliasing.pdf  used on input line 504.
+Package pdftex.def Info: abbildungen/A1_aliasing.pdf  used on input line 577.
 (pdftex.def)             Requested size: 455.24411pt x 375.22452pt.
-
-(tabellen/tab_aliasing.tex)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
+ (tabellen/tab_aliasing.tex)
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 527.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 599.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [11 <./abbildungen/A0_zeit_impuls.pdf>]
-<abbildungen/A1_aliasing_zeit.pdf, id=313, 435.6275pt x 143.53625pt>
+ [15 <./abbildungen/A1_spektren_fs.pdf>]
+<abbildungen/A1_aliasing_zeit.pdf, id=421, 435.6275pt x 143.53625pt>
 File: abbildungen/A1_aliasing_zeit.pdf Graphic file (type pdf)
 <use abbildungen/A1_aliasing_zeit.pdf>
-Package pdftex.def Info: abbildungen/A1_aliasing_zeit.pdf  used on input line 5
-38.
+Package pdftex.def Info: abbildungen/A1_aliasing_zeit.pdf  used on input line 610.
 (pdftex.def)             Requested size: 455.24411pt x 149.99911pt.
-<abbildungen/A1_impuls.pdf, id=317, 412.54124pt x 208.78pt>
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 614.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [16 <./abbildungen/A1_aliasing.pdf>]
+<abbildungen/A1_impuls.pdf, id=455, 412.54124pt x 208.78pt>
 File: abbildungen/A1_impuls.pdf Graphic file (type pdf)
 <use abbildungen/A1_impuls.pdf>
-Package pdftex.def Info: abbildungen/A1_impuls.pdf  used on input line 559.
+Package pdftex.def Info: abbildungen/A1_impuls.pdf  used on input line 637.
 (pdftex.def)             Requested size: 455.24411pt x 230.39458pt.
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 563.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [12 <./abbildungen/A0_zeit_rauschen.pdf>]
-LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 5
-76.
-
-(C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
+LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 656.
+ (C:\Users\hohei\AppData\Local\Programs\MiKTeX\tex/latex/lm\ts1lmr.fd
 File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
-)
-(tabellen/tab_impuls.tex)
-Underfull \hbox (badness 1158) in paragraph at lines 585--585
-[][]|\T1/lmr/m/n/9 (+20) Un-ter-schät-zung des Spit-zen-werts
- []
-
-(tabellen/tab_impuls_streuung.tex)
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 608.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [13{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc
-} <./abbildungen/A1_spektren_fs.pdf>]
-Underfull \vbox (badness 1953) has occurred while \output is active []
-
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 608.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [14 <./abbildungen/A1_aliasing.pdf> <./abbildungen/A1_aliasing_zeit.pdf>]
-<abbildungen/A1_spektrum_51k.pdf, id=386, 439.6425pt x 308.15125pt>
+) (tabellen/tab_impuls.tex)
+<abbildungen/A1_spektrum_51k.pdf, id=460, 439.6425pt x 308.15125pt>
 File: abbildungen/A1_spektrum_51k.pdf Graphic file (type pdf)
 <use abbildungen/A1_spektrum_51k.pdf>
-Package pdftex.def Info: abbildungen/A1_spektrum_51k.pdf  used on input line 61
-1.
+Package pdftex.def Info: abbildungen/A1_spektrum_51k.pdf  used on input line 673.
 (pdftex.def)             Requested size: 455.24411pt x 319.09674pt.
-<abbildungen/A2_fenster_eigenschaften.pdf, id=389, 431.6125pt x 175.65625pt>
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 683.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [17{C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ts1.enc} <./abbildungen/A1_aliasing_zeit.pdf>]
+<abbildungen/V4_abtastrate.pdf, id=481, 458.71375pt x 373.395pt>
+File: abbildungen/V4_abtastrate.pdf Graphic file (type pdf)
+<use abbildungen/V4_abtastrate.pdf>
+Package pdftex.def Info: abbildungen/V4_abtastrate.pdf  used on input line 705.
+(pdftex.def)             Requested size: 355.08984pt x 289.05907pt.
+ (tabellen/tab_V4_abtastrate.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 739.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [18 <./abbildungen/A1_impuls.pdf>]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 740.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [19 <./abbildungen/A1_spektrum_51k.pdf>]
+<abbildungen/A2_fenster_eigenschaften.pdf, id=541, 431.6125pt x 175.65625pt>
 File: abbildungen/A2_fenster_eigenschaften.pdf Graphic file (type pdf)
 <use abbildungen/A2_fenster_eigenschaften.pdf>
-Package pdftex.def Info: abbildungen/A2_fenster_eigenschaften.pdf  used on inpu
-t line 644.
+Package pdftex.def Info: abbildungen/A2_fenster_eigenschaften.pdf  used on input line 772.
 (pdftex.def)             Requested size: 455.24411pt x 185.28075pt.
+ (tabellen/tab_fenster.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 792.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [20 <./abbildungen/V4_abtastrate.pdf>]
 
-(tabellen/tab_fenster.tex)
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 669.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [15 <./abbildungen/A1_impuls.pdf>]
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 674.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [16 <./abbildungen/A1_spektrum_51k.pdf> <./abbildungen/A2_fenster_eigenschafte
-n.pdf>]
-<abbildungen/A2_fenster_messung.pdf, id=474, 438.63875pt x 361.35pt>
-File: abbildungen/A2_fenster_messung.pdf Graphic file (type pdf)
-<use abbildungen/A2_fenster_messung.pdf>
-Package pdftex.def Info: abbildungen/A2_fenster_messung.pdf  used on input line
- 697.
-(pdftex.def)             Requested size: 455.24411pt x 375.03975pt.
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\leavevmode@ifvmode' on input line 797.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern 1.66702pt
+(hyperref)                removed on input line 797.
 
 (tabellen/tab_fenster_messung.tex)
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 721.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 836.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [17 <./abbildungen/A2_fenster_messung.pdf>]
-<abbildungen/A2_fenster_zeit.pdf, id=506, 428.60126pt x 161.60374pt>
+ [21 <./abbildungen/A2_fenster_eigenschaften.pdf>]
+<abbildungen/A2_fenster_messung.pdf, id=584, 438.63875pt x 361.35pt>
+File: abbildungen/A2_fenster_messung.pdf Graphic file (type pdf)
+<use abbildungen/A2_fenster_messung.pdf>
+Package pdftex.def Info: abbildungen/A2_fenster_messung.pdf  used on input line 839.
+(pdftex.def)             Requested size: 386.96027pt x 318.78296pt.
+<abbildungen/A2_fenster_zeit.pdf, id=587, 428.60126pt x 161.60374pt>
 File: abbildungen/A2_fenster_zeit.pdf Graphic file (type pdf)
 <use abbildungen/A2_fenster_zeit.pdf>
-Package pdftex.def Info: abbildungen/A2_fenster_zeit.pdf  used on input line 72
-4.
+Package pdftex.def Info: abbildungen/A2_fenster_zeit.pdf  used on input line 854.
 (pdftex.def)             Requested size: 455.24411pt x 171.65176pt.
-<abbildungen/A3_aufloesung_sinus.pdf, id=509, 438.63875pt x 176.66pt>
-File: abbildungen/A3_aufloesung_sinus.pdf Graphic file (type pdf)
-<use abbildungen/A3_aufloesung_sinus.pdf>
-Package pdftex.def Info: abbildungen/A3_aufloesung_sinus.pdf  used on input lin
-e 759.
-(pdftex.def)             Requested size: 455.24411pt x 183.35275pt.
-
-(tabellen/tab_aufloesung.tex)
-Underfull \vbox (badness 2189) has occurred while \output is active []
-
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 779.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 860.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [18 <./abbildungen/A2_fenster_zeit.pdf>]
-<abbildungen/A3_aufloesung_resonanzen.pdf, id=535, 458.71375pt x 316.18124pt>
+ [22 <./abbildungen/A2_fenster_messung.pdf>]
+<abbildungen/V4_fenster.pdf, id=620, 432.61626pt x 179.67125pt>
+File: abbildungen/V4_fenster.pdf Graphic file (type pdf)
+<use abbildungen/V4_fenster.pdf>
+Package pdftex.def Info: abbildungen/V4_fenster.pdf  used on input line 882.
+(pdftex.def)             Requested size: 455.24411pt x 189.07707pt.
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 901.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [23 <./abbildungen/A2_fenster_zeit.pdf> <./abbildungen/V4_fenster.pdf>]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\leavevmode@ifvmode' on input line 906.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern 1.66702pt
+(hyperref)                removed on input line 906.
+
+<abbildungen/A3_aufloesung_sinus.pdf, id=663, 438.63875pt x 176.66pt>
+File: abbildungen/A3_aufloesung_sinus.pdf Graphic file (type pdf)
+<use abbildungen/A3_aufloesung_sinus.pdf>
+Package pdftex.def Info: abbildungen/A3_aufloesung_sinus.pdf  used on input line 919.
+(pdftex.def)             Requested size: 455.24411pt x 183.35275pt.
+(tabellen/tab_aufloesung.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 951.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [24 <./abbildungen/A3_aufloesung_sinus.pdf>]
+<abbildungen/A3_aufloesung_resonanzen.pdf, id=695, 458.71375pt x 316.18124pt>
 File: abbildungen/A3_aufloesung_resonanzen.pdf Graphic file (type pdf)
 <use abbildungen/A3_aufloesung_resonanzen.pdf>
-Package pdftex.def Info: abbildungen/A3_aufloesung_resonanzen.pdf  used on inpu
-t line 795.
-(pdftex.def)             Requested size: 455.24411pt x 313.8068pt.
-<abbildungen/A3_spektrogramm.pdf, id=538, 458.71375pt x 188.705pt>
+Package pdftex.def Info: abbildungen/A3_aufloesung_resonanzen.pdf  used on input line 966.
+(pdftex.def)             Requested size: 386.96027pt x 266.73384pt.
+<abbildungen/A3_spektrogramm.pdf, id=698, 458.71375pt x 188.705pt>
 File: abbildungen/A3_spektrogramm.pdf Graphic file (type pdf)
 <use abbildungen/A3_spektrogramm.pdf>
-Package pdftex.def Info: abbildungen/A3_spektrogramm.pdf  used on input line 81
-5.
+Package pdftex.def Info: abbildungen/A3_spektrogramm.pdf  used on input line 990.
 (pdftex.def)             Requested size: 455.24411pt x 187.28786pt.
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 840.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 997.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [19 <./abbildungen/A3_aufloesung_sinus.pdf>]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 840.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [20 <./abbildungen/A3_aufloesung_resonanzen.pdf> <./abbildungen/A3_spektrogram
-m.pdf>]
-<abbildungen/A4_sx_sxx_gxx.pdf, id=588, 458.71375pt x 486.81876pt>
+ [25 <./abbildungen/A3_aufloesung_resonanzen.pdf>]
+<abbildungen/A4_sx_sxx_gxx.pdf, id=711, 458.71375pt x 486.81876pt>
 File: abbildungen/A4_sx_sxx_gxx.pdf Graphic file (type pdf)
 <use abbildungen/A4_sx_sxx_gxx.pdf>
-Package pdftex.def Info: abbildungen/A4_sx_sxx_gxx.pdf  used on input line 861.
-
+Package pdftex.def Info: abbildungen/A4_sx_sxx_gxx.pdf  used on input line 1022.
 (pdftex.def)             Requested size: 455.24411pt x 483.16286pt.
-
-(tabellen/tab_spektren_df.tex)
-<abbildungen/A4_fenster_sx_gxx.pdf, id=591, 439.6425pt x 306.14375pt>
+ (tabellen/tab_spektren_df.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1065.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [26 <./abbildungen/A3_spektrogramm.pdf>]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1068.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [27 <./abbildungen/A4_sx_sxx_gxx.pdf>]
+<abbildungen/A4_fenster_sx_gxx.pdf, id=734, 439.6425pt x 306.14375pt>
 File: abbildungen/A4_fenster_sx_gxx.pdf Graphic file (type pdf)
 <use abbildungen/A4_fenster_sx_gxx.pdf>
-Package pdftex.def Info: abbildungen/A4_fenster_sx_gxx.pdf  used on input line 
-900.
-(pdftex.def)             Requested size: 455.24411pt x 317.01793pt.
- (tabellen/tab_spektren_fenster.tex)
-(tabellen/tab_parseval.tex)
+Package pdftex.def Info: abbildungen/A4_fenster_sx_gxx.pdf  used on input line 1080.
+(pdftex.def)             Requested size: 409.71692pt x 285.31334pt.
+ (tabellen/tab_spektren_fenster.tex) (tabellen/tab_parseval.tex)
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 948.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1128.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [21]
-Underfull \vbox (badness 10000) has occurred while \output is active []
+ [28 <./abbildungen/A4_fenster_sx_gxx.pdf>]
+<abbildungen/V4_sx_sxx_gxx.pdf, id=762, 458.71375pt x 458.71375pt>
+File: abbildungen/V4_sx_sxx_gxx.pdf Graphic file (type pdf)
+<use abbildungen/V4_sx_sxx_gxx.pdf>
+Package pdftex.def Info: abbildungen/V4_sx_sxx_gxx.pdf  used on input line 1147.
+(pdftex.def)             Requested size: 386.96027pt x 386.97578pt.
+ (tabellen/tab_V4_baender.tex)
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1182.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [29]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1213.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [30 <./abbildungen/V4_sx_sxx_gxx.pdf>]
 
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 949.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [22 <./abbildungen/A4_sx_sxx_gxx.pdf>]
-Underfull \vbox (badness 7486) has occurred while \output is active []
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\leavevmode@ifvmode' on input line 1214.
 
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 976.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [23 <./abbildungen/A4_fenster_sx_gxx.pdf>]
-<abbildungen/A5_spektren_positionen.pdf, id=635, 403.5075pt x 196.735pt>
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern 1.66702pt
+(hyperref)                removed on input line 1214.
+
+<abbildungen/A5_spektren_positionen.pdf, id=783, 403.5075pt x 196.735pt>
 File: abbildungen/A5_spektren_positionen.pdf Graphic file (type pdf)
 <use abbildungen/A5_spektren_positionen.pdf>
-Package pdftex.def Info: abbildungen/A5_spektren_positionen.pdf  used on input 
-line 994.
+Package pdftex.def Info: abbildungen/A5_spektren_positionen.pdf  used on input line 1234.
 (pdftex.def)             Requested size: 455.24411pt x 221.9627pt.
- (tabellen/tab_positionen.tex)
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
+(tabellen/tab_positionen.tex)
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1014.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1254.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [24 <./abbildungen/A5_spektren_positionen.pdf>]
-<abbildungen/A5_uebertragung.pdf, id=671, 438.63875pt x 478.78876pt>
-File: abbildungen/A5_uebertragung.pdf Graphic file (type pdf)
-<use abbildungen/A5_uebertragung.pdf>
-Package pdftex.def Info: abbildungen/A5_uebertragung.pdf  used on input line 10
-50.
-(pdftex.def)             Requested size: 455.24411pt x 496.92767pt.
- (tabellen/tab_resonanzen.tex)
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1083.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [25]
-<abbildungen/A5_impuls.pdf, id=682, 458.71375pt x 316.18124pt>
+ [31 <./abbildungen/A5_spektren_positionen.pdf>]
+<abbildungen/A5_impuls.pdf, id=817, 458.71375pt x 316.18124pt>
 File: abbildungen/A5_impuls.pdf Graphic file (type pdf)
 <use abbildungen/A5_impuls.pdf>
-Package pdftex.def Info: abbildungen/A5_impuls.pdf  used on input line 1086.
+Package pdftex.def Info: abbildungen/A5_impuls.pdf  used on input line 1272.
 (pdftex.def)             Requested size: 455.24411pt x 313.8068pt.
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1106.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1279.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
-
-[26 <./abbildungen/A5_uebertragung.pdf>]
+ [32]
+<abbildungen/V4_positionen.pdf, id=824, 439.6425pt x 306.14375pt>
+File: abbildungen/V4_positionen.pdf Graphic file (type pdf)
+<use abbildungen/V4_positionen.pdf>
+Package pdftex.def Info: abbildungen/V4_positionen.pdf  used on input line 1297.
+(pdftex.def)             Requested size: 386.96027pt x 269.46805pt.
+<abbildungen/A5_uebertragung.pdf, id=829, 438.63875pt x 478.78876pt>
+File: abbildungen/A5_uebertragung.pdf Graphic file (type pdf)
+<use abbildungen/A5_uebertragung.pdf>
+Package pdftex.def Info: abbildungen/A5_uebertragung.pdf  used on input line 1317.
+(pdftex.def)             Requested size: 455.24411pt x 496.92767pt.
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1130.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1326.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [27 <./abbildungen/A5_impuls.pdf>]
+ [33 <./abbildungen/A5_impuls.pdf>]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1195.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1326.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
-
-[28]
+ [34 <./abbildungen/V4_positionen.pdf>]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1206.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1326.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [29] (../Auswertung_MATLAB/run_alle.m)
-(../Auswertung_MATLAB/lib/messkatalog.m
+ [35 <./abbildungen/A5_uebertragung.pdf>]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 37.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1382.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [30
+ [36
 
 ]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 116.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1438.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [31])
-(../Auswertung_MATLAB/lib/lade_messung.m) (../Auswertung_MATLAB/lib/spektrum.m
+ [37
+
+]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1451.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [38
+
+] (../Auswertung_MATLAB/run_alle.m) (../Auswertung_MATLAB/lib/messkatalog.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 32.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [39
+
+]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 111.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [40]) (../Auswertung_MATLAB/lib/lade_messung.m) (../Auswertung_MATLAB/lib/spektrum.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 3.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [41]) (../Auswertung_MATLAB/lib/fenster.m) (../Auswertung_MATLAB/A0_Zeitsignale.m
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
 Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 8.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
-
-[32]) (../Auswertung_MATLAB/lib/fenster.m)
-(../Auswertung_MATLAB/A0_Zeitsignale.m
+ [42]) (../Auswertung_MATLAB/A1_Abtastrate.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 16.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [43]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 94.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [44]
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 174.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [45]) (../Auswertung_MATLAB/A2_Fensterfunktion.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 53.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [46]) (../Auswertung_MATLAB/A3_Frequenzaufloesung.m
+File: abbildungen/Logo_HM.png Graphic file (type png)
+<use abbildungen/Logo_HM.png>
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 24.
+(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
+ [47]) (../Auswertung_MATLAB/A4_Spektraldarstellung.m
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
 Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 13.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [33])
-(../Auswertung_MATLAB/A1_Abtastrate.m
+ [48]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 8.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 92.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [34]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
+ [49]) (../Auswertung_MATLAB/A5_Sensorposition.m
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 87.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 52.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [35]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
+ [50]) (../Auswertung_MATLAB/A6_Versuch4_Rauschen.m
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 167.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 18.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [36])
-(../Auswertung_MATLAB/A2_Fensterfunktion.m
+ [51]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 50.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 97.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [37])
-(../Auswertung_MATLAB/A3_Frequenzaufloesung.m
+ [52]) (../Auswertung_MATLAB/A7_Versuch4_Aufgabenpunkte.m
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 20.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 40.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [38])
-(../Auswertung_MATLAB/A4_Spektraldarstellung.m
+ [53]
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 9.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 119.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [39]
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
+ [54])
 File: abbildungen/Logo_HM.png Graphic file (type png)
 <use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 88.
+Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1485.
 (pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [40])
-(../Auswertung_MATLAB/A5_Sensorposition.m
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 47.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [41])
-File: abbildungen/Logo_HM.png Graphic file (type png)
-<use abbildungen/Logo_HM.png>
-Package pdftex.def Info: abbildungen/Logo_HM.png  used on input line 1232.
-(pdftex.def)             Requested size: 50.19043pt x 23.16287pt.
- [42] (bericht.aux)
+ [55] (bericht.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
  ***********
  ) 
 Here is how much of TeX's memory you used:
- 39597 strings out of 467871
- 823103 string characters out of 5418376
- 2624672 words of memory out of 5000000
- 66390 multiletter control sequences out of 15000+600000
- 726036 words of font info for 272 fonts, out of 8000000 for 9000
+ 40079 strings out of 467871
+ 831800 string characters out of 5418376
+ 2621829 words of memory out of 5000000
+ 66553 multiletter control sequences out of 15000+600000
+ 727813 words of font info for 291 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 108i,25n,122p,11212b,2622s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pf
-b><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pf
-b><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb
-><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb>
-<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb>
-<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb>
-<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><
-C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C
-:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:
-/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/
-Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/U
-sers/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Use
-rs/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users
-/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/h
-ohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/hohei
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/hohei
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmro10.pfb><C:/Users/hohei
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/hoh
-ei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy6.pfb><C:/Users/hohe
-i/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/hohei
-/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy9.pfb><C:/Users/hohei/
-AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/hohei/
-AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt8.pfb><C:/Users/hohei/A
-ppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.pfb><C:/Users/hohei/Ap
-pData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
-Output written on bericht.pdf (42 pages, 8413675 bytes).
+ 108i,25n,122p,11272b,2622s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx12.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx8.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmbx9.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmex10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi6.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi7.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi8.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmmi9.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr5.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr6.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr7.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr8.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmr9.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmri10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmro10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmssbx10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy6.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy7.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmsy9.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt10.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt8.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/lm/lmtt9.pfb><C:/Users/hohei/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/symbols/msbm10.pfb>
+Output written on bericht.pdf (55 pages, 10403752 bytes).
 PDF statistics:
- 2198 PDF objects out of 2487 (max. 8388607)
- 1120 named destinations out of 1200 (max. 500000)
- 59682 words of extra memory for PDF output out of 61914 (max. 10000000)
+ 2767 PDF objects out of 2984 (max. 8388607)
+ 1393 named destinations out of 1440 (max. 500000)
+ 59862 words of extra memory for PDF output out of 61914 (max. 10000000)
 

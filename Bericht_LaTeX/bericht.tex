@@ -21,6 +21,8 @@
 \usepackage{tikz}
 \usetikzlibrary{patterns,arrows.meta}
 \usepackage{array}
+\usepackage{placeins} % \FloatBarrier: Abbildungen bleiben im eigenen Abschnitt
+\raggedbottom % Weißraum am Seitenende statt gestreckter Absatzabstände
 
 % Kopf- und Fusszeile
 \usepackage[headsepline,footsepline]{scrlayer-scrpage}
@@ -62,6 +64,9 @@
 \makeatother
 \newcommand{\abb}[1]{Abb.~\ref{#1}}
 \newcommand{\tab}[1]{Tab.~\ref{#1}}
+% Kasten unter jeder Signal-Überschrift: welche Messung, welcher Kanal,
+% welche Analyseparameter
+\newcommand{\daten}[1]{\par\begingroup\setlength{\parfillskip}{0pt}\noindent\colorbox{gray!12}{\parbox{\dimexpr\linewidth-2\fboxsep\relax}{\small\textbf{Daten:} #1}}\par\endgroup}
 
 % ------------------------------------------------------------------
 \begin{document}
@@ -121,8 +126,9 @@ Spektraldarstellung und Sensorposition untersucht.
 Das Messsystem besitzt ein wirksames Anti-Aliasing-Filter; wird die
 Abtastrate nachträglich ohne Filter reduziert, erscheinen Harmonische bis
 \SI{5.5}{\kilo\hertz} mit voller Amplitude als scheinbare Linien unterhalb von
-\SI{1600}{\hertz}. Kurze Impulse werden bei \SI{3.2}{\kilo\hertz} um bis zu
-\SI{77}{\percent} zu niedrig erfasst. Liegt eine Sinusfrequenz zwischen zwei
+\SI{1600}{\hertz}. Den Spitzenwert kurzer Impulse unterschätzt eine Abtastung
+mit \SI{3.2}{\kilo\hertz} ohne Filter um bis zu \SI{77}{\percent}, mit
+Filter um \SI{79}{\percent}. Liegt eine Sinusfrequenz zwischen zwei
 Spektrallinien, unterschätzen Rechteck- und Hanning-Fenster die Amplitude um
 \SI{36}{\percent} bzw.\ \SI{15}{\percent}, das Flattop-Fenster nur um
 \SI{0.2}{\percent}. Die Frequenzauflösung ist über $T\cdot\Delta f = 1$ an die
@@ -130,8 +136,8 @@ Blockdauer gekoppelt und begrenzt Mittelungen und Zeitauflösung. Das
 Betragsspektrum $\Sx$ eignet sich für Sinusanteile, die Leistungsdichte $\Gxx$
 für breitbandige Signale. Je nach Sensorposition unterscheiden sich die
 Amplituden einzelner Harmonischer zwischen \SI{-8}{\decibel} und
-\SI{+16}{\decibel}; aus den Übertragungsfunktionen ergeben sich Resonanzen des
-Balkens u.\,a.\ bei 530 und \SI{986}{\hertz}.
+\SI{+16}{\decibel}, beim verrauschten Signal schwankt das Verhältnis der
+Leistungsdichten zwischen etwa \SI{-20}{\decibel} und \SI{+30}{\decibel}.
 \clearpage
 \listoffigures
 \clearpage
@@ -247,7 +253,7 @@ Bandbreite normiert und damit für breitbandige Signale unabhängig von
 $\Delta f$ und Fenster. Für die Leistungsdichte gilt die Parseval-Beziehung
 $\tilde{x}^2 = \sum \Gxx\,\Delta f$.
 
-\subsection{Mittelung und Überlappung}
+\subsection{Mittelung und Überlappung}\label{sec:grund-mittelung}
 Zur Verringerung der statistischen Unsicherheit werden die Spektren von
 $n_d$ Blöcken gemittelt (relativer Zufallsfehler $\varepsilon\approx
 1/\sqrt{n_d}$). Damit die durch das Fenster schwach gewichteten Blockränder
@@ -305,13 +311,13 @@ die Metadaten (Versuchsbeschreibung, Setup) als \texttt{*\_meta.mat} ab.
   \end{tikzpicture}
   \caption{Prinzipskizze des Versuchsaufbaus: einseitig eingespannter Balken,
   Anregung und Kraftmessung am freien Ende, Beschleunigungssensoren nahe dem
-  Krafteinleitungspunkt und auf halber Balkenlänge (nicht maßstäblich).}
+  Krafteinleitungspunkt und auf halber Balkenlänge.}
   \label{fig:aufbau}
 \end{figure}
 
 \begin{table}[H]
   \centering
-  \caption{Messkette laut Setup-Datei \texttt{MTP\_VTP\_Schwingungsanalyse.csv}.}
+  \caption{Messkette}
   \label{tab:setup}
   \begin{tabular}{llllll}
     \toprule
@@ -324,23 +330,25 @@ die Metadaten (Versuchsbeschreibung, Setup) als \texttt{*\_meta.mat} ab.
   \end{tabular}
 \end{table}
 
-\paragraph{Versuchsprogramm.} Laut Messprotokoll (Metadaten der Messungen)
-wurden vier Versuche durchgeführt:
+\paragraph{Versuchsprogramm.} Es wurden vier Versuche durchgeführt:
 \begin{description}
   \item[Versuch 1:] Sinusanregung \SI{500}{\hertz}, $f_s=\SI{3200}{\hertz}$,
     in der App eingestellte Frequenzauflösung 0,25, 1 und \SI{4}{\hertz} mit
-    jeweils Rechteck-, Hanning- und Flattop-Fenster.
+    jeweils Rechteck-, Hanning- und Flattop-Fenster
+    (\texttt{T155632} bis \texttt{T155901}).
   \item[Versuch 2:] Sinusanregung \SI{500}{\hertz} mit den Abtastraten
-    3200, 12\,800 und \SI{51200}{\hertz} (Rechteckfenster, \SI{1}{\hertz}).
+    3200, 12\,800 und \SI{51200}{\hertz} (Rechteckfenster, \SI{1}{\hertz};
+    \texttt{T160431}, \texttt{T160445}, \texttt{T160501}).
   \item[Versuch 3:] Dirac-Impuls über den Schwingerreger,
-    $f_s=\SI{51.2}{\kilo\hertz}$, Messungen \glqq Balken-Einleitung\grqq{} und
-    \glqq Balken-Mitte\grqq. Zwischen beiden Messungen wurde am Aufbau nichts
+    $f_s=\SI{51.2}{\kilo\hertz}$, Messungen \glqq Balken-Einleitung\grqq{}
+    (\texttt{T161233}) und \glqq Balken-Mitte\grqq{} (\texttt{T161303}).
+    Zwischen beiden Messungen wurde am Aufbau nichts
     verändert, und es werden jeweils alle drei Kanäle gleichzeitig
     aufgezeichnet; die Namen bezeichnen nur die während des Versuchs
     betrachtete Sensorposition. Für die Auswertung sind es zwei
     Wiederholungen desselben Impulsversuchs.
-  \item[Versuch 4:] verrauschtes Signal (unregelmäßige Stoßfolge),
-    $f_s=\SI{51.2}{\kilo\hertz}$, Dauer \SI{31}{\second}.
+  \item[Versuch 4:] verrauschtes Signal (Rollen eines Reifens),
+    $f_s=\SI{51.2}{\kilo\hertz}$, Dauer \SI{31}{\second} (\texttt{T162024}).
 \end{description}
 Fensterfunktion und Frequenzauflösung beeinflussen nur die Live-Darstellung
 der App; die gespeicherten Rohdaten sind davon unabhängig. Fenster und
@@ -352,13 +360,13 @@ Eine Messung gilt als ungültig, wenn keine Versuchsbeschreibung eingetragen
 ist, wenn die Messdauer kürzer ist als ein Block $T=1/\Delta f$ der geforderten
 Frequenzauflösung, wenn sie im Protokoll durch eine Wiederholung mit dem
 Vermerk \glqq (korrekt)\grqq{} ersetzt wurde oder wenn ein Kanal übersteuert
-ist. \tab{tab:messungen} gibt die Übersicht, \tab{tab:ungueltig} die
-aussortierten Messungen mit Begründung. Übersteuerung trat in keiner Messung
-auf. Von den vier Messungen mit \SI{0.25}{\hertz} Auflösung ist eine mit
-\SI{3.5}{\second} kürzer als die notwendige Blockdauer von \SI{4}{\second}
-und liefert kein einziges Spektrum; die beiden ersten Impulsmessungen wurden
-während des Versuchs als fehlerhaft erkannt und wiederholt. Diese Messungen
-werden im Folgenden nicht verwendet.
+ist. \tab{tab:messungen} gibt die Übersicht. Übersteuerung trat in keiner Messung
+auf. Ausgeschlossen werden vier Messungen: eine Testmessung ohne
+Protokolleintrag (\texttt{T154757}), eine der vier Messungen mit
+\SI{0.25}{\hertz} Auflösung, die mit \SI{3.5}{\second} kürzer ist als die
+notwendige Blockdauer von \SI{4}{\second} und kein einziges Spektrum liefert,
+sowie die beiden ersten Impulsmessungen, die während des Versuchs als
+fehlerhaft erkannt und wiederholt wurden.
 
 \begin{table}[H]
   \centering
@@ -377,24 +385,24 @@ werden im Folgenden nicht verwendet.
   \end{tabularx}
 \end{table}
 
-\begin{table}[H]
-  \centering
-  \caption{Aussortierte Messungen und Grund (automatische Prüfung).}
-  \label{tab:ungueltig}
-  \small
-  \begin{tabularx}{\textwidth}{@{}lXX@{}}
-    \toprule
-    Messung & Beschreibung & Grund \\
-    \midrule
-    \tabinput{tab_ungueltig}
-    \bottomrule
-  \end{tabularx}
-\end{table}
+% \begin{table}[H]
+%   \centering
+%   \caption{Aussortierte Messungen und Grund (automatische Prüfung).}
+%   \label{tab:ungueltig}
+%   \small
+%   \begin{tabularx}{\textwidth}{@{}lXX@{}}
+%     \toprule
+%     Messung & Beschreibung & Grund \\
+%     \midrule
+%     \tabinput{tab_ungueltig}
+%     \bottomrule
+%   \end{tabularx}
+% \end{table}
 
-\paragraph{Zeitsignale.} \abb{fig:zeit500} bis \abb{fig:zeitrauschen} zeigen
-die drei Anregungsarten. Bei der Sinusanregung schwingen alle drei Kanäle mit
+\paragraph{Zeitsignale.} \abb{fig:zeit500} und \abb{fig:zeitimpuls} zeigen
+die Sinus- und die Impulsanregung, \abb{fig:v4zeit} das verrauschte Signal. Bei der Sinusanregung schwingen alle drei Kanäle mit
 \SI{500}{\hertz}; die Kraftamplitude beträgt \KraftAmplitude\,N
-(Effektivwert \KraftEff\,N), die Beschleunigungsamplitude an der Einleitung
+(Effektivwert \KraftEff\,N, Messung \texttt{T155821}), die Beschleunigungsamplitude an der Einleitung
 rund \SI{11}{\metre\per\second\squared}. Der Beschleunigungskanal an der
 Einleitung weist einen Gleichanteil von ca.\ \SI{2.4}{\metre\per\second\squared}
 auf, der physikalisch nicht sinnvoll ist (Sensor-Offset) und vor jeder
@@ -402,32 +410,66 @@ Analyse entfernt wird. Beim Dirac-Impuls ist die Kraft nur rund
 \SI{0.75}{\newton} groß und extrem kurz; die Beschleunigungen klingen
 innerhalb von etwa \SI{30}{\milli\second} ab und schwingen dabei hochfrequent
 (ca.\ \SI{13}{\kilo\hertz}). Das verrauschte Signal besteht aus unregelmäßigen
-Stößen, die in den Abschnitten 0\ldots\SI{5}{\second} und
-19\ldots\SI{29}{\second} besonders kräftig sind.
+Stößen; es wird im folgenden Absatz genauer beschrieben.
 
-\begin{figure}[!htb]
+\begin{figure}[!htbp]
   \centering
-  \includegraphics[width=\textwidth]{A0_zeit_500Hz}
+  \includegraphics[width=0.85\textwidth]{A0_zeit_500Hz}
   \caption{Zeitsignale bei Sinusanregung \SI{500}{\hertz} (Messung
   \texttt{T155748}). Links gesamte Messdauer, rechts Ausschnitt von
   \SI{10}{\milli\second} mit den einzelnen Abtastwerten.}
   \label{fig:zeit500}
 \end{figure}
 
-\begin{figure}[!htb]
+\begin{figure}[!htbp]
   \centering
-  \includegraphics[width=\textwidth]{A0_zeit_impuls}
+  \includegraphics[width=0.85\textwidth]{A0_zeit_impuls}
   \caption{Zeitsignale der beiden gültigen Impulsmessungen (Versuch~3) um den
   Zeitpunkt des Kraftmaximums.}
   \label{fig:zeitimpuls}
 \end{figure}
 
-\begin{figure}[!htb]
+\paragraph{Verrauschtes Signal (Versuch~4).}\label{sec:v4signal}
+Mit \SI{31}{\second} ist die Messung \texttt{T162024} die längste des
+Versuchs und wurde mit $f_s=\SI{51.2}{\kilo\hertz}$ aufgezeichnet. Weil das Signal in allen fünf Aufgabenpunkten verwendet wird,
+wird sein Charakter bereits hier beschrieben.
+\abb{fig:v4zeit} zeigt die
+Zeitsignale mit dem gleitenden Effektivwert über \SI{1}{\second} und die
+Amplitudenverteilung, \tab{tab:v4statistik} enthält die Kennwerte. Es
+handelt sich nicht um Gaußsches Rauschen, sondern um eine unregelmäßige
+Stoßfolge. Der Crestfaktor liegt zwischen 9 für die Kraft und 22 für die
+Balkenmitte, bei Gaußschem Rauschen dieser Länge wären Werte um 5 zu
+erwarten. Die Kurtosis beträgt 9 bis 15 statt 3, entsprechend breit sind die
+Flanken der Amplitudenverteilung. Der gleitende Effektivwert der Kraft
+schwankt zwischen \SI{0.12}{\newton} und \SI{1.7}{\newton}. Laute Phasen von
+0 bis \SI{4}{\second} und von 19 bis \SI{29}{\second} wechseln sich mit einer
+ruhigen Phase von 5 bis \SI{18}{\second} ab, das Signal ist also nicht
+stationär.
+
+\begin{figure}[!htbp]
   \centering
-  \includegraphics[width=\textwidth]{A0_zeit_rauschen}
-  \caption{Zeitsignale des verrauschten Signals (Versuch~4).}
-  \label{fig:zeitrauschen}
+  \includegraphics[width=\textwidth]{V4_zeit_statistik}
+  \caption{Verrauschtes Signal \texttt{T162024}: links Zeitsignale mit
+  dreifachem gleitendem Effektivwert über \SI{1}{\second}, rechts normierte
+  Amplitudenverteilung im Vergleich zur Gaußverteilung.}
+  \label{fig:v4zeit}
 \end{figure}
+\FloatBarrier
+\begin{table}[!htb]
+  \centering
+  \caption{Kennwerte des verrauschten Signals. Effektivwert $\tilde x$ und
+  Spitzenwert $\hat x$ ohne Gleichanteil, $\tilde x_\text{1\,s}$ ist der
+  Bereich des Effektivwerts über \SI{1}{\second}.}
+  \label{tab:v4statistik}
+  \small
+  \begin{tabular}{llrrrrrc}
+    \toprule
+    Kanal & Einheit & Mittelwert & $\tilde x$ & $\hat x$ & Crestfaktor & Kurtosis & $\tilde x_\text{1\,s}$ min\ldots max \\
+    \midrule
+    \tabinput{tab_V4_statistik}
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 \paragraph{Auswertung.} Die Auswertung erfolgt mit den MATLAB-Skripten im
 Ordner \texttt{Auswertung\_MATLAB} (Anhang~\ref{sec:anhang}) und der Signal
@@ -439,15 +481,45 @@ $\Gxx$ als einseitige Leistungsdichte, lineare Mittelung über alle Blöcke.
 Übertragungsfunktionen und Kohärenz werden mit \texttt{tfestimate} und
 \texttt{mscohere} bestimmt. Alle Gleichanteile werden vor der Analyse entfernt.
 
+\clearpage
+\FloatBarrier
 % ==================================================================
 \section{Ergebnisse und Diskussion}
 % ==================================================================
+Die Ergebnisse sind nach den fünf Aufgabenpunkten gegliedert. Jeder
+Abschnitt ist gleich aufgebaut: zuerst die Sinusanregung (Versuch~1 bzw.~2),
+dann die Impulsanregung (Versuch~3), dann das verrauschte Signal
+(Versuch~4) und am Ende ein Fazit. Wo ein Effekt zunächst ohne Messsignal
+erklärt wird, steht dieser Teil am Anfang.
+
+\begin{table}[H]
+  \centering
+  \caption{Übersicht der Auswertung: Unterabschnitt je Aufgabenpunkt und
+  Signal. --: mit diesem Signal nicht ausgewertet.}
+  \label{tab:uebersicht}
+  \begin{tabular}{lccc}
+    \toprule
+    Aufgabenpunkt & Sinus \SI{500}{\hertz} & Impuls & verrauschtes Signal \\
+                  & (Versuch~1/2) & (Versuch~3) & (Versuch~4) \\
+    \midrule
+    Abtastrate          & \ref{sec:fs-sinus} (V2)     & \ref{sec:fs-impuls}   & \ref{sec:v4abtastrate} \\
+    Fensterfunktion     & \ref{sec:fenster-sinus} (V1) & --                   & \ref{sec:v4fenster} \\
+    Frequenzauflösung   & \ref{sec:aufl-sinus} (V1)   & \ref{sec:aufl-impuls} & \ref{sec:v4aufloesung} \\
+    Spektraldarstellung & \ref{sec:sd-vergleich} (V1) & --                    & \ref{sec:sd-vergleich}, \ref{sec:versuch4} \\
+    Sensorposition      & \ref{sec:pos-sinus} (V2)    & \ref{sec:pos-impuls}  & \ref{sec:v4position} \\
+    \bottomrule
+  \end{tabular}
+\end{table}
 
 % ------------------------------------------------------------------
-\subsection{Einfluss der Abtastrate}
+\subsection{Einfluss der Abtastrate}\label{sec:abtastrate}
 % ------------------------------------------------------------------
 
-\paragraph{Messung mit drei Abtastraten.} \abb{fig:spektrenfs} zeigt die
+\subsubsection{Sinusanregung 500\,Hz (Versuch~2)}\label{sec:fs-sinus}
+
+\daten{\texttt{T160431} (\SI{3.2}{\kilo\hertz}), \texttt{T160445} (\SI{12.8}{\kilo\hertz}), \texttt{T160501} (\SI{51.2}{\kilo\hertz}) $\cdot$ Einleitung $\cdot$ Flattop, $\Delta f=\SI{1}{\hertz}$. Für Aliasing und Zeitbereich wird \texttt{T160501} nachträglich reduziert.}
+
+\paragraph{Spektren bei drei Abtastraten.} \abb{fig:spektrenfs} zeigt die
 Betragsspektren der Sinusanregung (Grundfrequenz \GrundFrequenz\,Hz) aus
 Versuch~2. Mit \SI{12.8}{\kilo\hertz} und \SI{51.2}{\kilo\hertz} werden
 Harmonische bis über \SI{5.5}{\kilo\hertz} sichtbar; der Erreger erzeugt also
@@ -482,10 +554,11 @@ Messungen auf wenige Prozent überein (\tab{tab:harmonische}).
 \SI{1600}{\hertz} enthält, zeigt die mit \SI{3200}{\hertz} gemessene Datei an
 den nach Gl.~\eqref{eq:alias} zu erwartenden Alias-Frequenzen keine Linien
 (\abb{fig:aliasing} unten, \tab{tab:aliasing} letzte Spalte). Das
-Messsystem besitzt also ein wirksames Anti-Aliasing-Filter; bei
-Delta-Sigma-Wandlern, wie sie in CompactDAQ-Modulen eingesetzt werden, ist
-dieses als digitales Filter integriert und wird mit der Abtastrate
-mitgeführt.
+Messsystem besitzt also ein wirksames Anti-Aliasing-Filter.
+% Das Messsystem besitzt also ein wirksames Anti-Aliasing-Filter; bei
+% Delta-Sigma-Wandlern, wie sie in CompactDAQ-Modulen eingesetzt werden, ist
+% dieses als digitales Filter integriert und wird mit der Abtastrate
+% mitgeführt.
 
 Um Aliasing trotzdem sichtbar zu machen, wird die \SI{51.2}{\kilo\hertz}-Messung
 nachträglich auf \SI{3200}{\hertz} reduziert -- einmal durch bloßes Weglassen
@@ -504,8 +577,7 @@ Rauschen, ebenso wie in der direkt mit \SI{3200}{\hertz} gemessenen Datei.
   \includegraphics[width=\textwidth]{A1_aliasing}
   \caption{Betragsspektren bei $f_s=\SI{3200}{\hertz}$: nachträglich
   reduziert ohne (oben) bzw.\ mit Anti-Aliasing-Filter (Mitte) und direkt
-  gemessen (unten). Gepunktet: Alias-Frequenzen der Harmonischen oberhalb von
-  $f_N$.}
+  gemessen (unten).}
   \label{fig:aliasing}
 \end{figure}
 
@@ -541,70 +613,60 @@ des Originalsignals wäre dies nicht als Fehler erkennbar.
   \label{fig:aliasingzeit}
 \end{figure}
 
-\paragraph{Impulse.} Der Kraftimpuls aus Versuch~3 ist bei
+\subsubsection{Impulsanregung (Versuch~3)}\label{sec:fs-impuls}
+\daten{\texttt{T161233}, \texttt{T161303} $\cdot$ alle drei Kanäle, Abbildungen für die Kraft (\texttt{T161233}) $\cdot$ gemessen mit \SI{51.2}{\kilo\hertz}, nachträglich auf 25,6 bis \SI{3.2}{\kilo\hertz} reduziert, ohne Filter (jeder 2.\ bis 16.~Wert) und mit Anti-Aliasing-Filter (\texttt{resample}).}
+
+\paragraph{Spitzenwert.} Der Kraftimpuls ist schon bei
 \SI{51.2}{\kilo\hertz} nur zwei Abtastwerte (ca.\ \SI{0.04}{\milli\second})
-breit (\abb{fig:impuls}, \tab{tab:impuls}). Wird nur jeder 2., 4., 8.\ bzw.\
-16.\ Wert verwendet, verfehlt das Raster das Maximum: Der Spitzenwert sinkt
-von \SI{0.75}{\newton} auf \SI{0.43}{\newton}, und die ermittelte Impulsbreite
-ist nur noch durch das Abtastintervall bestimmt. Wie stark der Spitzenwert
-unterschätzt wird, hängt zufällig von der Lage des Abtastrasters ab.
-\tab{tab:impulsstreuung} wertet alle möglichen Rasterlagen beider
-Impulsmessungen und aller drei Kanäle aus: Bei \SI{3200}{\hertz} wird der
-Spitzenwert im Mittel um \SI{47}{\percent} und im ungünstigsten Fall um
-\SI{77}{\percent} zu niedrig erfasst. Impulsbehaftete Signale erfordern
-daher hohe Abtastraten.
+breit und damit selbst bei der höchsten Abtastrate kaum aufgelöst
+(\abb{fig:impuls}). Der Bezugswert von \SI{0.75}{\newton} ist deshalb selbst
+nur eine Untergrenze. Wird nachträglich nur jeder 2.\ bis 16.~Wert
+verwendet, verfehlt das Raster das Maximum. Wie stark, hängt von der Lage
+des Rasters ab: Über alle Rasterlagen beider Messungen und aller drei Kanäle
+wird der Spitzenwert bei \SI{3200}{\hertz} im Mittel um \SI{47}{\percent}
+und im ungünstigsten Fall um \SI{77}{\percent} unterschätzt
+(\tab{tab:impuls}). Diese Werte gelten für Abtastung ohne Filter. Wird wie
+bei einer echten Messung vor der Abtastung tiefpassgefiltert, verbreitert
+das Filter den Impuls. Der Spitzenwert sinkt dann nicht zufällig, sondern
+stets, bei \SI{3200}{\hertz} auf \SI{0.16}{\newton}
+(\SI{-79}{\percent}). In beiden Fällen gilt: Impulse erfordern hohe
+Abtastraten.
 
 \begin{figure}[!htb]
   \centering
   \includegraphics[width=\textwidth]{A1_impuls}
-  \caption{Kraftimpuls bei unterschiedlichen Abtastraten, dargestellt als
-  Treppenfunktion (Halteglied).}
+  \caption{Kraftimpuls bei unterschiedlichen Abtastraten ohne Filter,
+  dargestellt als Treppenfunktion (Halteglied).}
   \label{fig:impuls}
 \end{figure}
 
 \begin{table}[H]
   \centering
-  \begin{minipage}[t]{0.55\textwidth}
-    \centering
-    \captionof{table}{Spitzenwert und Impulsbreite (Werte $\ge\SI{50}{\percent}$
-    des Spitzenwerts) des Kraftimpulses bei festem Abtastraster.}
-    \label{tab:impuls}
-    \small
-    \begin{tabular}{rrrrr}
-      \toprule
-      $f_s$ & $\Delta t$ & $\hat F$ & Werte & Breite \\
-      in Hz & in \si{\micro\second} & in N & & in ms \\
-      \midrule
-      \tabinput{tab_impuls}
-      \bottomrule
-    \end{tabular}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.42\textwidth}
-    \centering
-    \captionof{table}{Unterschätzung des Spitzenwerts über alle Rasterlagen
-    (2 Messungen, 3 Kanäle).}
-    \label{tab:impulsstreuung}
-    \small
-    \begin{tabular}{rrr}
-      \toprule
-      $f_s$ & Mittel & Maximum \\
-      in Hz & in \% & in \% \\
-      \midrule
-      \tabinput{tab_impuls_streuung}
-      \bottomrule
-    \end{tabular}
-  \end{minipage}
+  \caption{Spitzenwert des Kraftimpulses bei reduzierter Abtastrate. Ohne
+  Filter: $\hat F$ bei festem Raster (\abb{fig:impuls}) und Unterschätzung
+  über alle Rasterlagen (2 Messungen, 3 Kanäle). Mit Filter: Reduktion mit
+  \texttt{resample}.}
+  \label{tab:impuls}
+  \small
+  \begin{tabular}{rrrrrrr}
+    \toprule
+     & & \multicolumn{3}{c}{ohne Filter} & \multicolumn{2}{c}{mit AA-Filter} \\
+    \cmidrule(lr){3-5}\cmidrule(lr){6-7}
+    $f_s$ & $\Delta t$ & $\hat F$ & Unterschätzung & Unterschätzung & $\hat F$ & Unterschätzung \\
+    in Hz & in \si{\micro\second} & in N & Mittel in \% & max.\ in \% & in N & in \% \\
+    \midrule
+    \tabinput{tab_impuls}
+    \bottomrule
+  \end{tabular}
 \end{table}
 
-\paragraph{Frequenzinhalt eines Impulses.} Ein so kurzer Impuls regt einen
-sehr breiten Frequenzbereich an: Die Leistungsdichte der Kraft ist bis über
-\SI{10}{\kilo\hertz} nahezu konstant (\abb{fig:spek51k}, oben), rund
-\AnteilUeber\,\% der Leistung liegen oberhalb von \SI{1600}{\hertz}. Ohne
-AA-Filter würden diese Anteile bei \SI{3200}{\hertz} in den Messbereich
-gespiegelt und die Leistung im Band bis \SI{1280}{\hertz} um den Faktor
-\AliasFaktor{} erhöhen (\abb{fig:spek51k}, unten). Da das gespiegelte
-Spektrum hier ebenfalls flach ist, ist der Fehler -- anders als bei den
-diskreten Linien oben -- nicht an der Form, sondern nur am Pegel erkennbar.
+\paragraph{Frequenzinhalt.} Ein so kurzer Impuls regt einen sehr breiten
+Frequenzbereich an, \AnteilUeber\,\% der Leistung liegen oberhalb von
+\SI{1600}{\hertz} (\abb{fig:spek51k}, oben). Ohne Filter würden diese
+Anteile bei \SI{3200}{\hertz} in den Messbereich gefaltet und die Leistung
+bis \SI{1280}{\hertz} um den Faktor \AliasFaktor{} erhöhen
+(\abb{fig:spek51k}, unten). Weil auch das gefaltete Spektrum flach ist, ist
+der Fehler nur am Pegel erkennbar, nicht an der Form.
 
 \begin{figure}[!htb]
   \centering
@@ -615,7 +677,9 @@ diskreten Linien oben -- nicht an der Form, sondern nur am Pegel erkennbar.
   \label{fig:spek51k}
 \end{figure}
 
-\paragraph{Verrauschtes Signal aus Versuch~4.}\label{sec:v4abtastrate}
+\subsubsection{Verrauschtes Signal (Versuch~4)}\label{sec:v4abtastrate}
+\daten{\texttt{T162024} $\cdot$ alle drei Kanäle $\cdot$ gemessen mit \SI{51.2}{\kilo\hertz}, nachträglich auf \SI{3.2}{\kilo\hertz} reduziert (ohne bzw.\ mit Tiefpass) $\cdot$ $\Gxx$ mit Hanning, $\Delta f=\SI{1}{\hertz}$, \SI{66.7}{\percent} Überlappung.}
+
 Die Messung \texttt{T162024} liegt nur mit $f_s=\SI{51.2}{\kilo\hertz}$ vor.
 Der Einfluss der Abtastrate lässt sich deshalb nicht mit einer zweiten
 Messung zeigen, sondern wie beim Impuls nur durch nachträgliche Reduktion
@@ -624,46 +688,17 @@ auf \SI{3.2}{\kilo\hertz}. Einmal wird dazu jeder 16.~Wert ohne Filter
 \abb{fig:v4abtastrate} vergleicht $\Gxx$ aller drei Kanäle mit der
 Referenz, \tab{tab:v4abtastrate} enthält die Kennwerte.
 
-Beim einzelnen Kraftimpuls liegen \AnteilUeber\,\% der Leistung oberhalb von
+\paragraph{Aliasing im Spektrum.} Beim einzelnen Kraftimpuls liegen \AnteilUeber\,\% der Leistung oberhalb von
 \SI{1600}{\hertz}, bei der Stoßfolge dagegen nur \SI{0.17}{\percent} der
 Kraft, \SI{2.3}{\percent} an der Einleitung und \SI{1}{\percent} in der
 Balkenmitte. Ohne Filter steigt die Leistung im Band bis
 \SI{1280}{\hertz} deshalb um höchstens \SI{1}{\percent} statt um den Faktor
 \AliasFaktor{} beim Impuls. Sichtbar wird das Aliasing nur dort, wo das
 eigentliche Signal schwach ist. In der Antiresonanz der Einleitung bei rund
-\SI{376}{\hertz} füllen die gefalteten Anteile den Einbruch auf, und oberhalb
+\SI{376}{\hertz} füllen die gefalteten Anteile den Einbruch auf, die
+Antiresonanz wird dadurch flacher dargestellt, als sie ist. Oberhalb
 von etwa \SI{1300}{\hertz} liegt das Spektrum ohne Filter an der Einleitung
-deutlich über der Referenz. Gerade solche Einbrüche sind für die
-Beurteilung der Struktur aber wichtig.
-
-Empfindlicher reagieren die Spitzenwerte der Stöße. \tab{tab:v4impuls}
-wertet wie \tab{tab:impulsstreuung} alle Lagen des Abtastrasters aus, hier
-für den größten Stoß jedes Kanals. Bei \SI{3200}{\hertz} wird der
-Spitzenwert im Mittel um \SI{13}{\percent} und im ungünstigsten Fall um
-\SI{55}{\percent} unterschätzt, bei \SI{12.8}{\kilo\hertz} noch um bis zu
-\SI{5}{\percent}. Die Fehler sind deutlich kleiner als beim Kraftimpuls
-aus Versuch~3. Das passt dazu, dass die Stöße weniger hohe Frequenzen
-enthalten. Für Spektren bis
-\SI{1}{\kilo\hertz} hätte bei diesem Signal eine deutlich kleinere
-Abtastrate genügt. Die Strukturresonanzen reichen nach
-\tab{tab:resonanzen} aber bis über \SI{4}{\kilo\hertz}, wofür nach der
-Regel $f_s/2{,}56$ mindestens \SI{12.8}{\kilo\hertz} nötig sind. Zusammen
-mit den Spitzenwerten und dem Crestfaktor rechtfertigt das die gewählten
-\SI{51.2}{\kilo\hertz}.
-
-Wie der Spitzenwert verloren geht, zeigt \abb{fig:v4stoss} am größten Stoß
-in der Balkenmitte. Das Signal ist dazu auf ein festes Raster mit
-kleinerer Abtastrate reduziert, \tab{tab:v4stoss} enthält die Spitzenwerte.
-Bis \SI{6.4}{\kilo\hertz} sinkt der Spitzenwert nur von \SI{31.4}{} auf
-\SI{31.0}{\metre\per\second\squared}, also um \SI{1.4}{\percent}, die Form
-des Stoßes bleibt erhalten. Bei \SI{3.2}{\kilo\hertz} liegen die
-Abtastwerte \SI{313}{\micro\second} auseinander. Das ist fast so lang wie
-die negative Halbwelle des Stoßes von etwa \SI{0.4}{\milli\second}. Das
-Maximum fällt in diesem Raster zwischen zwei Abtastwerte, der Spitzenwert
-halbiert sich auf \SI{15.6}{\metre\per\second\squared}, und der Verlauf des
-Stoßes ist nicht mehr zu erkennen. Bei anderer Lage des Rasters fällt der
-Fehler kleiner aus, deshalb streuen die Werte in \tab{tab:v4impuls}
-zwischen Mittel und Maximum so stark.
+deutlich über der Referenz.
 
 \begin{figure}[!htb]
   \centering
@@ -674,89 +709,62 @@ zwischen Mittel und Maximum so stark.
   Hanning, \SI{66.7}{\percent} Überlappung.}
   \label{fig:v4abtastrate}
 \end{figure}
-\begin{table}[H]
+\begin{table}[!htb]
   \centering
-  \begin{minipage}[t]{0.55\textwidth}
-    \centering
-    \captionof{table}{Leistungsanteil oberhalb von \SI{1600}{\hertz} und
-    Faktor der Leistung im Band bis \SI{1280}{\hertz} nach Reduktion auf
-    \SI{3.2}{\kilo\hertz} ohne Filter.}
-    \label{tab:v4abtastrate}
-    \small
-    \begin{tabular}{lrr}
-      \toprule
-      Kanal & Anteil & Faktor \\
-            & in \% & ohne Filter \\
-      \midrule
-      \tabinput{tab_V4_abtastrate}
-      \bottomrule
-    \end{tabular}
-  \end{minipage}\hfill
-  \begin{minipage}[t]{0.42\textwidth}
-    \centering
-    \captionof{table}{Unterschätzung des Spitzenwerts über alle Rasterlagen
-    (größter Stoß je Kanal).}
-    \label{tab:v4impuls}
-    \small
-    \begin{tabular}{rrr}
-      \toprule
-      $f_s$ & Mittel & Maximum \\
-      in Hz & in \% & in \% \\
-      \midrule
-      \tabinput{tab_V4_impuls_streuung}
-      \bottomrule
-    \end{tabular}
-  \end{minipage}
+  \caption{Leistungsanteil oberhalb von \SI{1600}{\hertz} und Faktor der
+  Leistung im Band bis \SI{1280}{\hertz} nach Reduktion auf
+  \SI{3.2}{\kilo\hertz} ohne Filter.}
+  \label{tab:v4abtastrate}
+  \small
+  \begin{tabular}{lrr}
+    \toprule
+    Kanal & Anteil in \% & Faktor ohne Filter \\
+    \midrule
+    \tabinput{tab_V4_abtastrate}
+    \bottomrule
+  \end{tabular}
 \end{table}
-\begin{figure}[!htb]
-  \centering
-  \begin{minipage}[c]{0.60\linewidth}
-    \centering
-    \includegraphics[width=\linewidth]{V4_stoss}
-    \captionof{figure}{Größter Stoß in der Balkenmitte bei
-    \SI{2.518}{\second} auf festen Abtastrastern mit verschiedenen
-    Abtastraten.}
-    \label{fig:v4stoss}
-  \end{minipage}\hfill
-  \begin{minipage}[c]{0.37\linewidth}
-    \centering
-    \captionof{table}{Spitzenwert des Stoßes aus \abb{fig:v4stoss} und
-    Abweichung von der Referenz.}
-    \label{tab:v4stoss}
-    \small
-    \begin{tabular}{rrrr}
-      \toprule
-      $f_s$ & $\Delta t$ & $\hat a$ & Abw. \\
-      in Hz & in \si{\micro\second} & in \si{\metre\per\second\squared} & in \% \\
-      \midrule
-      \tabinput{tab_V4_stoss}
-      \bottomrule
-    \end{tabular}
-  \end{minipage}
-\end{figure}
 
-\paragraph{Fazit Abtastrate.} Die Abtastrate legt den analysierbaren
-Frequenzbereich fest ($f_s/2$, praktisch $f_s/2{,}56$). Zu niedrige
-Abtastraten führen ohne AA-Filter zu Aliasing, das nachträglich nicht
-erkennbar und nicht korrigierbar ist, und bei Impulsen zu falschen
-Spitzenwerten und Impulsdauern. Das verwendete Messsystem filtert
-vorbildlich; wird die Abtastrate jedoch nachträglich in Software reduziert,
-muss selbst gefiltert werden. Hohe Abtastraten erzeugen große Datenmengen
+\paragraph{Spitzenwerte der Stöße.} Wertet man den größten Stoß jedes
+Kanals wie in \tab{tab:impuls} über alle Rasterlagen ohne Filter aus, wird
+sein Spitzenwert bei \SI{3200}{\hertz} im Mittel um \SI{13}{\percent} und
+im ungünstigsten Fall um \SI{55}{\percent} unterschätzt. Das ist deutlich
+weniger als beim Kraftimpuls aus Versuch~3, weil die Stöße weniger hohe
+Frequenzen enthalten. Für Spektren bis \SI{1}{\kilo\hertz} hätte bei diesem
+Signal eine deutlich kleinere Abtastrate genügt. Die Inertanzen in
+\abb{fig:uebertragung} zeigen aber Resonanzen bis über \SI{4}{\kilo\hertz},
+wofür nach der Regel $f_s/2{,}56$ mindestens \SI{12.8}{\kilo\hertz} nötig
+sind. Zusammen mit den Spitzenwerten rechtfertigt das die gewählten
+\SI{51.2}{\kilo\hertz}.
+
+\FloatBarrier
+\subsubsection{Fazit Abtastrate}
+Die Abtastrate legt den analysierbaren
+Frequenzbereich fest ($f_s/2$, praktisch $f_s/2{,}56$). Ohne AA-Filter
+führen zu niedrige Abtastraten zu Aliasing, das nachträglich weder
+erkennbar noch korrigierbar ist. Das Messsystem filtert intern; wird die
+Abtastrate aber nachträglich in Software reduziert, muss man selbst
+filtern. Spitzenwerte kurzer Impulse gehen bei zu niedriger Abtastrate in
+jedem Fall verloren, ohne Filter je nach Rasterlage, mit Filter immer.
+Hohe Abtastraten erzeugen dafür große Datenmengen
 (Versuch~4: 1,59~Mio.\ Werte je Kanal in \SI{31}{\second}). Sinnvoll ist
 eine Orientierungsmessung mit hoher Abtastrate und die anschließende
 Anpassung an den Bedarf.
 
+\FloatBarrier
 % ------------------------------------------------------------------
 \subsection{Einfluss der Fensterfunktion}
 % ------------------------------------------------------------------
+\subsubsection{Eigenschaften der Fenster}
+%\daten{keine Messung $\cdot$ Fensterfunktionen \texttt{rectwin}, \texttt{hann}, \texttt{flattopwin} in MATLAB berechnet für $N=3200$.}
 
-\paragraph{Eigenschaften der Fenster.} \abb{fig:fenstereig} zeigt die drei
+\abb{fig:fenstereig} zeigt die drei
 untersuchten Fensterfunktionen und ihre Spektren, \tab{tab:fenster} die
-Kennwerte. Das Rechteckfenster hat die schmalste Hauptkeule, aber hohe
-Nebenkeulen (\SI{-13}{\decibel}). Das Hanning-Fenster dämpft die Nebenkeulen
-stark (\SI{-31.5}{\decibel}, danach schneller Abfall), verbreitert die
-Hauptkeule aber auf $B_\text{eff} = 1{,}5\,\Delta f$. Das Flattop-Fenster hat
-eine sehr breite, oben flache Hauptkeule ($B_\text{eff} = 3{,}77\,\Delta f$)
+Kennwerte. Das Rechteckfenster hat das schmalste Hauptmaximum, aber hohe
+Nebenmaxima (\SI{-13}{\decibel}). Das Hanning-Fenster dämpft die Nebenmaxima
+stark (\SI{-31.5}{\decibel}, danach schneller Abfall), verbreitert das
+Hauptmaximum aber auf $B_\text{eff} = 1{,}5\,\Delta f$. Das Flattop-Fenster hat
+ein sehr breites, oben flaches Hauptmaximum ($B_\text{eff} = 3{,}77\,\Delta f$)
 und praktisch keinen Amplitudenfehler.
 
 \begin{figure}[!htb]
@@ -774,7 +782,7 @@ und praktisch keinen Amplitudenfehler.
   \label{tab:fenster}
   \begin{tabular}{lrrrrr}
     \toprule
-    Fenster & $F_M$ & $P_M$ & $B_\text{eff}\cdot T$ & max.\ Amplitudenfehler & höchste Nebenkeule \\
+    Fenster & $F_M$ & $P_M$ & $B_\text{eff}\cdot T$ & max.\ Amplitudenfehler & höchstes Nebenmaximum \\
             &       &       &                       & in dB                   & in dB \\
     \midrule
     \tabinput{tab_fenster}
@@ -782,13 +790,14 @@ und praktisch keinen Amplitudenfehler.
   \end{tabular}
 \end{table}
 
-Die berechneten Werte entsprechen der Theorie: Hanning hat bis
-\SI{1.42}{\decibel} Amplitudenfehler (vgl.\ \cite{esefeld}); das
-MATLAB-Flattop-Fenster liegt mit \SI{0.01}{\decibel} sogar noch unter dem in
-der Unterlage genannten Wert von \SI{0.19}{\decibel}.
+Die berechneten Amplitudenfehler stimmen mit der Versuchsunterlage überein, für Hanning werden dort
+bis \SI{1.42}{\decibel} angegeben \cite{esefeld}. Für Flattop nennt die Unterlage bis \SI{0.19}{\decibel},
+MATLAB erreicht \SI{0.01}{\decibel}.
 
-\paragraph{Anwendung auf die Messung.} Die \SI{500}{\hertz}-Messung aus
-Versuch~1 (\texttt{T155748}, \SI{4.5}{\second}) wird mit allen drei Fenstern
+\subsubsection{Sinusanregung 500\,Hz (Versuch~1)}\label{sec:fenster-sinus}
+\daten{\texttt{T155748} (\SI{4.5}{\second}, $f_s=\SI{3200}{\hertz}$) $\cdot$ Einleitung $\cdot$ Rechteck, Hanning, Flattop $\cdot$ Fall A: $N=3200$, $\Delta f=\SI{1}{\hertz}$; Fall B: $N=1072$, $\Delta f=\SI{2.985}{\hertz}$.}
+
+Die \SI{500}{\hertz}-Messung wird mit allen drei Fenstern
 in zwei Fällen ausgewertet (\abb{fig:fenstermess}, \tab{tab:fenstermess}):
 \begin{itemize}
   \item \textbf{Fall A} ($N=3200$, $\Delta f=\SI{1}{\hertz}$): Jeder Block
@@ -807,20 +816,6 @@ in zwei Fällen ausgewertet (\abb{fig:fenstermess}, \tab{tab:fenstermess}):
         schwache Anteile gehen im Leck der starken Linie unter. Mit Hanning
         und Flattop bleibt die Dynamik erhalten.
 \end{itemize}
-Die Messung bestätigt damit die theoretischen Werte aus \tab{tab:fenster}.
-\abb{fig:fensterzeit} zeigt die Ursache: Beim Rechteckfenster entstehen an
-den Blockgrenzen Sprünge im periodisch fortgesetzten Signal, Hanning und
-Flattop führen das Signal stetig gegen null.
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{A2_fenster_messung}
-  \caption{Betragsspektren der \SI{500}{\hertz}-Messung (Einleitung) mit
-  verschiedenen Fenstern. Oben: Signalfrequenz auf einer Linie, unten:
-  Signalfrequenz zwischen zwei Linien. Rechts Ausschnitt um \SI{500}{\hertz}
-  (Punkte = Spektrallinien).}
-  \label{fig:fenstermess}
-\end{figure}
 
 \begin{table}[H]
   \centering
@@ -841,42 +836,48 @@ Flattop führen das Signal stetig gegen null.
 
 \begin{figure}[!htb]
   \centering
+  \includegraphics[width=0.85\textwidth]{A2_fenster_messung}
+  \caption{Betragsspektren der \SI{500}{\hertz}-Messung (Einleitung) mit
+  verschiedenen Fenstern. Oben: Signalfrequenz auf einer Linie, unten:
+  Signalfrequenz zwischen zwei Linien. Rechts Ausschnitt um \SI{500}{\hertz}
+  (Punkte = Spektrallinien).}
+  \label{fig:fenstermess}
+\end{figure}
+
+Die Messung bestätigt damit die theoretischen Werte aus \tab{tab:fenster}.
+\abb{fig:fensterzeit} zeigt die Ursache: Beim Rechteckfenster entstehen an
+den Blockgrenzen Sprünge im periodisch fortgesetzten Signal, Hanning und
+Flattop führen das Signal stetig gegen null.
+
+\begin{figure}[!htb]
+  \centering
   \includegraphics[width=\textwidth]{A2_fenster_zeit}
   \caption{Ein Block (Fall B) nach Multiplikation mit der Fensterfunktion und
   Amplitudenkorrektur $1/F_M$; gestrichelt die skalierte Fensterfunktion.}
   \label{fig:fensterzeit}
 \end{figure}
 
-\paragraph{Verrauschtes Signal aus Versuch~4.}\label{sec:v4fenster}
+\FloatBarrier
+\subsubsection{Verrauschtes Signal (Versuch~4)}\label{sec:v4fenster}
+\daten{\texttt{T162024} $\cdot$ alle drei Kanäle $\cdot$ $\Gxx$ mit Rechteck, Hanning, Flattop $\cdot$ $\Delta f=\SI{1}{\hertz}$, \SI{66.7}{\percent} Überlappung.}
+
 Im verrauschten Signal gibt es keine Linie, deren Amplitude vom Fenster
 verfälscht werden könnte, und $\Gxx$ ist bei breitbandigen Signalen nahezu
-fensterunabhängig, wie \tab{tab:spektrenfenster} in
-Abschnitt~4.4 zeigt. Entscheidend ist hier der Leckeffekt. Die Stoßfolge ist
-in keinem Block periodisch, beim Rechteckfenster entstehen daher an jeder
-Blockgrenze Sprünge, und Leistung starker Frequenzbereiche gelangt über die
-hohen Nebenkeulen in benachbarte schwache Bereiche. Als Maß dafür gibt
-\tab{tab:v4fenster} die Dynamik von $\Gxx$ an, also das Verhältnis von
-größtem zu kleinstem Wert zwischen 5 und \SI{2000}{\hertz}.
+fensterunabhängig (\tab{tab:spektrenfenster} in
+Abschnitt~\ref{sec:sd-vergleich}). Entscheidend ist hier der Leckeffekt:
+Die Stoßfolge ist in keinem Block periodisch, beim Rechteckfenster gelangt
+daher Leistung starker Frequenzbereiche über die hohen Nebenmaxima in
+benachbarte schwache Bereiche. \abb{fig:v4fenster} zeigt das an der
+Antiresonanz der Einleitung bei \SI{376}{\hertz}. Mit Hanning und Flattop
+ist sie ein tiefer Einbruch, mit dem Rechteckfenster wird sie durch Leckage
+aus der benachbarten Resonanz aufgefüllt. Die Dynamik, also der Abstand
+zwischen größtem und kleinstem Wert von $\Gxx$ bis \SI{2}{\kilo\hertz},
+sinkt dadurch von
+\SI{54}{\decibel} (Hanning) auf \SI{47}{\decibel}. In der Balkenmitte gibt es
+keinen so tiefen Einbruch, dort liefern alle drei Fenster nahezu dasselbe
+Ergebnis.
 
-An der Einleitung beträgt die Dynamik mit Hanning \SI{54}{\decibel}, mit dem
-Rechteckfenster nur \SI{47}{\decibel}. Mit Hanning und Flattop liegt der
-tiefste Punkt in der Antiresonanz bei \SI{376}{\hertz}. Mit dem
-Rechteckfenster wird dieser Einbruch durch Leckage aus der benachbarten
-Resonanz so weit aufgefüllt, dass er nicht mehr das Minimum ist
-(\abb{fig:v4fenster} links). Flattop liegt wegen seiner breiten Hauptkeule
-mit \SI{52}{\decibel} etwas unter Hanning. Bei der Kraft und in der
-Balkenmitte gibt es unterhalb von \SI{2}{\kilo\hertz} keinen so tiefen
-Einbruch. Das Minimum liegt dort am oberen Bandende, und alle drei Fenster
-liefern bis auf \SI{1}{\decibel} dieselbe Dynamik.
-
-In der App war für diese Messung das Rechteckfenster eingestellt. Das
-betrifft nur die Live-Darstellung, die gespeicherten Rohdaten sind davon
-unabhängig. Für die Auswertung der Stoßfolge ist Hanning die richtige Wahl,
-das Rechteckfenster wäre ungünstig. Damit Stöße am
-Blockrand durch das Hanning-Fenster nicht unterdrückt werden, ist zusätzlich
-Überlappung nötig, wie sie in Abschnitt~\ref{sec:versuch4} verwendet wird.
-
-\begin{figure}[!htb]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{V4_fenster}
   \caption{$\Gxx$ des verrauschten Signals mit drei Fenstern,
@@ -885,23 +886,12 @@ Blockrand durch das Hanning-Fenster nicht unterdrückt werden, ist zusätzlich
   oberen Bandende.}
   \label{fig:v4fenster}
 \end{figure}
-\begin{table}[H]
-  \centering
-  \caption{Dynamik von $\Gxx$ in dB zwischen 5 und \SI{2000}{\hertz} beim
-  verrauschten Signal, $\Delta f=\SI{1}{\hertz}$, \SI{66.7}{\percent}
-  Überlappung, und Lage des kleinsten Werts mit Hanning.}
-  \label{tab:v4fenster}
-  \small
-  \begin{tabular}{lrrrr}
-    \toprule
-    Kanal & Rechteck & Hanning & Flattop & $f_\text{min}$ in Hz \\
-    \midrule
-    \tabinput{tab_V4_fenster}
-    \bottomrule
-  \end{tabular}
-\end{table}
 
-\paragraph{Fazit Fensterfunktion.} Die Fensterfunktion bestimmt den
+Für die Auswertung der Stoßfolge ist daher Hanning mit Überlappung die
+richtige Wahl.
+
+\subsubsection{Fazit Fensterfunktion}
+Die Fensterfunktion bestimmt den
 Kompromiss zwischen Amplitudengenauigkeit, Frequenzselektivität und Dynamik.
 Rechteck nur bei Signalen, die exakt periodisch im Block sind, oder bei
 Impulsen, die vollständig im Block abklingen (Versuch~3). Hanning als
@@ -909,32 +899,36 @@ Standard für unbekannte bzw.\ breitbandige Signale. Flattop für die genaue
 Amplitudenbestimmung sinusförmiger Signale. Ergebnisse sind nur bei gleicher
 Fensterung vergleichbar.
 
+\FloatBarrier
 % ------------------------------------------------------------------
 \subsection{Einfluss der Frequenzauflösung}
 % ------------------------------------------------------------------
+\subsubsection{Sinusanregung 500\,Hz (Versuch~1)}\label{sec:aufl-sinus}
+\daten{\texttt{T155711} (\SI{0.25}{\hertz}), \texttt{T155809} (\SI{1}{\hertz}), \texttt{T155850} (\SI{4}{\hertz}), je \SI{4.5}{\second}, $f_s=\SI{3200}{\hertz}$ $\cdot$ Einleitung $\cdot$ Hanning, \SI{66.7}{\percent} Überlappung.}
 
-\paragraph{Periodisches Signal.} \abb{fig:aufloesungsinus} und
-\tab{tab:aufloesung} zeigen die \SI{500}{\hertz}-Messungen aus Versuch~1,
-jeweils mit der bei der Messung eingestellten Auflösung $\Delta f = 0{,}25$,
-1 und \SI{4}{\hertz} ausgewertet (Hanning). Die Amplitude der Linie ist
-unabhängig von $\Delta f$ (\SI{11.4}{\metre\per\second\squared}), die
-Linienbreite skaliert dagegen mit $\Delta f$. Gleichzeitig wächst die nötige
-Blockdauer $T=1/\Delta f$: Bei $\Delta f=\SI{0.25}{\hertz}$ ist ein Block
-\SI{4}{\second} lang, sodass die \SI{4.5}{\second} lange Messung nur
-\emph{einen} Block ohne Mittelung liefert; bei \SI{4}{\hertz} sind es 52
-Mittelungen. Genau an diesem Zusammenhang scheiterte die ausgeschiedene
-Messung \texttt{T155705}: Mit \SI{3.5}{\second} ist sie kürzer als ein Block
-und mit \SI{0.25}{\hertz} gar nicht auswertbar. Der Rauschboden von $\Sx$
-steigt mit $\sqrt{\Delta f}$, da in eine breitere Linie mehr Rauschleistung
-fällt.
+\abb{fig:aufloesungsinus} zeigt die \SI{500}{\hertz}-Messungen aus
+Versuch~1, jeweils mit der bei der Messung eingestellten Auflösung
+$\Delta f = 0{,}25$, 1 und \SI{4}{\hertz} ausgewertet (Hanning). Die
+Amplitude der Linie ist unabhängig von $\Delta f$
+(\SI{11.4}{\metre\per\second\squared}, etwas mehr als bei \texttt{T155748} in
+Abschnitt~\ref{sec:fenster-sinus}, weil die Anregung zwischen den Messungen
+schwankt). Die Linienbreite skaliert dagegen mit $\Delta f$.
 
-\begin{figure}[!htb]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\textwidth]{A3_aufloesung_sinus}
   \caption{Betragsspektrum der \SI{500}{\hertz}-Messungen (Einleitung,
   Hanning) bei verschiedenen Frequenzauflösungen.}
   \label{fig:aufloesungsinus}
 \end{figure}
+
+Gleichzeitig wächst die nötige Blockdauer $T=1/\Delta f$
+(\tab{tab:aufloesung}): Bei $\Delta f=\SI{0.25}{\hertz}$ ist ein Block
+\SI{4}{\second} lang, sodass die \SI{4.5}{\second} lange Messung nur
+\emph{einen} Block ohne Mittelung liefert; bei \SI{4}{\hertz} sind es 52
+Mittelungen. Genau an diesem Zusammenhang scheiterte die ausgeschiedene
+Messung \texttt{T155705}: Mit \SI{3.5}{\second} ist sie kürzer als ein Block
+und mit \SI{0.25}{\hertz} gar nicht auswertbar.
 
 \begin{table}[H]
   \centering
@@ -951,8 +945,11 @@ fällt.
   \end{tabular}
 \end{table}
 
-\paragraph{Auflösung von Resonanzen.} \abb{fig:aufloesungres} zeigt den
-Betrag der Übertragungsfunktion Balkenmitte/Kraft aus einer Impulsmessung,
+\subsubsection{Impulsanregung (Versuch~3)}\label{sec:aufl-impuls}
+\daten{\texttt{T161303} $\cdot$ Übertragungsfunktion Balkenmitte/Kraft $\cdot$ ein Block ab dem Impuls, Blockdauer \SI{62.5}{\milli\second} bis \SI{4}{\second} ($\Delta f=16$ bis \SI{0.25}{\hertz}) $\cdot$ Rechteckfenster, keine Mittelung.}
+
+\abb{fig:aufloesungres} zeigt den
+Betrag der Übertragungsfunktion Balkenmitte/Kraft aus der Impulsmessung,
 berechnet aus einem einzigen Block ab dem Impuls mit Blockdauern zwischen
 \SI{62.5}{\milli\second} und \SI{4}{\second}. Mit $\Delta f = \SI{16}{\hertz}$
 ist die Kurve glatt, Resonanzspitzen werden aber verbreitert und abgeflacht;
@@ -964,16 +961,20 @@ Impulsversuch ist die im Protokoll eingestellte Auflösung von
 \SI{0.25}{\hertz} daher ungünstig; die Blockdauer sollte an die Abklingzeit
 angepasst werden.
 
-\begin{figure}[!htb]
+\begin{figure}[h]
   \centering
-  \includegraphics[width=\textwidth]{A3_aufloesung_resonanzen}
+  \includegraphics[width=0.85\textwidth]{A3_aufloesung_resonanzen}
   \caption{Betrag der Übertragungsfunktion Balkenmitte/Kraft (Messung
   \texttt{T161303}) bei verschiedenen Frequenzauflösungen (ein Block,
   Rechteckfenster). Unten Ausschnitt 450\ldots\SI{650}{\hertz}.}
   \label{fig:aufloesungres}
 \end{figure}
 
-\paragraph{Zeit-Frequenz-Unschärfe.} Beim verrauschten Signal mit
+\FloatBarrier
+\subsubsection{Verrauschtes Signal (Versuch~4)}\label{sec:v4aufloesung}
+\daten{\texttt{T162024} $\cdot$ Spektrogramm: Einleitung, Hanning, \SI{90}{\percent} Überlappung, $\Delta f=0{,}5$ bis \SI{32}{\hertz}.}
+
+Beim verrauschten Signal mit
 wechselnder Stoßintensität wird der Zielkonflikt nach
 Gl.~\eqref{eq:unschaerfe} sichtbar (\abb{fig:spektrogramm}). Mit
 $\Delta f=\SI{0.5}{\hertz}$ ($T=\SI{2}{\second}$) sind die Frequenzen fein
@@ -993,58 +994,9 @@ bestimmen ist nicht möglich.
   \label{fig:spektrogramm}
 \end{figure}
 
-\paragraph{Resonanzen im verrauschten Signal.}\label{sec:v4aufloesung}
-Beim verrauschten Signal aus Versuch~4 wirkt sich die Frequenzauflösung auch
-auf die Übertragungsfunktion aus. \abb{fig:v4aufloesung} und
-\tab{tab:v4aufloesung} zeigen die Inertanz der Balkenmitte, bestimmt wie in
-Abschnitt~\ref{sec:position}, für $\Delta f$ von 0,5, 2 und
-\SI{8}{\hertz}. Aus den \SI{31}{\second} ergeben sich mit
-\SI{66.7}{\percent} Überlappung 44, 184 und 742 Mittelungen.
-
-Die Resonanz bei rund \SI{530}{\hertz} ist schmal. Ihr Maximum steigt von
-\SI{12.9}{(\metre\per\second\squared)\per\newton} bei \SI{2}{\hertz} auf
-19,5 bei \SI{0.5}{\hertz}, bei \SI{8}{\hertz} wird es auf 6,6 abgeflacht und
-damit gegenüber der feinsten Auflösung um rund zwei Drittel unterschätzt.
-Bei \SI{986}{\hertz} ist der Effekt kleiner, das Maximum sinkt von 11,3 auf
-7,7. Zugleich verschiebt sich die Lage des Maximums mit der Auflösung von
-526 über 530 auf \SI{536}{\hertz}. Ob 19,5 schon dem wahren Wert entspricht,
-lässt sich ohne noch feinere Auflösung nicht sagen.
-
-Im Median bis \SI{2}{\kilo\hertz} liegt die Kohärenz bei allen drei
-Auflösungen bei 0,99. In den Resonanzen bricht sie bei \SI{8}{\hertz} aber
-stark ein. Ursache ist der Auflösungsfehler: Die Übertragungsfunktion ändert
-sich innerhalb einer Linie stark, und ein Block von \SI{0.125}{\second} ist
-kurz gegenüber dem Abklingen der Resonanz. Eine niedrige Kohärenz in einer
-Resonanz bedeutet also nicht immer Störrauschen. Die in
-Abschnitt~\ref{sec:position} verwendeten \SI{2}{\hertz} sind ein Kompromiss
-aus Auflösung und Anzahl der Mittelungen.
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{V4_aufloesung}
-  \caption{Inertanz der Balkenmitte aus dem verrauschten Signal bei drei
-  Frequenzauflösungen, $H_1$-Schätzer, Hanning, \SI{66.7}{\percent}
-  Überlappung; unten die zugehörige Kohärenz.}
-  \label{fig:v4aufloesung}
-\end{figure}
-\begin{table}[H]
-  \centering
-  \caption{Maxima der Inertanz $|a_\text{Mitte}/F|$ in
-  \si{(\metre\per\second\squared)\per\newton} um 530 und \SI{986}{\hertz}
-  und Median der Kohärenz bis \SI{2}{\kilo\hertz} abhängig von der
-  Frequenzauflösung.}
-  \label{tab:v4aufloesung}
-  \small
-  \begin{tabular}{rrrrrrrr}
-    \toprule
-    $\Delta f$ in Hz & $T$ in s & $n_d$ & $f_1$ in Hz & $|H(f_1)|$ & $f_2$ in Hz & $|H(f_2)|$ & $\gamma^2$ Median \\
-    \midrule
-    \tabinput{tab_V4_aufloesung}
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-\paragraph{Fazit Frequenzauflösung.} Die Frequenzauflösung legt über
+\FloatBarrier
+\subsubsection{Fazit Frequenzauflösung}
+Die Frequenzauflösung legt über
 $T = 1/\Delta f$ die Blockdauer fest. Feine Auflösung trennt benachbarte
 Frequenzen, benötigt aber lange stationäre Messungen und liefert bei gegebener
 Messdauer wenige Mittelungen sowie eine schlechte Zeitauflösung. Bei
@@ -1053,42 +1005,45 @@ Auflösung verschmiert Frequenzen, erlaubt aber viele Mittelungen und das
 Verfolgen zeitlicher Änderungen. $\Delta f$ und Messdauer müssen gemeinsam an
 Signal und Fragestellung angepasst werden.
 
+\FloatBarrier
 % ------------------------------------------------------------------
 \subsection{Einfluss der Spektraldarstellung}
 % ------------------------------------------------------------------
+\subsubsection{Sinus und verrauschtes Signal im Vergleich (Versuch~1 und~4)}\label{sec:sd-vergleich}
+\daten{\texttt{T155748} (Sinus, \SI{4.5}{\second}) und \texttt{T162024} (verrauscht, \SI{31}{\second}) $\cdot$ Einleitung $\cdot$ Variation der Auflösung: Hanning, $\Delta f=0{,}25$, 1 und \SI{4}{\hertz} $\cdot$ Variation des Fensters: $\Delta f=\SI{1}{\hertz}$, Rechteck, Hanning, Flattop.}
 
 \paragraph{Variation der Frequenzauflösung.} \abb{fig:sxsxxgxx} stellt
-$\Sx$, $\Sxx$ und $\Gxx$ eines periodischen (links, Sinus \SI{500}{\hertz})
-und eines breitbandigen Signals (rechts, verrauschtes Signal) für drei
-Frequenzauflösungen gegenüber, \tab{tab:spektrendf} fasst die Kennwerte
+$\Sx$, $\Sxx$ und $\Gxx$ des Sinus (V1, \SI{500}{\hertz}, links) und des
+verrauschten Signals (V4, rechts) für drei Frequenzauflösungen gegenüber, \tab{tab:spektrendf} fasst die Kennwerte
 zusammen:
+
+\begin{figure}[!htb]
+  \centering
+  \includegraphics[width=\textwidth]{A4_sx_sxx_gxx}
+  \caption{$\Sx$, $\Sxx$ und $\Gxx$ (Einleitung, Hanning) des Sinus (V1,
+  links, \texttt{T155748}) und des verrauschten Signals (V4, rechts,
+  \texttt{T162024}) bei verschiedenen Frequenzauflösungen.}
+  \label{fig:sxsxxgxx}
+\end{figure}
+
 \begin{itemize}
-  \item \textbf{Betragsspektrum $\Sx$:} Die Amplitude der periodischen Linie
+  \item \textbf{Betragsspektrum $\Sx$:} Die Amplitude der Sinuslinie
         ist unabhängig von $\Delta f$ (\SI{11.0}{\metre\per\second\squared})
         und entspricht direkt der Sinusamplitude. Der Rauschboden und das
-        gesamte breitbandige Spektrum steigen dagegen mit $\sqrt{\Delta f}$
+        gesamte Spektrum des verrauschten Signals steigen dagegen mit $\sqrt{\Delta f}$
         (Faktor 2 je Vervierfachung).
   \item \textbf{Autoleistungsspektrum $\Sxx$:} Quadrat von $\Sx$; die
-        Linienwerte sind konstant (Amplitude$^2$), der breitbandige Anteil
+        Linienwerte sind konstant (Amplitude$^2$), das verrauschte Signal
         steigt proportional zu $\Delta f$. Durch das Quadrieren treten
         energiereiche Bereiche stärker hervor.
-  \item \textbf{Leistungsdichte $\Gxx$:} Der breitbandige Anteil und der
+  \item \textbf{Leistungsdichte $\Gxx$:} Das verrauschte Signal und der
         Rauschboden sind unabhängig von $\Delta f$ (die drei Kurven rechts
-        liegen übereinander). Die Höhe der periodischen Linie skaliert
+        liegen übereinander). Die Höhe der Sinuslinie skaliert
         dagegen mit $1/B_\text{eff}$ (161, 40 und
         \SI{10}{(\metre\per\second\squared)^2\per\hertz}), da die gesamte
         Leistung des Sinus auf eine Linie der Breite $B_\text{eff}$ verteilt
         wird.
 \end{itemize}
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{A4_sx_sxx_gxx}
-  \caption{$\Sx$, $\Sxx$ und $\Gxx$ (Einleitung, Hanning) eines periodischen
-  (links, \texttt{T155748}) und eines breitbandigen Signals (rechts,
-  \texttt{T162024}) bei verschiedenen Frequenzauflösungen.}
-  \label{fig:sxsxxgxx}
-\end{figure}
 
 \begin{table}[H]
   \centering
@@ -1109,34 +1064,34 @@ zusammen:
 \end{table}
 
 Der etwas geringere Rauschboden von $\Gxx$ bei $\Delta f=\SI{0.25}{\hertz}$
-ist eine Folge der fehlenden Mittelung (nur ein Block): Der Median eines
-ungemittelten Rauschspektrums liegt systematisch unter dessen Mittelwert.
+folgt aus der fehlenden Mittelung (nur ein Block).
 
+\FloatBarrier
 \paragraph{Variation der Fensterfunktion.} Dasselbe Verhalten zeigt sich bei
 Variation des Fensters (\abb{fig:fenstersxgxx}, \tab{tab:spektrenfenster}):
-$\Sx$ liefert für die periodische Linie mit allen Fenstern dieselbe Amplitude,
-$\Gxx$ dagegen fällt mit wachsendem $B_\text{eff}$. Beim breitbandigen Signal
+$\Sx$ liefert für die Sinuslinie mit allen Fenstern dieselbe Amplitude,
+$\Gxx$ dagegen fällt mit wachsendem $B_\text{eff}$. Beim verrauschten Signal
 ist es umgekehrt: $\Gxx$ ist nahezu fensterunabhängig, $\Sx$ steigt mit
 $\sqrt{B_\text{eff}/\Delta f}$ (Hanning $\times 1{,}18$, Flattop
 $\times 1{,}85$ gegenüber Rechteck).
 
 \begin{figure}[!htb]
   \centering
-  \includegraphics[width=\textwidth]{A4_fenster_sx_gxx}
+  \includegraphics[width=0.9\textwidth]{A4_fenster_sx_gxx}
   \caption{$\Sx$ (oben) und $\Gxx$ (unten) mit verschiedenen Fenstern bei
-  $\Delta f=\SI{1}{\hertz}$; links periodisches, rechts breitbandiges Signal.}
+  $\Delta f=\SI{1}{\hertz}$; links Sinus (V1), rechts verrauschtes Signal (V4).}
   \label{fig:fenstersxgxx}
 \end{figure}
 
-\begin{table}[H]
+\begin{table}[!htb]
   \centering
-  \caption{Einfluss des Fensters ($\Delta f=\SI{1}{\hertz}$): periodische Linie
-  bei \SI{500}{\hertz} und Mittelwert des breitbandigen Signals im Bereich
-  200\ldots\SI{1000}{\hertz}.}
+  \caption{Einfluss des Fensters ($\Delta f=\SI{1}{\hertz}$): Sinuslinie
+  bei \SI{500}{\hertz} (V1) und Mittelwert des verrauschten Signals (V4) im
+  Bereich 200\ldots\SI{1000}{\hertz}.}
   \label{tab:spektrenfenster}
   \begin{tabular}{lrrrrr}
     \toprule
-     & & \multicolumn{2}{c}{periodisch, \SI{500}{\hertz}} & \multicolumn{2}{c}{breitbandig, 200\ldots\SI{1000}{\hertz}} \\
+     & & \multicolumn{2}{c}{Sinus (V1), \SI{500}{\hertz}} & \multicolumn{2}{c}{verrauscht (V4), 200\ldots\SI{1000}{\hertz}} \\
     \cmidrule(lr){3-4}\cmidrule(lr){5-6}
     Fenster & $B_\text{eff}$ in Hz & $\Sx$ & $\Gxx$ & $\Sx$ & $\Gxx$ \\
     \midrule
@@ -1147,7 +1102,7 @@ $\times 1{,}85$ gegenüber Rechteck).
 
 \paragraph{Energiebilanz.} Nach Parseval muss die Fläche unter $\Gxx$ dem
 Quadrat des Effektivwerts entsprechen. \tab{tab:parseval} bestätigt dies für
-das periodische Signal mit allen Fenstern auf \SI{0.1}{\percent}. Beim
+den Sinus mit allen Fenstern auf \SI{0.1}{\percent}. Beim
 verrauschten Signal liegen die Abweichungen bei bis zu \SI{5}{\percent}:
 Durch die Überlappung werden die Werte am Anfang und Ende der Messung
 geringer gewichtet, und gerade dort treten kräftige Stöße auf; das Signal ist
@@ -1155,9 +1110,9 @@ nicht stationär. Wird der Effektivwert dagegen aus $\Sxx$ berechnet, ist er
 nur beim Rechteckfenster korrekt und wird sonst um den Faktor
 $\sqrt{B_\text{eff}/\Delta f}$ überschätzt (Hanning $\sqrt{1{,}5}$, Flattop
 $\sqrt{3{,}77}$). Die Amplitudenkorrektur mit $F_M$ verfälscht also die
-Signalenergie -- wie in der Versuchsunterlage angegeben.
+Signalenergie.
 
-\begin{table}[H]
+\begin{table}[!htb]
   \centering
   \caption{Effektivwert der Beschleunigung an der Einleitung in
   \si{\metre\per\second\squared} aus dem Zeitsignal und aus den Spektren
@@ -1172,92 +1127,41 @@ Signalenergie -- wie in der Versuchsunterlage angegeben.
   \end{tabular}
 \end{table}
 
-% ------------------------------------------------------------------
-\paragraph{Verrauschtes Signal aus Versuch~4.}\label{sec:versuch4}
-Mit \SI{31}{\second} ist die Messung \texttt{T162024} die längste des
-Versuchs. Sie wurde mit $f_s=\SI{51.2}{\kilo\hertz}$ aufgezeichnet, in der
-App waren \SI{1}{\hertz} Frequenzauflösung und das Rechteckfenster
-eingestellt. Im Folgenden werden der Signalcharakter, die
-Spektraldarstellungen aller drei Kanäle und der Einfluss der Mittelung
-untersucht. Soweit nicht anders angegeben, gilt $\Delta f=\SI{1}{\hertz}$
-mit Hanning-Fenster und \SI{66.7}{\percent} Überlappung.
+\FloatBarrier
+\subsubsection{Verrauschtes Signal (Versuch~4)}\label{sec:versuch4}
+\daten{\texttt{T162024} $\cdot$ alle drei Kanäle $\cdot$ Hanning, $\Delta f=\SI{1}{\hertz}$, \SI{66.7}{\percent} Überlappung (91 Mittelungen).}
 
-\paragraph{Signalcharakter und Stationarität.} \abb{fig:v4zeit} zeigt die
-Zeitsignale mit dem gleitenden Effektivwert über \SI{1}{\second} und die
-Amplitudenverteilung, \tab{tab:v4statistik} enthält die Kennwerte. Es
-handelt sich nicht um Gaußsches Rauschen, sondern um eine unregelmäßige
-Stoßfolge. Der Crestfaktor liegt zwischen 9 für die Kraft und 22 für die
-Balkenmitte, bei Gaußschem Rauschen dieser Länge wären Werte um 5 zu
-erwarten. Die Kurtosis beträgt 9 bis 15 statt 3, entsprechend breit sind die
-Flanken der Amplitudenverteilung. Der gleitende Effektivwert der Kraft
-schwankt zwischen \SI{0.12}{\newton} und \SI{1.7}{\newton}. Laute Phasen von
-0 bis \SI{4}{\second} und von 19 bis \SI{29}{\second} wechseln sich mit einer
-ruhigen Phase von 5 bis \SI{18}{\second} ab, das Signal ist also nicht
-stationär. Der Gleichanteil an der Einleitung von
-\SI{2.6}{\metre\per\second\squared} bestätigt den in Abschnitt~3
-beschriebenen Sensor-Offset und wird vor der Analyse entfernt.
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{V4_zeit_statistik}
-  \caption{Verrauschtes Signal \texttt{T162024}: links Zeitsignale mit
-  dreifachem gleitendem Effektivwert über \SI{1}{\second}, rechts normierte
-  Amplitudenverteilung im Vergleich zur Gaußverteilung.}
-  \label{fig:v4zeit}
-\end{figure}
-\begin{table}[H]
-  \centering
-  \caption{Kennwerte des verrauschten Signals. Effektivwert $\tilde x$ und
-  Spitzenwert $\hat x$ ohne Gleichanteil, $\tilde x_\text{1\,s}$ ist der
-  Bereich des Effektivwerts über \SI{1}{\second}.}
-  \label{tab:v4statistik}
-  \small
-  \begin{tabular}{llrrrrrc}
-    \toprule
-    Kanal & Einheit & Mittelwert & $\tilde x$ & $\hat x$ & Crestfaktor & Kurtosis & $\tilde x_\text{1\,s}$ min\ldots max \\
-    \midrule
-    \tabinput{tab_V4_statistik}
-    \bottomrule
-  \end{tabular}
-\end{table}
+Beim verrauschten Signal werden zusätzlich alle drei Kanäle über den
+gesamten Frequenzbereich betrachtet. Den Signalcharakter beschreibt Abschnitt~\ref{sec:v4signal}.
 
 \paragraph{Spektraldarstellungen aller Kanäle.} \abb{fig:v4spektren} stellt
-$\Sx$, $\Sxx$ und $\Gxx$ bis $f_s/2=\SI{25.6}{\kilo\hertz}$ dar,
-\tab{tab:v4baender} gibt die Effektivwerte in Frequenzbändern an. Bei fester
+$\Sx$, $\Sxx$ und $\Gxx$ bis $f_s/2=\SI{25.6}{\kilo\hertz}$ dar. Bei fester
 Parametrierung unterscheiden sich die drei Darstellungen nur um einen
-konstanten Faktor: $\Sxx$ ist das Quadrat von $\Sx$, und nach der
-Versuchsunterlage gilt $\Gxx=\Sxx/(2B_\text{eff})$ mit
-$B_\text{eff}=\SI{1.5}{\hertz}$. Resonanzen und Einbrüche liegen deshalb in
-allen drei Darstellungen bei denselben Frequenzen. Durch das Quadrieren
-erscheinen Pegelunterschiede in $\Sxx$ und $\Gxx$ doppelt so groß wie in
-$\Sx$.
-
-Die Leistung konzentriert sich auf tiefe Frequenzen. Bei der Kraft liegen
-\SI{90}{\percent} unterhalb von \SI{200}{\hertz}, die größten Linien treten
-bei 12 bis \SI{15}{\hertz} und 28 bis \SI{31}{\hertz} auf. Bei den
-Beschleunigungen entfällt rund die Hälfte der Leistung auf den Bereich unter
-\SI{200}{\hertz} und weitere 42 bis \SI{46}{\percent} auf 200 bis
-\SI{1000}{\hertz}, wo auch die in Abschnitt~\ref{sec:position} gefundenen
-Strukturresonanzen liegen. Oberhalb von \SI{2}{\kilo\hertz} liegen weniger
-als \SI{1.2}{\percent} der Leistung.
-
-Nur aus $\Gxx$ lässt sich der Effektivwert eines Frequenzbands direkt als
-$\tilde x_\text{Band}=\sqrt{\sum\Gxx\,\Delta f}$ berechnen, bei $\Sx$ und
-$\Sxx$ müssen dafür $B_\text{eff}$ und $\Delta f$ bekannt sein. Die Summe
-über alle Bänder liegt um \SI{0.8}{\percent} bis \SI{3.3}{\percent} unter
-dem Effektivwert des Zeitsignals. Vermutlich werden wie in
-\tab{tab:parseval} die kräftigen Stöße zu Beginn der Messung durch Fenster
-und Blockeinteilung geringer gewichtet.
+konstanten Faktor ($\Sxx=\Sx^2$, $\Gxx=\Sxx/(2B_\text{eff})$ mit
+$B_\text{eff}=\SI{1.5}{\hertz}$). Resonanzen und Einbrüche liegen deshalb
+überall bei denselben Frequenzen, nur erscheinen Pegelunterschiede in $\Sxx$
+und $\Gxx$ durch das Quadrieren doppelt so groß.
 
 \begin{figure}[!htb]
   \centering
-  \includegraphics[width=\textwidth]{V4_sx_sxx_gxx}
+  \includegraphics[width=0.85\textwidth]{V4_sx_sxx_gxx}
   \caption{$\Sx$ oben, $\Sxx$ Mitte und $\Gxx$ unten für das verrauschte
   Signal; links Kraft, rechts Beschleunigungen, $\Delta f=\SI{1}{\hertz}$,
   Hanning, 91 Mittelungen.}
   \label{fig:v4spektren}
 \end{figure}
-\begin{table}[H]
+
+\paragraph{Bandeffektivwerte.} Nur aus $\Gxx$ lässt sich der Effektivwert
+eines Frequenzbands direkt als $\tilde x_\text{Band}=\sqrt{\sum\Gxx\,\Delta f}$
+berechnen (\tab{tab:v4baender}). Die Kraft hat \SI{90}{\percent} ihrer
+Leistung unter \SI{200}{\hertz}. Bei den Beschleunigungen ist es rund die
+Hälfte, weitere 42 bis \SI{46}{\percent} liegen zwischen 200 und
+\SI{1000}{\hertz} bei den Strukturresonanzen
+(\abb{fig:uebertragung}). Die Summe über alle Bänder liegt 0,8 bis
+\SI{3.3}{\percent} unter dem Effektivwert des Zeitsignals, aus demselben
+Grund wie in \tab{tab:parseval}.
+
+\begin{table}[!htb]
   \centering
   \caption{Effektivwerte des verrauschten Signals in Frequenzbändern aus
   $\Gxx$ und Anteil an der Gesamtleistung; Vergleich mit dem Effektivwert
@@ -1275,55 +1179,9 @@ und Blockeinteilung geringer gewichtet.
   \end{tabular}
 \end{table}
 
-\paragraph{Einfluss der Mittelung.} Bei $n_d$ unabhängigen Mittelungen
-beträgt der relative Zufallsfehler von $\Gxx$ $\varepsilon=1/\sqrt{n_d}$. Mit
-$\Delta f=\SI{1}{\hertz}$ ergeben sich aus der Messung 31 Blöcke ohne und 91
-Blöcke mit \SI{66.7}{\percent} Überlappung. \abb{fig:v4mittelung} zeigt $\Gxx$
-der Einleitung für eine wachsende Zahl von Blöcken ab Messbeginn. Als Maß für
-die Streuung dient die Standardabweichung gegenüber einem über 41 Linien
-geglätteten Verlauf im Band von 2 bis \SI{5}{\kilo\hertz}, die Werte stehen
-in \tab{tab:v4mittelung}. Die Glättung führt zu einer leichten
-Unterschätzung, für einen Block ergibt sich \num{0.91} statt 1.
-
-Die Streuung nimmt deutlich langsamer ab als $1/\sqrt{n_d}$. Mit 16 Blöcken
-liegt sie noch bei rund \SI{40}{\percent} statt \SI{25}{\percent}, weil
-wenige laute Blöcke den Mittelwert bestimmen. Gewichtet man jeden Block mit
-seiner Leistung $p_i$, erhält man die effektive Mittelungsanzahl
-$n_\text{eff}=(\sum p_i)^2/\sum p_i^2$. Mit $1/\sqrt{n_\text{eff}}$ lässt
-sich der gemessene Verlauf deutlich besser beschreiben, aus 31 Blöcken
-werden so effektiv nur 14. Außerdem verschiebt sich das Niveau von $\Gxx$
-mit der Mittelungsdauer, da die ersten Sekunden lauter sind als der
-Durchschnitt. Mit Überlappung sinkt die Streuung von \num{0.28} bei 31
-Blöcken auf \num{0.23} bei 61 und \num{0.22} bei 91 Blöcken. Der Schritt von
-\SI{50}{\percent} auf \SI{66.7}{\percent} bringt wenig, da stark überlappende
-Blöcke beim Hanning-Fenster nicht mehr unabhängig sind.
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{V4_mittelung}
-  \caption{$\Gxx$ der Einleitung beim verrauschten Signal; links Ausschnitt
-  für verschiedene Mittelungsanzahlen ohne Überlappung, rechts relativer
-  Zufallsfehler im Band 2\ldots\SI{5}{\kilo\hertz}.}
-  \label{fig:v4mittelung}
-\end{figure}
-\begin{table}[H]
-  \centering
-  \caption{Zufallsfehler von $\Gxx$ an der Einleitung im Band
-  2\ldots\SI{5}{\kilo\hertz} abhängig von der Mittelungsanzahl $n_d$:
-  theoretisch für stationäre Signale, mit effektiver Mittelungsanzahl
-  $n_\text{eff}$ und gemessen.}
-  \label{tab:v4mittelung}
-  \small
-  \begin{tabular}{lrrrrr}
-    \toprule
-    $n_d$ & Dauer in s & $1/\sqrt{n_d}$ & $n_\text{eff}$ & $1/\sqrt{n_\text{eff}}$ & $\varepsilon$ gemessen \\
-    \midrule
-    \tabinput{tab_V4_mittelung}
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-\paragraph{Fazit Spektraldarstellung.} $\Sx$ eignet sich für periodische
+\FloatBarrier
+\subsubsection{Fazit Spektraldarstellung}
+$\Sx$ eignet sich für periodische
 (diskrete) Signale, da Amplituden direkt ablesbar sind; die Werte
 breitbandiger Anteile hängen jedoch von $\Delta f$ und Fenster ab. $\Sxx$
 betont energiereiche Frequenzbereiche, ist aber ebenso parameterabhängig.
@@ -1336,30 +1194,27 @@ daher stets mit angegeben werden.
 Das verrauschte Signal zeigt außerdem, dass
 $\Sx$, $\Sxx$ und $\Gxx$ bei fester Parametrierung dieselbe Information
 enthalten, Bandeffektivwerte und Energiebilanz aber nur aus $\Gxx$ direkt
-folgen. Bei nicht stationären Signalen wirken weniger Mittelungen, als
-Blöcke vorhanden sind, hier 14 statt 31. Der Zufallsfehler bleibt dadurch
-auch mit Überlappung bei rund 22 bis \SI{28}{\percent}. Für belastbare
-Leistungsdichten muss länger gemessen oder stationär angeregt werden, und
-die Anzahl der Mittelungen und die Überlappung sind immer anzugeben.
+folgen.
 
+\FloatBarrier
 % ------------------------------------------------------------------
 \subsection{Einfluss der Sensorposition}\label{sec:position}
 % ------------------------------------------------------------------
-
-\paragraph{Erwartung.} Beim Kragbalken liegt das freie Ende für alle
+\subsubsection{Erwartung (ohne Messsignal)}\label{sec:pos-erwartung}
+Beim Kragbalken liegt das freie Ende für alle
 Biegeeigenformen in einem Schwingungsbauch. Der Sensor nahe dem
 Krafteinleitungspunkt misst daher annähernd die Antwort im Anregungspunkt
 selbst (Punktübertragungsfunktion): Resonanzen und Antiresonanzen wechseln
 sich hier ab, und in einer Antiresonanz bewegt sich der Anregungspunkt kaum,
 obwohl der übrige Balken schwingt. Die Balkenmitte liegt dagegen je nach
-Eigenform im Bauch oder in der Nähe eines Knotens. Für den idealen Kragbalken
-(ohne Zusatzmasse von Erreger und Kraftsensor) liegen die Knoten, gemessen von
-der Einspannung, bei $x/L \approx 0{,}78$ (2.~Eigenform), $0{,}50$ und $0{,}87$
-(3.~Eigenform) sowie $0{,}36$, $0{,}64$ und $0{,}91$ (4.~Eigenform)
-(Lösung der Euler-Bernoulli-Balkengleichung). Der Sensor in der Balkenmitte sitzt also praktisch im Knoten
-der 3.~Eigenform und kann diese kaum erfassen.
+Eigenform im Bauch oder in der Nähe eines Knotens. Beim idealen Kragbalken
+liegt sie z.\,B.\ praktisch im Knoten der 3.~Eigenform ($x/L \approx 0{,}50$)
+und kann diese kaum erfassen.
 
-\paragraph{Sinusanregung.} \abb{fig:positionen} vergleicht die
+\subsubsection{Sinusanregung 500\,Hz (Versuch~2)}\label{sec:pos-sinus}
+\daten{\texttt{T160501} ($f_s=\SI{51.2}{\kilo\hertz}$) $\cdot$ Einleitung und Balkenmitte $\cdot$ Flattop, $\Delta f=\SI{1}{\hertz}$.}
+
+\abb{fig:positionen} vergleicht die
 Betragsspektren an der Einleitung und in der Balkenmitte bei Sinusanregung
 mit \SI{51.2}{\kilo\hertz} (Flattop, um Amplitudenfehler auszuschließen).
 Beide Sensoren erfassen dieselben Frequenzen, aber mit deutlich
@@ -1397,38 +1252,65 @@ skalierte Kopie des Anregungsspektrums; die Rangfolge der Harmonischen
   \end{tabular}
 \end{table}
 
-\paragraph{Übertragungsfunktionen.} Aus dem verrauschten Signal (Versuch~4)
-werden mit dem $H_1$-Schätzer die Inertanzen $a/F$ an beiden Positionen und
-die Übertragungsfunktion Einleitung $\rightarrow$ Mitte bestimmt
-(\abb{fig:uebertragung}, 184 Mittelungen). Bis ca.\ \SI{2}{\kilo\hertz} ist
-die Kohärenz hoch (Median 0,92 bis 0,99), die Ergebnisse sind also
-belastbar. Die Inertanz der Einleitung bei \SI{501}{\hertz}
-(\SI{4.3}{(\metre\per\second\squared)\per\newton}) stimmt gut mit dem
-Verhältnis aus der Sinusmessung überein
-($\SI{11.0}{\metre\per\second\squared}/\SI{2.86}{\newton} \approx
-\SI{3.8}{(\metre\per\second\squared)\per\newton}$), ebenso das Verhältnis
-Mitte/Einleitung bei 501 und \SI{1002}{\hertz} (Punkte in
-\abb{fig:uebertragung}). Bei \SI{1503}{\hertz} und oberhalb von
-\SI{2}{\kilo\hertz} weichen die Sinuswerte deutlich ab; dort ist die
-Kohärenz zwischen den Beschleunigungen gering (0,66 bzw.\ teils unter 0,5).
-Bei \SI{1503}{\hertz} ist die Inertanz am Anregungspunkt mit
-\SI{1.4}{(\metre\per\second\squared)\per\newton} sehr klein
-(bei \SI{1002}{\hertz}: 10,7): Der Anregungspunkt liegt hier in der Nähe
-einer Antiresonanz und bewegt sich kaum, während die Balkenmitte deutlich
-schwingt. Genau das erklärt das große Verhältnis Mitte/Einleitung
-(\SI{+16}{\decibel}) in \tab{tab:positionen}. Zusätzlich enthält die
-Stoßanregung bei hohen Frequenzen wenig Energie.
+\subsubsection{Impulsanregung (Versuch~3)}\label{sec:pos-impuls}
+\daten{\texttt{T161233}, \texttt{T161303} $\cdot$ Inertanz $a/F$ an Einleitung und Balkenmitte $\cdot$ ein Block von \SI{0.25}{\second} ab dem Impuls, Rechteckfenster, $\Delta f=\SI{4}{\hertz}$, keine Mittelung.}
 
-Die Maxima der Inertanz in der Balkenmitte (\tab{tab:resonanzen}) markieren
-die Resonanzen des Balkens. Bei 530 und \SI{986}{\hertz} ist die Inertanz am
-Anregungspunkt mehr als doppelt so groß wie in der Balkenmitte, bei
-\SI{1260}{\hertz} dagegen kleiner. Dieses Muster passt zur Erwartung: Am
-freien Ende schwingen alle Eigenformen kräftig, während die Balkenmitte je
-nach Eigenform nahe einem Knoten (kleine Antwort) oder einem Bauch liegt.
-Eine eindeutige Zuordnung der gemessenen Resonanzen zu den Eigenformen ist
-ohne weitere Messpunkte nicht möglich, da die Masse von Erreger und
-Kraftsensor am freien Ende die Eigenfrequenzen und Eigenformen gegenüber dem
-idealen Kragbalken verschiebt.
+Aus den beiden Impulsmessungen lassen sich die Inertanzen an beiden
+Positionen bestimmen (\abb{fig:impulsuebertragung}). Die Kurven zeigen
+dieselben Tendenzen wie die Übertragungsfunktionen aus dem verrauschten
+Signal in Abschnitt~\ref{sec:v4position}, sind aber stark verrauscht. Ursache ist die geringe Energie des
+Impulses: Bei einer Spitzenkraft von nur \SI{0.75}{\newton} und einer Dauer
+von \SI{0.04}{\milli\second} verteilt sich die Kraft auf einen
+Frequenzbereich bis über \SI{10}{\kilo\hertz}, die Kraftdichte je Hertz ist
+entsprechend klein. Ohne Mittelung über mehrere Impulse ist das
+Signal-Rausch-Verhältnis zu gering; die Stoßfolge aus Versuch~4 liefert
+dagegen durch die Mittelung über 184 Blöcke deutlich bessere Ergebnisse
+(Abschnitt~\ref{sec:v4position}).
+
+\begin{figure}[!htb]
+  \centering
+  \includegraphics[width=\textwidth]{A5_impuls}
+  \caption{Inertanz an beiden Positionen aus den Impulsmessungen
+  \texttt{T161233} und \texttt{T161303} (Rechteckfenster, ein Block,
+  $\Delta f=\SI{4}{\hertz}$).}
+  \label{fig:impulsuebertragung}
+\end{figure}
+
+\FloatBarrier
+\subsubsection{Verrauschtes Signal (Versuch~4)}\label{sec:v4position}
+\daten{\texttt{T162024} $\cdot$ Kraft, Einleitung, Balkenmitte $\cdot$ Übertragungsfunktionen und $\Gxx$: $H_1$-Schätzer, Hanning, $\Delta f=\SI{2}{\hertz}$, \SI{66.7}{\percent} Überlappung (184 Mittelungen).}
+
+\paragraph{Leistungsdichte an beiden Positionen.} \abb{fig:v4positionen}
+zeigt $\Gxx$ an beiden Positionen und ihr Verhältnis
+$10\lg(G_{xx,\text{Mitte}}/G_{xx,\text{Einl.}})$. Bei 501 und
+\SI{1002}{\hertz} stimmt es mit \SI{-8.9}{\decibel} und \SI{-4.1}{\decibel}
+auf weniger als \SI{1}{\decibel} mit der Sinusanregung überein
+(\SI{-8.2}{\decibel} und \SI{-4.8}{\decibel}, \tab{tab:positionen}). Über der
+Frequenz schwankt das Verhältnis zwischen etwa \SI{-20}{\decibel} und
+\SI{+30}{\decibel}. Am größten ist es bei rund \SI{376}{\hertz} in der
+Antiresonanz der Einleitung, wo sich der Anregungspunkt kaum bewegt. Auch bei
+breitbandiger Anregung hängt das gemessene Spektrum also stark von der
+Sensorposition ab.
+
+\begin{figure}[!htb]
+  \centering
+  \includegraphics[width=0.85\linewidth]{V4_positionen}
+  \caption{Verrauschtes Signal (\texttt{T162024}), $\Gxx$ an der
+  Einleitung und in der Balkenmitte, $\Delta f=\SI{2}{\hertz}$, Hanning,
+  \SI{66.7}{\percent} Überlappung. Unten das Verhältnis Mitte zu
+  Einleitung, Punkte bei den Frequenzen aus \tab{tab:positionen}.}
+  \label{fig:v4positionen}
+\end{figure}
+
+\paragraph{Übertragungsfunktionen.} Mit gemessener Kraft lassen sich
+zusätzlich die Inertanzen $a/F$ an beiden Positionen bestimmen
+($H_1$-Schätzer, \abb{fig:uebertragung}). Bis ca.\ \SI{2}{\kilo\hertz} ist
+die Kohärenz hoch (Median 0,92 bis 0,99). Bei \SI{1503}{\hertz} ist die
+Inertanz am Anregungspunkt mit \SI{1.4}{(\metre\per\second\squared)\per\newton}
+sehr klein (bei \SI{1002}{\hertz}: 10,7). Der Anregungspunkt liegt hier nahe
+einer Antiresonanz und bewegt sich kaum, während die Balkenmitte schwingt.
+Das erklärt die \SI{+16}{\decibel} der 3.~Harmonischen in
+\tab{tab:positionen}.
 
 \begin{figure}[!htb]
   \centering
@@ -1441,107 +1323,9 @@ idealen Kragbalken verschiebt.
   \label{fig:uebertragung}
 \end{figure}
 
-\begin{table}[H]
-  \centering
-  \caption{Maxima der Inertanz in der Balkenmitte mit Kohärenz
-  $\gamma^2 \ge 0{,}8$ (Inertanzen in \si{(\metre\per\second\squared)\per\newton}).}
-  \label{tab:resonanzen}
-  \begin{tabular}{rrrr}
-    \toprule
-    $f$ in Hz & $|a_\text{Mitte}/F|$ & $|a_\text{Einl.}/F|$ & $\gamma^2_\text{Mitte}$ \\
-    \midrule
-    \tabinput{tab_resonanzen}
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-\paragraph{Impulsanregung.} Aus den beiden Impulsmessungen (Versuch~3)
-lassen sich die Inertanzen ebenfalls bestimmen (\abb{fig:impulsuebertragung},
-ein Block von \SI{0.25}{\second} ab dem Impuls). Die Kurven zeigen dieselben
-Tendenzen, sind aber stark verrauscht. Ursache ist die geringe Energie des
-Impulses: Bei einer Spitzenkraft von nur \SI{0.75}{\newton} und einer Dauer
-von \SI{0.04}{\milli\second} verteilt sich die Kraft auf einen
-Frequenzbereich bis über \SI{10}{\kilo\hertz}, die Kraftdichte je Hertz ist
-entsprechend klein. Ohne Mittelung über mehrere Impulse ist das
-Signal-Rausch-Verhältnis zu gering; die Stoßfolge aus Versuch~4 liefert
-dagegen durch die Mittelung über 184 Blöcke deutlich bessere Ergebnisse.
-
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=\textwidth]{A5_impuls}
-  \caption{Inertanz an beiden Positionen aus den Impulsmessungen
-  \texttt{T161233} und \texttt{T161303} (Rechteckfenster, ein Block,
-  $\Delta f=\SI{4}{\hertz}$).}
-  \label{fig:impulsuebertragung}
-\end{figure}
-
-\paragraph{Verrauschtes Signal aus Versuch~4.}\label{sec:v4position}
-Die Übertragungsfunktionen in \abb{fig:uebertragung} und
-\tab{tab:resonanzen} stammen aus der Messung \texttt{T162024}. Der Einfluss
-der Sensorposition ist für Versuch~4 damit bereits ausgewertet. Ergänzend
-zeigen die Bandeffektivwerte in \tab{tab:v4baender}, wie sich die Position
-auf das gemessene Signal auswirkt. Insgesamt ist der Effektivwert in der
-Balkenmitte mit \SI{1.44}{\metre\per\second\squared} um \SI{13}{\percent}
-kleiner als an der Einleitung mit \SI{1.66}{\metre\per\second\squared}. Im
-Band von 200 bis \SI{500}{\hertz} erreicht die Mitte nur \SI{74}{\percent}
-des Werts an der Einleitung, oberhalb von \SI{2}{\kilo\hertz} rund
-\SI{62}{\percent}, zwischen \SI{500}{\hertz} und \SI{2}{\kilo\hertz} dagegen
-rund \SI{90}{\percent}. In breiten Bändern gleichen sich die Unterschiede
-einzelner Frequenzen also weitgehend aus. Die Unterschiede von
-\SI{-8}{\decibel} bis \SI{+16}{\decibel} aus der Sinusanregung zeigen sich
-erst in der schmalbandigen Übertragungsfunktion. Bandeffektivwerte sind
-daher weniger empfindlich gegenüber der Sensorposition, ersetzen aber keine
-Übertragungsfunktion.
-
-Schmalbandig zeigt \abb{fig:v4positionen} die Leistungsdichtespektren $\Gxx$
-an beiden Positionen und ihr Verhältnis
-$10\lg(G_{xx,\text{Mitte}}/G_{xx,\text{Einl.}})$. Weil beide Sensoren
-von derselben Kraft angeregt werden, entspricht dieses Verhältnis dort, wo
-die Signale kohärent sind, dem Betrag der Übertragungsfunktion Einleitung
-$\rightarrow$ Mitte in Dezibel. Damit lässt es sich direkt mit den Werten
-der Sinusanregung in \tab{tab:positionen} vergleichen, \tab{tab:v4positionen}
-enthält es bei denselben Frequenzen. Bei 501 und \SI{1002}{\hertz} stimmen
-beide Messungen mit \SI{-8.9}{\decibel} und \SI{-4.1}{\decibel} gegenüber
-\SI{-8.2}{\decibel} und \SI{-4.8}{\decibel} auf weniger als
-\SI{1}{\decibel} überein. Auch bei der Stoßfolge erreicht die Balkenmitte
-hier also nur einen Bruchteil der Beschleunigung an der Einleitung. Bei
-\SI{1503}{\hertz} ist die Mitte mit \SI{+6.0}{\decibel} ebenfalls stärker
-als die Einleitung, die \SI{+15.7}{\decibel} der Sinusanregung werden aber
-nicht erreicht. Darüber weichen die Werte um bis zu \SI{5.5}{\decibel} ab.
-Das sind die Bereiche, in denen die Kohärenz zwischen den Beschleunigungen
-gering ist. Über der Frequenz schwankt das Verhältnis zwischen etwa
-\SI{-20}{\decibel} und \SI{+30}{\decibel}. Den größten Wert erreicht es bei
-rund \SI{376}{\hertz} in der Antiresonanz der Einleitung, wo sich der
-Anregungspunkt kaum bewegt. Auch bei breitbandiger Anregung hängt das
-gemessene Spektrum also stark von der Sensorposition ab. Für jede Messaufgabe muss die Sensorposition daher so gewählt
-werden, dass die interessierenden Frequenzen dort nicht in einem Knoten
-liegen.
-\begin{figure}[!htb]
-  \centering
-  \includegraphics[width=0.85\linewidth]{V4_positionen}
-  \caption{Verrauschtes Signal (\texttt{T162024}), $\Gxx$ an der
-  Einleitung und in der Balkenmitte, $\Delta f=\SI{2}{\hertz}$, Hanning,
-  \SI{66.7}{\percent} Überlappung. Unten das Verhältnis Mitte zu
-  Einleitung, Punkte bei den Frequenzen aus \tab{tab:positionen}.}
-  \label{fig:v4positionen}
-\end{figure}
-\begin{table}[H]
-  \centering
-  \captionof{table}{Verhältnis $10\lg(G_{xx,\text{Mitte}}/G_{xx,\text{Einl.}})$
-  der Stoßfolge, gemittelt über $\pm\SI{4}{\hertz}$, zum Vergleich mit der
-  Sinusanregung aus \tab{tab:positionen}.}
-  \label{tab:v4positionen}
-  \small
-  \begin{tabular}{rr}
-    \toprule
-    $f$ in Hz & Verhältnis in dB \\
-    \midrule
-    \tabinput{tab_V4_positionen}
-    \bottomrule
-  \end{tabular}
-\end{table}
-
-\paragraph{Fazit Sensorposition.} Das gemessene Spektrum ist immer das
+\FloatBarrier
+\subsubsection{Fazit Sensorposition}
+Das gemessene Spektrum ist immer das
 Produkt aus Anregung und Übertragungsverhalten der Struktur zwischen
 Anregungs- und Messort. Ein Sensor im Anregungspunkt sieht zudem
 Antiresonanzen, in denen sich nur der Rest der Struktur bewegt. Je nach
@@ -1552,9 +1336,8 @@ Sensor in einem Schwingungsknoten, wird die zugehörige Eigenform nicht
 erfasst. Messpunkte müssen daher bewusst gewählt werden (nicht in Knoten,
 möglichst an Stellen großer Schwingungsamplitude), und Ergebnisse
 verschiedener Messpunkte sind nur unter Angabe der Position vergleichbar.
-Zur Ermittlung von Strukturresonanzen ist eine Übertragungsfunktion mit
-gemessener Anregungskraft und ausreichender Mittelung vorzuziehen.
 
+\FloatBarrier
 % ==================================================================
 \section{Fehlerbetrachtung}
 % ==================================================================
@@ -1578,22 +1361,25 @@ gemessener Anregungskraft und ausreichender Mittelung vorzuziehen.
     die \SI{4.5}{\second} lange Messung nur einen Block ohne Mittelung; der
     Zufallsfehler $1/\sqrt{n_d}$ ist entsprechend groß. Die Impulsmessungen
     bestehen aus je einem einzelnen Impuls.
-  \item[Impulsanregung:] Mit \SI{0.75}{\newton} Spitzenkraft und
-    \SI{0.04}{\milli\second} Dauer bringt der Impuls sehr wenig Energie je
-    Frequenz ein. Die daraus bestimmten Inertanzen sind stark verrauscht und
-    dienen nur dem qualitativen Vergleich. Zwei Impulsmessungen mussten
+  \item[Impulsanregung:] Der Impuls bringt nur wenig Energie je Frequenz ein
+    (Abschnitt~\ref{sec:pos-impuls}). Die daraus bestimmten Inertanzen dienen
+    nur dem qualitativen Vergleich. Zwei Impulsmessungen mussten
     wiederholt werden; die Ursache ist nicht bekannt.
   \item[Übertragungsfunktionen:] Oberhalb von ca.\ \SI{2}{\kilo\hertz} und bei
     \SI{1503}{\hertz} ist die Kohärenz zwischen den Beschleunigungen gering,
-    dort sind die Werte unsicher. Beim nichtstationären Stoßsignal weicht die
-    Energiebilanz um bis zu \SI{5}{\percent} ab (\tab{tab:parseval}).
+    dort sind die Werte unsicher.
+  \item[Nichtstationarität:] Beim Stoßsignal aus Versuch~4 werden kräftige
+    Stöße am Anfang und Ende der Messung durch Fenster und Überlappung
+    geringer gewichtet. Die Energiebilanz weicht deshalb um bis zu
+    \SI{5}{\percent} ab (\tab{tab:parseval}).
   \item[Aufbau:] Die Positionen der Sensoren wurden nicht vermessen. Masse und
     Steifigkeit von Erreger, Kraftsensor und Beschleunigungsaufnehmern
     verändern Eigenfrequenzen und Eigenformen gegenüber dem idealen
-    Kragbalken; eine Zuordnung der Resonanzen zu Eigenformen ist daher nur
-    eingeschränkt möglich.
+    Kragbalken; die Knotenlage aus Abschnitt~\ref{sec:pos-erwartung} gilt
+    daher nur näherungsweise.
 \end{description}
 
+\clearpage
 % ==================================================================
 \section{Zusammenfassung}
 % ==================================================================
@@ -1609,13 +1395,12 @@ ist:
     AA-Filter erscheinen Harmonische bis \SI{5.5}{\kilo\hertz} mit voller
     Amplitude als scheinbare Linien unterhalb von \SI{1600}{\hertz}; das
     Messsystem filtert dies intern zuverlässig heraus. Bei Impulsen werden
-    Spitzenwerte bei \SI{3.2}{\kilo\hertz} um bis zu \SI{77}{\percent}
-    unterschätzt.
+    Spitzenwerte bei \SI{3.2}{\kilo\hertz} ohne Filter um bis zu
+    \SI{77}{\percent} unterschätzt, mit Filter um \SI{79}{\percent}.
     Bei der Stoßfolge aus Versuch~4 liegen
     höchstens \SI{2.3}{\percent} der Leistung oberhalb von
-    \SI{1600}{\hertz}, die Spitzenwerte werden bei \SI{3.2}{\kilo\hertz} um
-    bis zu \SI{55}{\percent} unterschätzt, der größte Stoß in der
-    Balkenmitte bis \SI{6.4}{\kilo\hertz} nur um \SI{1.4}{\percent}, siehe
+    \SI{1600}{\hertz}, die Spitzenwerte werden bei \SI{3.2}{\kilo\hertz} ohne
+    Filter um bis zu \SI{55}{\percent} unterschätzt, siehe
     Abschnitt~\ref{sec:v4abtastrate}.
   \item[Fensterfunktion:] bestimmt Amplitudenfehler und Leckeffekt. Liegt die
     Signalfrequenz zwischen zwei Linien, betragen die Fehler
@@ -1629,25 +1414,18 @@ ist:
     benachbarte Frequenzen, erfordert aber lange Messungen, liefert wenige
     Mittelungen und eine schlechte Zeitauflösung; bei abklingenden
     Signalen erhöht sie das Rauschen.
-    Bei der Stoßfolge aus Versuch~4 wird das
-    Maximum der Resonanz bei \SI{530}{\hertz} mit \SI{8}{\hertz} Auflösung um
-    rund zwei Drittel unterschätzt, siehe
-    Abschnitt~\ref{sec:v4aufloesung}.
+    Das Spektrogramm der Stoßfolge aus Versuch~4 zeigt, dass feine
+    Auflösung die zeitliche Struktur verschmiert und grobe die Frequenzen,
+    siehe Abschnitt~\ref{sec:v4aufloesung}.
   \item[Spektraldarstellung:] $\Sx$ gibt Sinusamplituden unabhängig von den
     Parametern wieder, $\Gxx$ breitbandige Signale. Nur $\Gxx$ erfüllt die
     Energiebilanz unabhängig vom Fenster.
-    Beim nicht stationären Stoßsignal aus
-    Versuch~4 mit Crestfaktoren von 9 bis 22 wirken statt 31 nur etwa 14
-    Mittelungen, der Zufallsfehler bleibt bei rund 22 bis \SI{28}{\percent},
-    siehe Abschnitt~\ref{sec:versuch4}.
   \item[Sensorposition:] Das Amplitudenverhältnis zwischen Einleitung und
     Balkenmitte schwankt zwischen \SI{-8}{\decibel} und \SI{+16}{\decibel};
     Resonanzen und Schwingungsknoten bestimmen, was ein Sensor
     \glqq sieht\grqq.
-    Beim verrauschten Signal aus Versuch~4 ist
-    der Effektivwert in der Balkenmitte insgesamt \SI{13}{\percent} kleiner
-    als an der Einleitung. Schmalbandig schwankt das Verhältnis zwischen
-    etwa \SI{-20}{\decibel} und \SI{+30}{\decibel}, bei 501 und
+    Beim verrauschten Signal aus Versuch~4 schwankt das Verhältnis
+    der Leistungsdichten zwischen etwa \SI{-20}{\decibel} und \SI{+30}{\decibel}, bei 501 und
     \SI{1002}{\hertz} stimmt es auf \SI{1}{\decibel} mit der Sinusanregung
     überein, siehe Abschnitt~\ref{sec:v4position}.
 \end{description}
@@ -1657,6 +1435,7 @@ Zeitsignal und Messdauer prüfen, Parameter ($f_s$, $\Delta f$, Fenster,
 dem Ergebnis dokumentieren -- nur bei gleicher Parametrierung sind Ergebnisse
 vergleichbar.
 
+\clearpage
 % ==================================================================
 \begin{thebibliography}{9}
   \bibitem{esefeld} Esefeld, B.: \emph{MTP/VTP Schwingungsanalyse},
@@ -1665,15 +1444,6 @@ vergleichbar.
   \bibitem{kuttner} Kuttner, T.; Rohnen, A.: \emph{Praxis der
     Schwingungsmessung -- Messtechnik und Signalanalyse mit MATLAB},
     2.~Aufl., Springer Vieweg, Wiesbaden, 2019.
-  \bibitem{zollner} Zollner, M.: \emph{Frequenzanalyse},
-    Autoren-Selbstverlag, Regensburg, 1999.
-  \bibitem{moeser} Möser, M. (Hrsg.): \emph{Messtechnik der Akustik},
-    Springer-Verlag, Berlin, 2010.
-  \bibitem{kammeyer} Kammeyer, K.\,D.: \emph{Digitale Signalverarbeitung},
-    6.~Aufl., Teubner, 2006.
-  \bibitem{din1311} DIN 1311:2000: \emph{Schwingungen und schwingungsfähige Systeme}.
-  \bibitem{din45662} DIN 45662:1996-12: \emph{Schwingungsmesseinrichtung --
-    Allgemeine Anforderungen und Begriffe}.
 \end{thebibliography}
 
 % ==================================================================
@@ -1688,8 +1458,8 @@ Funktionen der Signal Processing Toolbox (\texttt{hann}, \texttt{flattopwin},
 \texttt{resample}, \texttt{findpeaks}). Die Zuordnung der Messdateien und die
 automatische Prüfung auf ungültige Messungen erfolgt in
 \texttt{lib/messkatalog.m}.
-Das verrauschte Signal aus Versuch~4,
-Abschnitt~\ref{sec:versuch4}, wird in \texttt{A6\_Versuch4\_Rauschen.m}
+Das verrauschte Signal aus Versuch~4
+(Abschnitte~\ref{sec:v4signal} und~\ref{sec:versuch4}) wird in \texttt{A6\_Versuch4\_Rauschen.m}
 ausgewertet. Das Skript \texttt{A7\_Versuch4\_Aufgabenpunkte.m} wertet
 für Versuch~4 Abtastrate, Fensterfunktion, Frequenzauflösung und
 Sensorposition aus.

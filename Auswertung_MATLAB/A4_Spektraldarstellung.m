@@ -37,10 +37,10 @@ for g = 1:3
         end
         if s == 1
             xlim(ax, [0 1600]);
-            if g == 1, title(ax, 'Periodisch (Sinus 500 Hz)'); end
+            if g == 1, title(ax, 'Sinus 500 Hz (V1)'); end
         else
             xlim(ax, [0 fGrenzeB]);
-            if g == 1, title(ax, 'Breitbandig (verrauschtes Signal)'); end
+            if g == 1, title(ax, 'Verrauschtes Signal (V4)'); end
         end
         ylabel(ax, ylab{g});
         if g == 3, xlabel(ax, 'Frequenz in Hz'); end
@@ -84,10 +84,10 @@ for s = 1:2
     end
     if s == 1
         xlim(axS, [460 540]); xlim(axG, [460 540]);
-        title(axS, 'Periodisch: Ausschnitt um 500 Hz');
+        title(axS, 'Sinus (V1): Ausschnitt um 500 Hz');
     else
         xlim(axS, [0 2000]); xlim(axG, [0 2000]);
-        title(axS, 'Breitbandig: 0 ... 2000 Hz');
+        title(axS, 'Verrauscht (V4): 0 ... 2000 Hz');
     end
     ylabel(axS, 'S_x in m/s^2'); ylabel(axG, 'G_{xx} in (m/s^2)^2/Hz');
     xlabel(axG, 'Frequenz in Hz');
@@ -102,7 +102,7 @@ schreibe_tabelle('tab_spektren_fenster', zeilen, P);
 % (bei Sx und Sxx wird jede Linie als Sinus interpretiert, die Leistung
 %  "verschmiert" aber durch das Fenster auf Beff/df Linien)
 zeilen = {};
-sig = {Ms, 'periodisch'; Mb, 'breitbandig'};
+sig = {Ms, 'Sinus (V1)'; Mb, 'verrauscht (V4)'};
 for s = 1:2
     M = sig{s,1}; x = M.aE;
     xeff = rms(x - mean(x));

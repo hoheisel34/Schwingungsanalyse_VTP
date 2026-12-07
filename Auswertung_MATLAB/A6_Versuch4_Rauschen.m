@@ -2,8 +2,7 @@
 %  (verrauschtes Signal / Stossfolge, T162024, fs = 51200 Hz, T = 31 s)
 % (a) Zeitsignale, gleitender Effektivwert (1 s), Amplitudenverteilung, Kennwerte
 % (b) Sx, Sxx und Gxx aller drei Kanaele (df = 1 Hz, Hanning, 2/3 Ueberlappung)
-% (c) Einfluss der Mittelungsanzahl auf Gxx, effektive Mittelungsanzahl
-% (d) Bandeffektivwerte aus Gxx und Energiebilanz (Parseval)
+% (c) Bandeffektivwerte aus Gxx und Energiebilanz (Parseval)
 
 clear; close all;
 addpath(fullfile(fileparts(mfilename('fullpath')), 'lib'));
@@ -104,51 +103,7 @@ for g = 1:3
 end
 speichere_abb(fig, 'V4_sx_sxx_gxx', P, 'image');
 
-%% (c) Mittelungsanzahl und Streuung von Gxx (Beschleunigung Einleitung)
-% Bloecke ohne Ueberlappung ab Messbeginn, df = 1 Hz. Streuung von Gxx relativ
-% zu einem geglaetteten Verlauf (gleitender Mittelwert ueber 41 Linien) im
-% Band 2...5 kHz. Effektive Mittelungsanzahl n_eff = (sum p)^2/sum p^2 mit der
-% Leistung p je Block.
-band   = [2000 5000];
-ndListe = [1 4 16 31];
-c = 2;
-fig = neue_abb(16, 7);
-tl  = tiledlayout(fig, 1, 5, 'TileSpacing', 'compact', 'Padding', 'compact');
-ax1 = nexttile(tl, 1, [1 3]); hold(ax1, 'on'); set(ax1, 'YScale', 'log');
-zeilen = {}; epsMess = zeros(size(ndListe)); nEff = epsMess;
-h = gobjects(1, numel(ndListe));
-for k = 1:numel(ndListe)
-    nd = ndListe(k);
-    r  = spektrum(Y(1:nd*fs, c), fs, 1, 'hanning', 0);
-    h(k) = plot(ax1, r.f, r.Gxx, 'Color', farben(numel(ndListe)+1-k,:), 'LineWidth', 0.8);
-    p  = mean(reshape(Y(1:nd*fs, c), fs, nd).^2, 1);
-    nEff(k)    = sum(p)^2/sum(p.^2);
-    epsMess(k) = streuung(r, band);
-    zeilen{end+1} = sprintf('%d & %s & %s & %s & %s & %s \\\\', nd, num(nd,3), ...
-        num(1/sqrt(nd),2), num(nEff(k),3), num(1/sqrt(nEff(k)),2), num(epsMess(k),2)); %#ok<SAGROW>
-end
-for ov = [0.5 2/3]
-    r = spektrum(Y(:,c), fs, 1, 'hanning', ov);
-    zeilen{end+1} = sprintf('%d (\\SI{%g}{\\percent} %sberl.) & %s & -- & -- & -- & %s \\\\', ...
-        r.nBloecke, round(100*ov, 1), char(220), num(M.T,3), num(streuung(r, band),2)); %#ok<SAGROW>
-end
-xlim(ax1, [2000 2500]); ylim(ax1, [1e-8 1e-2]);
-xlabel(ax1, 'Frequenz in Hz'); ylabel(ax1, 'G_{xx} in (m/s^2)^2/Hz');
-title(ax1, 'G_{xx} von a_{Einl.} ohne Überlappung (Ausschnitt)');
-legend(ax1, fliplr(h), arrayfun(@(n) sprintf('n_d = %d (%d s)', n, n), fliplr(ndListe), ...
-       'UniformOutput', false), 'Location', 'northeast', 'FontSize', 7);
-ax2 = nexttile(tl, 4, [1 2]); hold(ax2, 'on'); set(ax2, 'XScale', 'log', 'YScale', 'log');
-n = logspace(0, log10(40), 50);
-plot(ax2, n, 1./sqrt(n), '--', 'Color', P.farbe.grau);
-plot(ax2, ndListe, 1./sqrt(nEff), 's-', 'Color', P.farbe.orange, 'MarkerSize', 4);
-plot(ax2, ndListe, epsMess, 'o', 'Color', P.farbe.blau, 'MarkerFaceColor', P.farbe.blau, 'MarkerSize', 4);
-ylim(ax2, [0.1 1.3]); xlabel(ax2, 'Anzahl Mittelungen n_d'); ylabel(ax2, 'rel. Zufallsfehler \epsilon');
-legend(ax2, {'1/\surd{n_d} (stationär)', '1/\surd{n_{eff}}', 'gemessen (2...5 kHz)'}, ...
-       'Location', 'southwest', 'FontSize', 7);
-speichere_abb(fig, 'V4_mittelung', P, 'image');
-schreibe_tabelle('tab_V4_mittelung', zeilen, P);
-
-%% (d) Bandeffektivwerte aus Gxx und Energiebilanz
+%% (c) Bandeffektivwerte aus Gxx und Energiebilanz
 baender = [1 200; 200 500; 500 1000; 1000 2000; 2000 5000; 5000 25600];
 zeilen = {};
 for i = 1:size(baender, 1)
@@ -176,14 +131,3 @@ end
 zeilen{end+1} = [z1 ' \\'];
 zeilen{end+1} = [z2 ' \\'];
 schreibe_tabelle('tab_V4_baender', zeilen, P);
-fprintf('  eps gemessen: %s   n_eff: %s\n', mat2str(epsMess, 3), mat2str(nEff, 4));
-
-% -------------------------------------------------------------------------
-function e = streuung(r, band)
-% Standardabweichung von Gxx relativ zum ueber 41 Linien geglaetteten Verlauf
-b  = r.f >= band(1) & r.f < band(2);
-g  = r.Gxx(b);
-gl = conv(g, ones(41,1)/41, 'same');
-q  = g ./ gl;
-e  = std(q(26:end-25), 1);
-end

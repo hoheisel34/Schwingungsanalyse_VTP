@@ -4,8 +4,9 @@
 %     und mit Anti-Aliasing-Filter (resample) im Vergleich zur Messung, bei
 %     der das Messsystem selbst filtert
 % (c) Zeitsignal bei unterschiedlicher Abtastrate
-% (d) Impulsmessung (Versuch 3): Spitzenwert und Impulsbreite bei
-%     reduzierter Abtastrate, Frequenzinhalt oberhalb von 1,6 kHz
+% (d) Impulsmessung (Versuch 3): Spitzenwert bei reduzierter Abtastrate
+%     ohne Filter (alle Rasterlagen) und mit Anti-Aliasing-Filter,
+%     Frequenzinhalt oberhalb von 1,6 kHz
 
 clear; close all;
 addpath(fullfile(fileparts(mfilename('fullpath')), 'lib'));
@@ -104,6 +105,15 @@ M  = lade_messung(impulse{1}, P);
 xi = M.F - mean(M.F);
 [~, i0] = max(abs(xi));
 
+% Signale fuer die Auswertung ueber alle Rasterlagen
+% (beide Impulsmessungen, alle drei Kanaele)
+signale = {};
+for m = 1:numel(impulse)
+    Mi = lade_messung(impulse{m}, P);
+    signale = [signale, {Mi.F, Mi.aE, Mi.aB}]; %#ok<AGROW>
+end
+Fref = max(abs(xi));                                % Spitzenwert bei 51,2 kHz
+
 fig = neue_abb(16, 7.5);
 farben = lines(numel(fsListe));
 zeilen = {}; leg = {};
@@ -114,15 +124,31 @@ for k = 1:numel(fsListe)
     bz  = abs(tq - M.t(i0)) <= 1e-3;
     stairs(1000*(tq(bz)-M.t(i0)), xq(bz), 'Color', farben(k,:), 'LineWidth', 1.1); hold on;
     leg{end+1} = sprintf('f_s = %g Hz', fsListe(k)); %#ok<SAGROW>
-    % Kennwerte: Spitzenwert, Impulsbreite (Dauer |x| >= 50 % des Spitzenwerts)
-    xl = xq(bz);
-    [pk, ip] = max(abs(xl));
-    ueber = abs(xl) >= 0.5*pk;
-    i1 = ip; while i1 > 1 && ueber(i1-1), i1 = i1-1; end
-    i2 = ip; while i2 < numel(xl) && ueber(i2+1), i2 = i2+1; end
-    nw = i2 - i1 + 1;
-    zeilen{end+1} = sprintf('%s & %s & %s & %d & %s \\\\', num(fsListe(k),5), ...
-        num(1e6/fsListe(k),3), num(pk,3), nw, num(nw/fsListe(k)*1000,3)); %#ok<SAGROW>
+    % Spitzenwert bei festem Raster (ohne Filter)
+    pk = max(abs(xq(bz)));
+    % Unterschaetzung des Spitzenwerts ueber alle q moeglichen Rasterlagen
+    fehler = [];
+    for sig = signale
+        s = sig{1} - mean(sig{1});
+        [~, ip] = max(abs(s)); bereich = ip-200:ip+200; ref = max(abs(s(bereich)));
+        for ph = 0:q-1
+            ii = bereich(mod(bereich - 1 - ph, q) == 0);
+            fehler(end+1) = 1 - max(abs(s(ii)))/ref; %#ok<AGROW>
+        end
+    end
+    % Spitzenwert mit Anti-Aliasing-Filter (resample, Kaiser-FIR) wie bei
+    % einer Messung, bei der vor der Abtastung gefiltert wird
+    if q == 1
+        pkf = Fref;
+    else
+        xf  = resample(xi, 1, q);
+        i0f = round((i0-1)/q) + 1;
+        pkf = max(abs(xf(max(1,i0f-50):min(numel(xf),i0f+50))));
+    end
+    zeilen{end+1} = sprintf('%s & %s & %s & %s & %s & %s & %s \\\\', ...
+        num(fsListe(k),5), num(1e6/fsListe(k),3), num(pk,3), ...
+        num(100*mean(fehler),2), num(100*max(fehler),2), ...
+        num(pkf,2), num(100*(1-pkf/Fref),2)); %#ok<SAGROW>
 end
 xlim([-0.6 0.8]);
 xlabel('Zeit relativ zum Maximum in ms'); ylabel('Kraft in N');
@@ -130,29 +156,6 @@ title(sprintf('Kraftimpuls, %s (%s)', M.beschreibung, M.id));
 legend(leg, 'Location', 'eastoutside');
 speichere_abb(fig, 'A1_impuls', P);
 schreibe_tabelle('tab_impuls', zeilen, P);
-
-% Spitzenwertfehler in Abhaengigkeit der Lage des Abtastrasters
-% (alle q moeglichen Startpunkte, beide Impulsmessungen, alle drei Kanaele)
-signale = {};
-for m = 1:numel(impulse)
-    Mi = lade_messung(impulse{m}, P);
-    signale = [signale, {Mi.F, Mi.aE, Mi.aB}]; %#ok<AGROW>
-end
-zeilen = {};
-for k = 1:numel(fsListe)
-    q = 51200/fsListe(k); fehler = [];
-    for sig = signale
-        s = sig{1} - mean(sig{1});
-        [~, ip] = max(abs(s)); bereich = ip-200:ip+200; ref = max(abs(s(bereich)));
-        for ph = 0:q-1
-            ii = bereich(mod(bereich - 1 - ph, q) == 0);
-            fehler(end+1) = 1 - max(abs(s(ii)))/ref; %#ok<SAGROW>
-        end
-    end
-    zeilen{end+1} = sprintf('%s & %s & %s \\\\', num(fsListe(k),5), ...
-        num(100*mean(fehler),2), num(100*max(fehler),2)); %#ok<SAGROW>
-end
-schreibe_tabelle('tab_impuls_streuung', zeilen, P);
 
 % Frequenzinhalt des Impulses (0,5 s ab 10 ms vor dem Maximum, ein Block)
 seg = xi(i0 - round(0.01*M.fs) + (0:round(0.5*M.fs)-1));

@@ -1,49 +1,62 @@
 \babel@toc {ngerman}{}\relax 
 \contentsline {section}{\nonumberline Abbildungsverzeichnis}{3}{Doc-Start}%
-\contentsline {section}{\nonumberline Tabellenverzeichnis}{4}{Doc-Start}%
-\contentsline {section}{\numberline {1}Einleitung und Aufgabenstellung}{6}{section.1}%
-\contentsline {section}{\numberline {2}Theoretische Grundlagen}{6}{section.2}%
-\contentsline {subsection}{\numberline {2.1}Digitalisierung, Abtasttheorem und Aliasing}{6}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Diskrete Fouriertransformation}{6}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}Fensterfunktionen}{7}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Spektraldarstellungen}{7}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}Mittelung und Überlappung}{7}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Übertragungsfunktion und Kohärenz}{7}{subsection.2.6}%
-\contentsline {section}{\numberline {3}Versuchsaufbau und Durchführung}{8}{section.3}%
-\contentsline {paragraph}{\nonumberline Versuchsprogramm.}{8}{paragraph*.3}%
-\contentsline {paragraph}{\nonumberline Plausibilitätsprüfung.}{8}{paragraph*.4}%
-\contentsline {paragraph}{\nonumberline Zeitsignale.}{9}{paragraph*.7}%
-\contentsline {paragraph}{\nonumberline Auswertung.}{9}{paragraph*.11}%
-\contentsline {section}{\numberline {4}Ergebnisse und Diskussion}{10}{section.4}%
-\contentsline {subsection}{\numberline {4.1}Einfluss der Abtastrate}{10}{subsection.4.1}%
-\contentsline {paragraph}{\nonumberline Messung mit drei Abtastraten.}{10}{paragraph*.12}%
-\contentsline {paragraph}{\nonumberline Aliasing.}{11}{paragraph*.15}%
-\contentsline {paragraph}{\nonumberline Zeitbereich.}{12}{paragraph*.18}%
-\contentsline {paragraph}{\nonumberline Impulse.}{12}{paragraph*.20}%
-\contentsline {paragraph}{\nonumberline Frequenzinhalt eines Impulses.}{13}{paragraph*.25}%
-\contentsline {paragraph}{\nonumberline Fazit Abtastrate.}{15}{paragraph*.27}%
-\contentsline {subsection}{\numberline {4.2}Einfluss der Fensterfunktion}{15}{subsection.4.2}%
-\contentsline {paragraph}{\nonumberline Eigenschaften der Fenster.}{15}{paragraph*.28}%
-\contentsline {paragraph}{\nonumberline Anwendung auf die Messung.}{17}{paragraph*.31}%
-\contentsline {paragraph}{\nonumberline Fazit Fensterfunktion.}{18}{paragraph*.35}%
-\contentsline {subsection}{\numberline {4.3}Einfluss der Frequenzauflösung}{18}{subsection.4.3}%
-\contentsline {paragraph}{\nonumberline Periodisches Signal.}{18}{paragraph*.36}%
-\contentsline {paragraph}{\nonumberline Auflösung von Resonanzen.}{19}{paragraph*.39}%
-\contentsline {paragraph}{\nonumberline Zeit-Frequenz-Unschärfe.}{19}{paragraph*.41}%
-\contentsline {paragraph}{\nonumberline Fazit Frequenzauflösung.}{19}{paragraph*.43}%
-\contentsline {subsection}{\numberline {4.4}Einfluss der Spektraldarstellung}{21}{subsection.4.4}%
-\contentsline {paragraph}{\nonumberline Variation der Frequenzauflösung.}{21}{paragraph*.44}%
-\contentsline {paragraph}{\nonumberline Variation der Fensterfunktion.}{21}{paragraph*.47}%
-\contentsline {paragraph}{\nonumberline Energiebilanz.}{21}{paragraph*.50}%
-\contentsline {paragraph}{\nonumberline Fazit Spektraldarstellung.}{23}{paragraph*.52}%
-\contentsline {subsection}{\numberline {4.5}Einfluss der Sensorposition}{24}{subsection.4.5}%
-\contentsline {paragraph}{\nonumberline Erwartung.}{24}{paragraph*.53}%
-\contentsline {paragraph}{\nonumberline Sinusanregung.}{24}{paragraph*.54}%
-\contentsline {paragraph}{\nonumberline Übertragungsfunktionen.}{25}{paragraph*.57}%
-\contentsline {paragraph}{\nonumberline Impulsanregung.}{25}{paragraph*.60}%
-\contentsline {paragraph}{\nonumberline Fazit Sensorposition.}{26}{paragraph*.62}%
-\contentsline {section}{\numberline {5}Fehlerbetrachtung}{27}{section.5}%
-\contentsline {section}{\numberline {6}Zusammenfassung}{28}{section.6}%
-\contentsline {section}{\nonumberline Literatur}{28}{section*.63}%
-\contentsline {section}{\numberline {A}MATLAB-Quellcode}{30}{appendix.A}%
+\contentsline {section}{\nonumberline Tabellenverzeichnis}{5}{Doc-Start}%
+\contentsline {section}{\numberline {1}Einleitung und Aufgabenstellung}{7}{section.1}%
+\contentsline {section}{\numberline {2}Theoretische Grundlagen}{7}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Digitalisierung, Abtasttheorem und Aliasing}{7}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Diskrete Fouriertransformation}{7}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Fensterfunktionen}{8}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Spektraldarstellungen}{8}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}Mittelung und Überlappung}{8}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Übertragungsfunktion und Kohärenz}{8}{subsection.2.6}%
+\contentsline {section}{\numberline {3}Versuchsaufbau und Durchführung}{9}{section.3}%
+\contentsline {paragraph}{\nonumberline Versuchsprogramm.}{9}{paragraph*.3}%
+\contentsline {paragraph}{\nonumberline Plausibilitätsprüfung.}{9}{paragraph*.4}%
+\contentsline {paragraph}{\nonumberline Zeitsignale.}{10}{paragraph*.6}%
+\contentsline {paragraph}{\nonumberline Verrauschtes Signal (Versuch~4).}{10}{paragraph*.9}%
+\contentsline {paragraph}{\nonumberline Auswertung.}{13}{paragraph*.12}%
+\contentsline {section}{\numberline {4}Ergebnisse und Diskussion}{14}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Einfluss der Abtastrate}{14}{subsection.4.1}%
+\contentsline {subsubsection}{\numberline {4.1.1}Sinusanregung 500\,Hz (Versuch~2)}{14}{subsubsection.4.1.1}%
+\contentsline {paragraph}{\nonumberline Spektren bei drei Abtastraten.}{14}{paragraph*.14}%
+\contentsline {paragraph}{\nonumberline Aliasing.}{15}{paragraph*.17}%
+\contentsline {paragraph}{\nonumberline Zeitbereich.}{16}{paragraph*.20}%
+\contentsline {subsubsection}{\numberline {4.1.2}Impulsanregung (Versuch~3)}{17}{subsubsection.4.1.2}%
+\contentsline {paragraph}{\nonumberline Spitzenwert.}{17}{paragraph*.22}%
+\contentsline {paragraph}{\nonumberline Frequenzinhalt.}{17}{paragraph*.25}%
+\contentsline {subsubsection}{\numberline {4.1.3}Verrauschtes Signal (Versuch~4)}{18}{subsubsection.4.1.3}%
+\contentsline {paragraph}{\nonumberline Aliasing im Spektrum.}{18}{paragraph*.27}%
+\contentsline {paragraph}{\nonumberline Spitzenwerte der Stöße.}{18}{paragraph*.30}%
+\contentsline {subsubsection}{\numberline {4.1.4}Fazit Abtastrate}{20}{subsubsection.4.1.4}%
+\contentsline {subsection}{\numberline {4.2}Einfluss der Fensterfunktion}{20}{subsection.4.2}%
+\contentsline {subsubsection}{\numberline {4.2.1}Eigenschaften der Fenster}{20}{subsubsection.4.2.1}%
+\contentsline {subsubsection}{\numberline {4.2.2}Sinusanregung 500\,Hz (Versuch~1)}{21}{subsubsection.4.2.2}%
+\contentsline {subsubsection}{\numberline {4.2.3}Verrauschtes Signal (Versuch~4)}{23}{subsubsection.4.2.3}%
+\contentsline {subsubsection}{\numberline {4.2.4}Fazit Fensterfunktion}{24}{subsubsection.4.2.4}%
+\contentsline {subsection}{\numberline {4.3}Einfluss der Frequenzauflösung}{24}{subsection.4.3}%
+\contentsline {subsubsection}{\numberline {4.3.1}Sinusanregung 500\,Hz (Versuch~1)}{24}{subsubsection.4.3.1}%
+\contentsline {subsubsection}{\numberline {4.3.2}Impulsanregung (Versuch~3)}{25}{subsubsection.4.3.2}%
+\contentsline {subsubsection}{\numberline {4.3.3}Verrauschtes Signal (Versuch~4)}{25}{subsubsection.4.3.3}%
+\contentsline {subsubsection}{\numberline {4.3.4}Fazit Frequenzauflösung}{26}{subsubsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.4}Einfluss der Spektraldarstellung}{26}{subsection.4.4}%
+\contentsline {subsubsection}{\numberline {4.4.1}Sinus und verrauschtes Signal im Vergleich (Versuch~1 und~4)}{26}{subsubsection.4.4.1}%
+\contentsline {paragraph}{\nonumberline Variation der Frequenzauflösung.}{26}{paragraph*.41}%
+\contentsline {paragraph}{\nonumberline Variation der Fensterfunktion.}{28}{paragraph*.44}%
+\contentsline {paragraph}{\nonumberline Energiebilanz.}{28}{paragraph*.47}%
+\contentsline {subsubsection}{\numberline {4.4.2}Verrauschtes Signal (Versuch~4)}{29}{subsubsection.4.4.2}%
+\contentsline {paragraph}{\nonumberline Spektraldarstellungen aller Kanäle.}{29}{paragraph*.49}%
+\contentsline {paragraph}{\nonumberline Bandeffektivwerte.}{29}{paragraph*.51}%
+\contentsline {subsubsection}{\numberline {4.4.3}Fazit Spektraldarstellung}{30}{subsubsection.4.4.3}%
+\contentsline {subsection}{\numberline {4.5}Einfluss der Sensorposition}{31}{subsection.4.5}%
+\contentsline {subsubsection}{\numberline {4.5.1}Erwartung (ohne Messsignal)}{31}{subsubsection.4.5.1}%
+\contentsline {subsubsection}{\numberline {4.5.2}Sinusanregung 500\,Hz (Versuch~2)}{31}{subsubsection.4.5.2}%
+\contentsline {subsubsection}{\numberline {4.5.3}Impulsanregung (Versuch~3)}{32}{subsubsection.4.5.3}%
+\contentsline {subsubsection}{\numberline {4.5.4}Verrauschtes Signal (Versuch~4)}{33}{subsubsection.4.5.4}%
+\contentsline {paragraph}{\nonumberline Leistungsdichte an beiden Positionen.}{33}{paragraph*.56}%
+\contentsline {paragraph}{\nonumberline Übertragungsfunktionen.}{33}{paragraph*.58}%
+\contentsline {subsubsection}{\numberline {4.5.5}Fazit Sensorposition}{36}{subsubsection.4.5.5}%
+\contentsline {section}{\numberline {5}Fehlerbetrachtung}{36}{section.5}%
+\contentsline {section}{\numberline {6}Zusammenfassung}{37}{section.6}%
+\contentsline {section}{\nonumberline Literatur}{38}{section*.60}%
+\contentsline {section}{\numberline {A}MATLAB-Quellcode}{39}{appendix.A}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

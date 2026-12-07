@@ -1,7 +1,8 @@
 %% A0_Zeitsignale - Messuebersicht, Gueltigkeitspruefung und Zeitsignale
 % Listet alle Messungen mit Kennwerten und Gueltigkeit (siehe
 % lib/messkatalog.m), dokumentiert die ungueltigen Messungen und stellt die
-% Zeitsignale der Anregungsarten dar (Sinus, Impuls, verrauschtes Signal).
+% Zeitsignale von Sinus- und Impulsanregung dar (das verrauschte Signal
+% stellt A6_Versuch4_Rauschen.m dar).
 
 clear; close all;
 addpath(fullfile(fileparts(mfilename('fullpath')), 'lib'));
@@ -63,16 +64,3 @@ for m = 1:2
     end
 end
 speichere_abb(fig, 'A0_zeit_impuls', P);
-
-%% Abbildung: verrauschtes Signal (Versuch 4)
-M = lade_messung('V4_Rauschen', P);
-fig = neue_abb(16, 10);
-tl = tiledlayout(fig, 3, 1, 'TileSpacing', 'compact', 'Padding', 'compact');
-for k = [M.iF M.iE M.iB]
-    nexttile(tl);
-    plot(M.t, M.x(:,k) - mean(M.x(:,k)), 'Color', P.farbe.blau);
-    ylabel(sprintf('%s in %s', M.kanal{k}, M.einheit{k}));
-end
-title(tl, sprintf('%s (%s), f_s = %g Hz', M.beschreibung, M.id, M.fs), 'FontSize', 9);
-xlabel(tl, 'Zeit in s', 'FontSize', 9);
-speichere_abb(fig, 'A0_zeit_rauschen', P, 'image');

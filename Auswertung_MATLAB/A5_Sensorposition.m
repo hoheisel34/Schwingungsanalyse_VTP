@@ -4,7 +4,7 @@
 % (a) Amplituden an beiden Positionen bei Sinusanregung (Versuch 2, 51,2 kHz:
 %     Grundschwingung und Harmonische bis 5,5 kHz)
 % (b) Uebertragungsfunktionen und Kohaerenz aus dem verrauschten Signal
-%     (Versuch 4) mit tfestimate/mscohere, Resonanzstellen mit findpeaks
+%     (Versuch 4) mit tfestimate/mscohere
 % (c) Impulsversuch (Versuch 3): Inertanz a/F an beiden Positionen
 % (d) Kennwerte des Kraftkanals
 
@@ -71,20 +71,6 @@ ylim([0 1.05]); ylabel('Kohärenz \gamma^2'); xlabel('Frequenz in Hz');
 legend('Einleitung / Kraft', 'Balkenmitte / Kraft', 'Balkenmitte / Einleitung', 'Location', 'southwest');
 xlim(findobj(tl, 'Type', 'axes'), [0 fmax]);
 speichere_abb(fig, 'A5_uebertragung', P);
-
-% Resonanzstellen: Maxima von |a_Balken/F| mit guter Kohaerenz
-bb = f > 20 & f < fmax;
-[pk, lo] = findpeaks(abs(HBF(bb)), f(bb), 'MinPeakProminence', 0.3*median(abs(HBF(bb))), ...
-                     'MinPeakDistance', 50, 'SortStr', 'descend', 'NPeaks', 12);
-[lo, o] = sort(lo); pk = pk(o);
-zeilen = {};
-for i = 1:numel(lo)
-    k = find(f == lo(i), 1);
-    if gBF(k) < 0.8, continue; end
-    zeilen{end+1} = sprintf('%s & %s & %s & %s \\\\', num(lo(i),4), num(pk(i),3), ...
-        num(abs(HEF(k)),3), num(gBF(k),3)); %#ok<SAGROW>
-end
-schreibe_tabelle('tab_resonanzen', zeilen, P);
 
 %% (c) Impulsversuch: Inertanz an beiden Positionen, ein Block ab dem Impuls
 % Blocklaenge 0,25 s (df = 4 Hz) statt der im Protokoll eingestellten 4 s

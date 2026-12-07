@@ -32,10 +32,10 @@ for k = 1:3
     plot(ax2, bins, 20*log10(W + 1e-12), 'Color', P.farben3(k,:));
     % maximaler Amplitudenfehler (Signal genau zwischen zwei Linien)
     scallop = 20*log10(interp1(bins, W, 0.5));
-    % hoechste Nebenkeule: groesstes lokales Maximum ausserhalb der Hauptkeule
+    % hoechstes Nebenmaximum: groesstes lokales Maximum ausserhalb des Hauptmaximums
     b  = bins > 0 & bins < 20;
     [pk, lo] = findpeaks(W(b), bins(b));
-    pk = pk(lo > 0.6);                     % Hauptkeule ausschliessen
+    pk = pk(lo > 0.6);                     % Hauptmaximum ausschliessen
     sl = 20*log10(max([pk; eps]));
     zeilen{end+1} = sprintf('%s & %s & %s & %s & %s & %s \\\\', namen{k}, num(FM,4), ...
         num(PM,4), num(ENBW,4), num(scallop,3), num(sl,3)); %#ok<SAGROW>
